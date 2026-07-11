@@ -1,0 +1,10 @@
+node_modules/
+kr-academy/node_modules/
+kr-academy/dist/
+kr-academy/.env
+kr-academy/logs/
+kr-academy/backups/
+kr-academy/serviceAccountKey.json
+jobs.db
+*.log
+.DS_Store

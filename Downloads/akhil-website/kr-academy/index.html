@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1B365D" />
+    
+    <!-- iOS / Apple PWA Support -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="KR Academy" />
+    <link rel="apple-touch-icon" href="/logo192.png" />
+
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <title>KR Academy – Top Exam Coaching</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    
+    <!-- Service Worker Registration & Local Clean-up -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        // Only run service worker in production (external hostname, non-local)
+        if (window.location.hostname !== 'localhost' && 
+            window.location.hostname !== '127.0.0.1' && 
+            !window.location.hostname.startsWith('192.168.') && 
+            !window.location.hostname.startsWith('10.')) {
+          window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js')
+              .then(reg => {
+                console.log('Service Worker registered successfully with scope:', reg.scope);
+              })
+              .catch(err => {
+                console.warn('Service Worker registration failed:', err);
+              });
+          });
+        } else {
+          // Local/dev environment: actively unregister any existing service worker and purge caches
+          navigator.serviceWorker.getRegistrations().then(registrations => {
+            for (let reg of registrations) {
+              reg.unregister().then(success => {
+                if (success) console.log('[Service Worker] Active worker successfully unregistered for local development.');
+              });
+            }
+          });
+          if ('caches' in window) {
+            caches.keys().then(names => {
+              for (let name of names) {
+                caches.delete(name).then(() => {
+                  console.log('[Cache] Purged storage for cache:', name);
+                });
+              }
+            });
+          }
+        }
+      }
+    </script>
+  </body>
+</html>

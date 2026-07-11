@@ -1,0 +1,20 @@
+{
+  "total_received": 43,
+  "parsed_successfully": 43,
+  "failed": 0,
+  "questions_extracted": 0,
+  "questions_published_automatically": 0,
+  "questions_sent_to_review": 6958,
+  "used_v2": 42,
+  "fell_back_to_v1": 1,
+  "fallback_reasons": [
+    "corrupt_file.pdf: Failed to open file 'failed_imports\\\\corrupt_file.pdf' as type pdf."
+  ],
+  "exceptions_encountered": [],
+  "skipped_pages": 0,
+  "missing_options": 0,
+  "missing_answers": 0,
+  "duplicates_detected": 0,
+  "total_execution_time_seconds": 1568.27,
+  "peak_memory_usage_mb": 444.95
+}

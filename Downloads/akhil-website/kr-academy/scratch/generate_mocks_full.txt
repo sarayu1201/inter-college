@@ -1,0 +1,160 @@
+generateMocksForCourse = async (courseId, courseTitle, category = "Bank & Insurance") => {
+  const mocks = [];
+  const pool = await Question.find({ category, is_mock_eligible: true }).lean();
+
+  if (pool.length > 0) {
+    const sectionsMap = {};
+    pool.forEach(q => {
+      const secName = getSectionName(category, q.question_number);
+      if (!sectionsMap[secName]) {
+        sectionsMap[secName] = [];
+      }
+      sectionsMap[secName].push(q);
+    });
+
+    const timeLimit = category === "NEET / JEE" ? 180 : (category === "UPSC / Civil" || category === "State Exams" ? 120 : (category === "RRB & Railways" || category === "Railways" ? 90 : 60));
+
+    for (let i = 1; i <= 30; i++) {
+      let mockQuestions = [];
+      let sectionsConfig = [];
+      if (category === "NEET / JEE") {
+        sectionsConfig = [
+          { name: "Physics", count: 25 },
+          { name: "Chemistry", count: 25 },
+          { name: "Biology / Mathematics", count: 25 }
+        ];
+      } else if (category === "UPSC / Civil") {
+        sectionsConfig = [
+          { name: "General Studies I", count: 50 },
+          { name: "General Studies II", count: 50 }
+        ];
+      } else if (category === "State Exams") {
+        sectionsConfig = [
+          { name: "General Studies", count: 40 },
+          { name: "Quantitative Aptitude", count: 30 },
+          { name: "General English", count: 30 }
+        ];
+      } else if (category === "RRB & Railways" || category === "Railways") {
+        sectionsConfig = [
+          { name: "Quantitative Aptitude", count: 30 },
+          { name: "Reasoning Ability", count: 30 },
+          { name: "General Awareness", count: 40 }
+        ];
+      } else if (category === "SSC Exams" || category === "SSC") {
+        sectionsConfig = [
+          { name: "Quantitative Aptitude", count: 25 },
+          { name: "Reasoning Ability", count: 25 },
+          { name: "English Language", count: 25 },
+          { name: "General Awareness", count: 25 }
+        ];
+      } else {
+        sectionsConfig = [
+          { name: "Quantitative Aptitude", count: 35 },
+          { name: "Reasoning Ability", count: 35 },
+          { name: "English Language", count: 30 }
+        ];
+      }
+
+      sectionsConfig.forEach(sec => {
+        const secPool = sectionsMap[sec.name] || [];
+        if (secPool.length > 0) {
+          const startIdx = ((i - 1) * sec.count) % secPool.length;
+          for (let k = 0; k < sec.count; k++) {
+            const qIdx = (startIdx + k) % secPool.length;
+            const q = secPool[qIdx];
+            mockQuestions.push({
+              ...q,
+              section: sec.name
+            });
+          }
+        }
+      });
+
+      const isStage1 = i <= 15;
+      const isBank = category === "Bank & Insurance";
+      const isSSC = category === "SSC Exams";
+      const isRailways = category === "RRB & Railways" || category === "Railways";
+      
+      let mockTitle = "";
+      if (isBank) {
+        mockTitle = `${courseTitle} ${isStage1 ? "Prelims" : "Mains"} Mock ${isStage1 ? i : i - 15}`;
+      } else if (isSSC) {
+        mockTitle = `${courseTitle} ${isStage1 ? "Tier - I" : "Tier - II"} Mock ${isStage1 ? i : i - 15}`;
+      } else if (isRailways) {
+        mockTitle = `${courseTitle} ${isStage1 ? "CBT - 1" : "CBT - 2"} Mock ${isStage1 ? i : i - 15}`;
+      } else {
+        mockTitle = `${courseTitle} ${isStage1 ? "Stage - I" : "Stage - II"} Mock ${isStage1 ? i : i - 15}`;
+      }
+
+      mocks.push({
+        id: `${courseId}_mock_shuffled_${i}`,
+        title: mockTitle,
+        duration: `${timeLimit} Mins`,
+        questions: mockQuestions
+      });
+    }
+  } else {
+    const pool = await Question.find({ category, is_quiz_only: true }).lean();
+    const timeLimit = category === "NEET / JEE" ? 180 : (category === "UPSC / Civil" || category === "State Exams" ? 120 : (category === "RRB & Railways" || category === "Railways" ? 90 : 60));
+    
+    for (let i = 1; i <= 30; i++) {
+      const mockQuestions = generateMockQuestionsForCategory(category, pool, i, courseTitle);
+      const isStage1 = i <= 15;
+      const isBank = category === "Bank & Insurance";
+      const isSSC = category === "SSC Exams";
+      const isRailways = category === "RRB & Railways" || category === "Railways";
+      
+      let mockTitle = "";
+      if (isBank) {
+        mockTitle = `${courseTitle} ${isStage1 ? "Prelims" : "Mains"} Mock ${isStage1 ? i : i - 15}`;
+      } else if (isSSC) {
+        mockTitle = `${courseTitle} ${isStage1 ? "Tier - I" : "Tier - II"} Mock ${isStage1 ? i : i - 15}`;
+      } else if (isRailways) {
+        mockTitle = `${courseTitle} ${isStage1 ? "CBT - 1" : "CBT - 2"} Mock ${isStage1 ? i : i - 15}`;
+      } else {
+        mockTitle = `${courseTitle} ${isStage1 ? "Stage - I" : "Stage - II"} Mock ${isStage1 ? i : i - 15}`;
+      }
+      
+      mocks.push({
+        id: `${courseId}_mock_${i}`,
+        title: mockTitle,
+        duration: `${timeLimit} Mins`,
+        questions: mockQuestions
+      });
+    }
+  }
+  return mocks;
+};
+
+// UPSC CSE Mains descriptive questions database
+const MAINS_ESSAY_TOPICS = [
+  {
+    q: "Write an essay on: 'The path to happiness lies in the simplification of desires, not their expansion.' (Answer in 1000-1200 words, 125 marks)",
+    explanation: "Model Essay Outline:\n- Introduction: Define happiness and desires. Quote thinkers (e.g., Buddha, Socrates).\n- Thesis: Expansion of desires leads to consumerism, stress, and ecological crisis. Simplification brings contentment.\n- Context: Indian traditions of Santoshi (contentment) and simple living.\n- Modern Dilemma: Advertising, social media, and comparison culture fostering artificial desires.\n- Sustainability: Need for sustainable lifestyle (e.g., LiFE movement).\n- Counter-argument: Aspiration and desire drive progress, innovation, and economic growth.\n- Synthesis: A balance between material aspirations and spiritual/mental simplification (Nishkama Karma).\n- Conclusion: Inner peace is the ultimate metric of human development."
+  },
+  {
+    q: "Write an essay on: 'Digital economy as a catalyst for inclusive growth and gender parity in rural India.' (Answer in 1000-1200 words, 125 marks)",
+    explanation: "Model Essay Outline:\n- Introduction: Introduce digital revolution in India (UPI, Jan Dhan-Aadhaar-Mobile trinity).\n- Core Body:\n  - Financial inclusion of rural women via digital banking.\n  - E-commerce and Self-Help Groups (SHGs) reaching global markets.\n  - Access to online education (SWAYAM) and telemedicine (eSanjeevani) in remote areas.\n- Challenges: Digital divide (internet access gaps), digital illiteracy, and cyber fraud risks.\n- Policy Solutions: Digital Saksharta Abhiyan (PMGDISHA) and village fiber connectivity (BharatNet).\n- Conclusion: Digital economy is not just a technological tool but a democratic leveling agent."
+  },
+  {
+    q: "Write an essay on: 'Science is a beautiful gift to humanity, we should not distort it.' (Answer in 1000-1200 words, 125 marks)",
+    explanation: "Model Essay Outline:\n- Introduction: Quote APJ Abdul Kalam. Define science as a search for truth and utility.\n- The Gift: Advancements in medicine, energy, space exploration, and agricultural yields (Green Revolution).\n- The Distortion: Nuclear warfare, biological weapons, invasive surveillance, and climate degradation.\n- Ethical Dimension: The necessity of combining scientific progress with moral philosophy (Ethics in AI, genetic editing).\n- Conclusion: Science must serve humanity with compassion and environmental responsibility."
+  },
+  {
+    q: "Write an essay on: 'Forests are the best case studies for economic excellence.' (Answer in 1000-1200 words, 125 marks)",
+    explanation: "Model Essay Outline:\n- Introduction: Define forest ecosystems as models of sustainability, recycling, and resource management.\n- Ecosystem Economy: Zero waste, perfect circular economy, and mutual symbiosis (mycorrhizal networks).\n- Lessons for Businesses: Resilience, diversity over monoculture, and long-term value creation over short-term exploitation.\n- Circular Economy: Shifting industrial systems from linear (make-use-dispose) to circular (biodegradable, recycled).\n- Conclusion: Economic growth must emulate ecological principles to survive."
+  },
+  {
+    q: "Write an essay on: 'History is a series of victories won by the scientific man over the romantic man.' (Answer in 1000-1200 words, 125 marks)",
+    explanation: "Model Essay Outline:\n- Introduction: Contrast the scientific man (empirical, logical, factual) with the romantic man (emotional, traditional, idealistic).\n- Historical Battles: Galileo vs. Inquisition, Industrial Revolution vs. Luddites, modern medicine vs. superstitions.\n- The Value of Romance: Art, culture, nationalism, and human rights are driven by romanticism, which gives purpose to scientific power.\n- Synthesis: Scientific methodology must drive progress, but romantic ideals must guide its ethical direction.\n- Conclusion: A civilization needs the scientific man to build the means, and the romantic man to appreciate the ends."
+  }
+];
+
+const MAINS_GS1_QUESTIONS = [
+  {
+    q: "Evaluate the role of the Bhakti movement in fostering social integration and linguistic growth in medieval India. (Answer in 150 words, 10 marks)",
+    explanation: "Key Points:\n- Social Integration: Opposed caste discrimination and rigid rituals. Emphasized devotion (Bhakti) open to all, including women and lower castes (e.g., Kabir, Ravidas).\n- Linguistic Growth: Promoted regional languages (Vernaculars) instead of Sanskrit. Tulsidas wrote in Awadhi, Meerabai in Rajasthani, and Jnaneshwar in Marathi, enriching vernacular literature.\n- Conclusion: Bhakti movement democratized spirituality and laid the foundation for modern regional identities."
+  },
+  {
+    q: "Assess the vulnerability of major Indian coastal cities to climate-induced sea-level rise and suggest mitigation strategies. (Answer in 250 words, 15 marks)",
+    explanation: "Key Point

@@ -1,0 +1,9 @@
+{
+  "filename": "1783576679635_SSC CGL 2013 Tier 1 by Cracku.pdf",
+  "upload_timestamp": "2026-07-09T11:41:04.742688",
+  "parser_attempted": "V1",
+  "publisher_detected": "Unknown",
+  "stage": "Ingestion (V1)",
+  "exception": "'SSC'",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\LENOVO\\Downloads\\akhil-website\\kr-academy\\multi_exam_parser.py\", line 695, in process_bulk_files\n    qs = parse_document(lines, exam_type, source_file=path, paper_name=paper_name, pdf_answers=pdf_answers)\n  File \"C:\\Users\\LENOVO\\Downloads\\akhil-website\\kr-academy\\multi_exam_parser.py\", line 456, in parse_document\n    profile = EXAM_PROFILES[exam_type]\n              ~~~~~~~~~~~~~^^^^^^^^^^^\nKeyError: 'SSC'\n"
+}

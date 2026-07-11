@@ -1,0 +1,794 @@
+POSITION: 11670
+accelerates uniformly from rest to a velocity of ${v} m/s in ${t} seconds. Find the distance traveled by the car during this time interval.`,
+        options: [`${d} m`, `${(d / 2).toFixed(0)} m`, `${d * 2} m`, `${(d * 1.5).toFixed(0)} m`],
+        correct: 1, // d/2 is correct for s = 0.5 * v * t
+        explanation: `Distance s = Average Velocity * Time. Since initial velocity u = 0 and final velocity v = ${v} m/s, Average Velocity = (u + v)/2 = ${v/2} m/s. Distance s = (${v}/2) * ${t} = ${(v/2)*t} meters. \n\n*Real-Life Example*: When a race
+==================================================
+
+POSITION: 12602
+ass ${m} kg is kept on a frictionless horizontal table. What constant horizontal force is required to produce an acceleration of ${a} m/s²?`,
+        options: [`${f} N`, `${f + 10} N`, `${(f / 2).toFixed(0)} N`, `${f * 2} N`],
+        correct: 0,
+        explanation: `According to Newton's Second Law: Force (F) = mass (m) * acceleration (a). Given mass = ${m} kg and acceleration = ${a} m/s². Force = ${m} * ${a} = ${f} Newtons. \n\n*Real-Life Example*: If you are pushing a groceries crate of mass ${m} kg across a smooth supermarket floor to acce
+==================================================
+
+POSITION: 13443
+nstant force of ${f} N acts on a body and displaces it by ${d} meters in the direction of the force. Calculate the work done by this force.`,
+        options: [`${w - 50} Joules`, `${w} Joules`, `${w + 100} Joules`, `${(w / 2).toFixed(0)} Joules`],
+        correct: 1,
+        explanation: `Work Done (W) = Force (F) * Displacement (d) * cos(theta). Since the displacement is in the direction of the force, theta = 0 and cos(0) = 1. W = ${f} * ${d} = ${w} Joules. \n\n*Real-Life Example*: If you drag a heavy travel suitcase along a terminal walkway 
+==================================================
+
+POSITION: 14377
+ µC are separated by a distance of ${r} meters in vacuum. Find the magnitude of the electrostatic force between them (k = 9 × 10⁹ N·m²/C²).`,
+        options: [`${f} × 10⁻³ N`, `${(f * 2.5).toFixed(2)} × 10⁻³ N`, `${f} × 10⁻⁴ N`, `${(f * 1.5).toFixed(2)} × 10⁻³ N`],
+        correct: 0,
+        explanation: `Coulomb's Law: F = k * |q1 * q2| / r². Given q1 = ${q1} × 10⁻⁶ C, q2 = ${q2} × 10⁻⁶ C, and r = ${r} m. Force = (9 × 10⁹ * ${q1} × 10⁻⁶ * ${q2} × 10⁻⁶) / ${r * r} = (${9 * q1 * q2} × 10⁻³) / 9 = ${f} × 10⁻³ N. \n\n*Real-Life Example*: When st
+==================================================
+
+POSITION: 15919
+ ${d1} days, and ${name2} can complete the same task in ${d2} days. If they work together, how many days will they take to complete the task?`,
+      options: [`${ans} days`, `${(combined + 2.1).toFixed(1)} days`, `${(combined - 1.5).toFixed(1)} days`, `${(combined * 1.3).toFixed(1)} days`],
+      correct: 0,
+      explanation: `Combined Work Formula: Time = (d1 * d2) / (d1 + d2). Given d1 = ${d1} and d2 = ${d2}. Combined time = (${d1} * ${d2}) / (${d1} + ${d2}) = ${total} / ${d1 + d2} = ${ans} days. \n\n*Real-Life Example*: If ${name1} and ${n
+==================================================
+
+POSITION: 17000
+return {
+      q: `A dealer buys a ${item} for Rs. ${cp} and sells it at a profit of ${profitPct}%. What is the selling price of the ${item}?`,
+      options: [`Rs. ${sp - 30}`, `Rs. ${sp}`, `Rs. ${sp + 45}`, `Rs. ${cp - profitAmt}`],
+      correct: 1,
+      explanation: `Selling Price (SP) = Cost Price (CP) * (100 + Profit%) / 100. Given CP = ${cp} and Profit = ${profitPct}%. SP = ${cp} * (100 + ${profitPct}) / 100 = Rs. ${sp}. \n\n*Real-Life Example*: If you buy a ${item} at a wholesale market for Rs. ${cp} and resell it online with a ${profi
+==================================================
+
+POSITION: 17979
+weight of ${count} students is ${oldAvg} kg. If a teacher weighing ${newVal} kg joins the group, what is the new average weight of the group?`,
+      options: [`${(newAvg + 1.5).toFixed(1)} kg`, `${(newAvg - 1.2).toFixed(1)} kg`, `${ans} kg`, `${(newAvg * 1.05).toFixed(1)} kg`],
+      correct: 2,
+      explanation: `Total weight initially = ${count} * ${oldAvg} = ${oldAvg * count} kg. New total weight = ${oldAvg * count} + ${newVal} = ${oldAvg * count + newVal} kg. Total members = ${count + 1}. New Average = ${oldAvg * count + newVal} / ${count
+==================================================
+
+POSITION: 19020
+    q: `What is the simple interest earned on a principal amount of Rs. ${p} at an annual interest rate of ${r}% over a period of ${t} years?`,
+      options: [`Rs. ${si - 25}`, `Rs. ${si + 40}`, `Rs. ${si}`, `Rs. ${si + 100}`],
+      correct: 2,
+      explanation: `Simple Interest (SI) = (P * R * T) / 100. P = ${p}, R = ${r}%, T = ${t} years. SI = (${p} * ${r} * ${t}) / 100 = Rs. ${si}. \n\n*Real-Life Example*: If you deposit Rs. ${p} in a savings cooperative scheme that guarantees ${r}% simple interest yearly, you will earn Rs. ${si} as profi
+==================================================
+
+POSITION: 19851
+ * factor;
+    
+    return {
+      q: `A sum of Rs. ${total} is divided between A and B in the ratio ${valA}:${valB}. What is the share of A?`,
+      options: [`Rs. ${shareA}`, `Rs. ${shareA + 30}`, `Rs. ${shareA - 20}`, `Rs. ${total - shareA}`],
+      correct: 0,
+      explanation: `Total parts = ${valA} + ${valB} = ${valA + valB}. Value of 1 part = ${total} / ${valA + valB} = ${factor}. Share of A = ${valA} parts * ${factor} = Rs. ${shareA}. \n\n*Real-Life Example*: If two business partners divide a profit of Rs. ${total} in a ratio of ${valA
+==================================================
+
+POSITION: 20769
+return {
+      q: `A train running at a speed of ${speedKmh} km/h crosses a stationary pole in ${t} seconds. What is the length of the train?`,
+      options: [`${length - 40} meters`, `${length} meters`, `${length + 50} meters`, `${length * 1.5} meters`],
+      correct: 1,
+      explanation: `Speed in m/s = ${speedKmh} * (5/18) = ${speedMs} m/s. Length of train (Distance) = Speed * Time = ${speedMs} * ${t} = ${length} meters. \n\n*Real-Life Example*: A railway system designer calculating crossing clearances determines that a train traveling at
+==================================================
+
+POSITION: 21608
+.
+    const ans = num1 * num2 + num3;
+    
+    return {
+      q: `Simplify the expression using BODMAS rules: ${num1} × ${num2} + ${num3} = ?`,
+      options: [`${ans - 10}`, `${ans + 15}`, `${num1 * (num2 + num3)}`, `${ans}`],
+      correct: 3,
+      explanation: `By BODMAS rules, perform multiplication before addition: ${num1} × ${num2} = ${num1 * num2}. Then perform addition: ${num1 * num2} + ${num3} = ${ans}. \n\n*Real-Life Example*: If you buy ${num2} cases of apples at Rs. ${num1} per case, and pay a flat cargo delivery fee of Rs. ${num3}
+==================================================
+
+POSITION: 22586
+    q: `Which of the following organic compounds will yield a silver mirror when treated with Ammoniacal Silver Nitrate (Tollens' reagent)?`,
+        options: ["Acetone", "Acetaldehyde", "Ethanol", "Diethyl ether"],
+        correct: 1,
+        explanation: `Ammoniacal Silver Nitrate is reduced to metallic silver (silver mirror) by aldehydes but not by ketones, alcohols, or ethers. Acetaldehyde is an aldehyde and reacts positively. \n\n*Real-Life Example*: Tollens' chemical reduction is used in crafting vintage silver mirrors by washing the glas
+==================================================
+
+POSITION: 23318
+tals = n * n;
+      return {
+        q: `What is the total number of atomic orbitals associated with the principal quantum number n = ${n}?`,
+        options: [`${orbitals}`, `${n * 2}`, `${orbitals + 2}`, `${n}`],
+        correct: 0,
+        explanation: `The total number of orbitals in a shell with principal quantum number n is given by the formula n². For n = ${n}, number of orbitals = ${n}² = ${orbitals}. \n\n*Real-Life Example*: Quantum mechanics rules determine how electrons pack in shells. For shell ${n}, there are exactly ${orbitals} se
+==================================================
+
+POSITION: 23958
+ "Periodic Table") {
+      return {
+        q: `Identify the element with the highest electronegativity value in the modern periodic table.`,
+        options: ["Oxygen", "Chlorine", "Fluorine", "Nitrogen"],
+        correct: 2,
+        explanation: `Fluorine is the most electronegative element on the Pauling scale (value 3.98) due to its small atomic radius and high nuclear attraction. \n\n*Real-Life Example*: Due to its extreme electronegativity, fluorine is highly reactive and forms robust bonds, which is why Teflon (fluorocarbon) coating is i
+==================================================
+
+POSITION: 24553
+  };
+    } else {
+      return {
+        q: `Which of the following molecules exhibits a planar triangular shape according to VSEPR theory?`,
+        options: ["Ammonia (NH₃)", "Boron trifluoride (BF₃)", "Water (H₂O)", "Methane (CH₄)"],
+        correct: 1,
+        explanation: `Boron trifluoride has 3 bond pairs and 0 lone pairs on the central Boron atom. It has sp² hybridization and forms a symmetric planar triangular geometry. \n\n*Real-Life Example*: The planar shape of molecules like BF₃ allows them to act as electrophiles in chemical catal
+==================================================
+
+POSITION: 25751
+ts:\n1. All ${item1} are ${item2}.\n2. No ${item2} is ${item3}.\n\nConclusions:\nI. No ${item1} is ${item3}.\nII. Some ${item2} are ${item1}.`,
+      options: ["Only conclusion I follows", "Only conclusion II follows", "Both conclusions I and II follow", "Neither conclusion follows"],
+      correct: 2,
+      explanation: `All ${item1} lie inside ${item2}. Since no ${item2} touches ${item3}, the circle of ${item1} cannot touch ${item3} either, so I follows. Also, there is a clear overlap of ${item2} with ${item1}, so II follows. Both follow. \n\
+==================================================
+
+POSITION: 27082
+q: `If the word '${word}' is coded as '${coded}' in a certain code language, how will the word '${targetWord}' be coded in the same language?`,
+      options: [`${targetCoded}`, `${targetCoded.substring(1) + targetCoded[0]}`, `None of the options`, `${targetWord.toLowerCase()}`],
+      correct: 0,
+      explanation: `The coding logic shifts each letter forward by +${shift} positions in the alphabet. Shifting the letters of '${targetWord}' forward by +${shift} yields '${targetCoded}'. \n\n*Real-Life Example*: Basic military ciphers (like the Cae
+==================================================
+
+POSITION: 27171
+ word '${targetWord}' be coded in the same language?`,
+      options: [`${targetCoded}`, `${targetCoded.substring(1) + targetCoded[0]}`, `None of the options`, `${targetWord.toLowerCase()}`],
+      correct: 0,
+      explanation: `The coding logic shifts each letter forward by +${shift} positions in the alphabet. Shifting the letters of '${targetWord}' forward by +${shift} yields '${targetCoded}'. \n\n*Real-Life Example*: Basic military ciphers (like the Caesar cipher) shift letters by a set key (+${shift}) to transmit private orders that are un
+==================================================
+
+POSITION: 28058
+  return {
+      q: `Pointing to a person, ${name} says: 'He/She is the only child of my ${relative}.' How is that person related to ${name}?`,
+      options: [`Brother/Sister`, `${relationName}`, `Cousin`, `Father/Mother`],
+      correct: 1,
+      explanation: `My ${relative}'s only child corresponds directly to my ${relationName}. \n\n*Real-Life Example*: In a family directory, introducing a guest as the only child of your mother's brother simply means he is your cousin, or if he is your father's sister's child, your cousin.`
+    };
+  } else 
+==================================================
+
+POSITION: 28909
+rom the entrance, turns right and walks ${dist2}m. What is the shortest distance between the student's final position and the starting point?`,
+      options: [`${(dist1 + dist2)}m`, `${(parseFloat(ansDist) + 3).toFixed(1)}m`, `${ansDist}m`, `${(dist1 - dist2 + 10)}m`],
+      correct: 2,
+      explanation: `The student's path forms a right-angled triangle. Hypotenuse = sqrt(${dist1}² + ${dist2}²) = sqrt(${dist1*dist1} + ${dist2*dist2}) = ${ansDist} meters. \n\n*Real-Life Example*: If a surveyor maps out a road turning right by 90 degrees, a str
+==================================================
+
+POSITION: 29655
+ different marks in an exam. B scored more than C but less than E. D scored less than C. A scored the highest. Who scored the second highest?`,
+      options: ["B", "C", "E", "D"],
+      correct: 2,
+      explanation: `Ranking: A is highest. B > C, and E > B. So A > E > B > C. D scored less than C, so A > E > B > C > D. The second highest score belongs to E. \n\n*Real-Life Example*: On a merit scholarship list, if student A gets Rank 1 and student E gets Rank 2, student E receives the second highest stipend.`
+    };
+  } else {
+    return {
+    
+==================================================
+
+POSITION: 30250
+a circle facing the center. P is opposite S. Q sits to the immediate left of P. T sits opposite Q. R is between S and T. Who sits opposite U?`,
+      options: ["R", "S", "P", "T"],
+      correct: 0,
+      explanation: `Arranging the circle clockwise: P, Q, U, S, R, T. R sits directly opposite U. \n\n*Real-Life Example*: Around a circular boardroom table with six directors, chairs are arranged symmetrically so Director R faces Director U for face-to-face negotiations.`
+    };
+  }
+}
+
+function generateEnglishQuestion(i, category = "Bank & Insuranc
+==================================================
+
+POSITION: 31074
+ `Which of the following cellular organelles is responsible for synthesizing adenosine triphosphate (ATP), the energy currency of the cell?`,
+        options: ["Lysosome", "Ribosome", "Mitochondria", "Golgi apparatus"],
+        correct: 2,
+        explanation: `Mitochondria carry out aerobic respiration, producing ATP via the electron transport chain, which is why they are called the powerhouses of the cell. \n\n*Real-Life Example*: Much like a hydroelectric power plant generates electricity to power a city, mitochondria generate ATP to fuel al
+==================================================
+
+POSITION: 31677
+c === "Genetics") {
+      return {
+        q: `A human cell undergoing normal meiosis will produce gametes containing how many chromosomes?`,
+        options: ["46 chromosomes", "23 chromosomes", "92 chromosomes", "12 chromosomes"],
+        correct: 1,
+        explanation: `Meiosis is a reduction division that halves the chromosome number from diploid (2n=46) to haploid (n=23) in sperm and egg cells. \n\n*Real-Life Example*: When egg and sperm cells fuse during fertilization, their 23 chromosomes combine to restore the standard 46 chromosomes i
+==================================================
+
+POSITION: 32283
+man Physiology") {
+      return {
+        q: `Which hormone is secreted by the beta cells of the pancreas to regulate blood glucose levels?`,
+        options: ["Glucagon", "Insulin", "Adrenaline", "Thyroxine"],
+        correct: 1,
+        explanation: `Insulin is produced by the pancreatic beta cells and lowers blood glucose by promoting its uptake into body cells and liver glycogen storage. \n\n*Real-Life Example*: After eating a sugary dessert, the pancreas releases insulin to keep blood sugar stable. A lack of insulin leads to diabetes.`
+   
+==================================================
+
+POSITION: 32850
+{
+      return {
+        q: `In an ecological pyramid, which trophic level represents primary consumers that feed directly on green plants?`,
+        options: ["First Trophic Level", "Second Trophic Level", "Third Trophic Level", "Fourth Trophic Level"],
+        correct: 1,
+        explanation: `Green plants (producers) occupy the first trophic level. Herbivores (primary consumers) feed on them and occupy the second trophic level. \n\n*Real-Life Example*: In a forest ecosystem, caterpillars and deer feed directly on green leaves, acting as the 
+==================================================
+
+POSITION: 33686
+History") {
+      return {
+        q: `The Battle of Plassey, which laid the foundation of British rule in India, was fought in which year?`,
+        options: ["1757", "1764", "1857", "1885"],
+        correct: 0,
+        explanation: `The Battle of Plassey was fought on June 23, 1757, between the Nawab of Bengal, Siraj-ud-Daulah, and the British East India Company led by Robert Clive. \n\n*Real-Life Example*: Historical battle victories, like Plassey, allowed private trading firms to assume administrative and tax revenue collecting roles over v
+==================================================
+
+POSITION: 34253
+
+      };
+    } else {
+      return {
+        q: `Which Article of the Indian Constitution guarantees the Right to Equality before the law?`,
+        options: ["Article 19", "Article 21", "Article 14", "Article 32"],
+        correct: 2,
+        explanation: `Article 14 of the Constitution states that the State shall not deny to any person equality before the law or the equal protection of the laws within India. \n\n*Real-Life Example*: Article 14 ensures that a high-ranking politician and an ordinary citizen are subjected to the same traffic la
+==================================================
+
+POSITION: 35400
+t item = items[i % items.length];
+    return {
+      q: `Identify the grammatically incorrect segment in the following sentence:\n"${item.s}"`,
+      options: [item.err, "No error", "was present in", "One of the"],
+      correct: 0,
+      explanation: `The segment "${item.err}" is incorrect and should be replaced with "${item.corr}". Subject-verb agreement rules require the verb to agree with the closer subject in neither/nor constructions. \n\n*Real-Life Example*: In editing business proposals or corporate emails, checking subject-verb agreeme
+==================================================
+
+POSITION: 36057
+") {
+    return {
+      q: `Fill in the blank with the most appropriate option:\n"Due to heavy rains, the match was _______ until next week."`,
+      options: ["put off", "put out", "put up", "put in"],
+      correct: 0,
+      explanation: `The phrasal verb 'put off' means to postpone or delay. In this context, the match was postponed. \n\n*Real-Life Example*: In project management, when critical components are delayed, the launch is 'put off' to allow schedules to align.`
+    };
+  } else if (topic === "Synonyms & Antonyms") {
+    return {
+    
+==================================================
+
+POSITION: 36515
+chedules to align.`
+    };
+  } else if (topic === "Synonyms & Antonyms") {
+    return {
+      q: `What is the synonym of the word 'MITIGATE'?`,
+      options: ["Aggravate", "Alleviate", "Prolong", "Increase"],
+      correct: 1,
+      explanation: `'Mitigate' means to make less severe, serious, or painful. 'Alleviate' is its direct synonym. \n\n*Real-Life Example*: When constructing coastal breakwaters, engineers seek to 'mitigate' (alleviate) the damage caused by heavy wave erosion during storms.`
+    };
+  } else {
+    return {
+      q: `Correc
+==================================================
+
+POSITION: 37018
+    };
+  } else {
+    return {
+      q: `Correct the underlined portion of the sentence: "Having worked all night, the report was completed."`,
+      options: [
+        "Having worked all night, he completed the report.",
+        "Working all night, the report was completed.",
+        "The report was completed after working all night.",
+        "Having worked all night, completion of the report occurred."
+      ],
+      correct: 0,
+      explanation: `The original sentence contains a dangling modifier. The subject of 'having worked' must be a p
+==================================================
+
+POSITION: 38385
+light in vacuum is approximately 299,792,458 m/s, or 3 × 10⁸ m/s." }
+    ];
+    const item = gsQ[i % gsQ.length];
+    return {
+      q: item.q,
+      options: item.opts,
+      correct: item.corr,
+      explanation: `${item.exp} \n\n*Real-Life Example*: Magnesium gives leaves their green color. Without it, plants suffer from chlorosis, yellowing because they cannot make chlorophyll.`
+    };
+  }
+
+  if (category === "UPSC / Civil") {
+    // General Studies - Geography & Indian Economy
+    const civilQ = [
+      { q: "Which is the longest river tha
+==================================================
+
+POSITION: 39454
+ces for goods and services rises, eroding purchasing power." }
+    ];
+    const item = civilQ[i % civilQ.length];
+    return {
+      q: item.q,
+      options: item.opts,
+      correct: item.corr,
+      explanation: `${item.exp} \n\n*Real-Life Example*: When inflation occurs, a basket of groceries that cost Rs. 1,000 last year might cost Rs. 1,070 this year, reducing the value of your cash savings.`
+    };
+  }
+
+  if (category === "State Exams") {
+    // Andhra Pradesh / Telangana State GK
+    const stateQ = [
+      { q: "Which sacred river flows
+==================================================
+
+POSITION: 40593
+sh (1956-1960) and later became the 6th President of India." }
+    ];
+    const item = stateQ[i % stateQ.length];
+    return {
+      q: item.q,
+      options: item.opts,
+      correct: item.corr,
+      explanation: `${item.exp} \n\n*Real-Life Example*: Rajahmundry hosts the massive Godavari Pushkaram festival every 12 years along the banks of the Godavari River, attracting millions of pilgrims.`
+    };
+  }
+
+  // Standard General/Banking Awareness (Banking, SSC, Railways)
+  const bankingQ = [
+    { q: "What does the term 'Repo Rate' stand for in
+==================================================
+
+POSITION: 41622
+dia (IRDAI) regulates and licenses the insurance sector in India." }
+  ];
+  const item = bankingQ[i % bankingQ.length];
+  return {
+    q: item.q,
+    options: item.opts,
+    correct: item.corr,
+    explanation: `${item.exp} \n\n*Real-Life Example*: When the RBI increases the Repo Rate, commercial banks borrow at higher costs. They pass this cost to consumers, increasing home and car loan EMI interest rates.`
+  };
+}
+
+function generateQuestionsPool(category = "Bank & Insurance") {
+  const pool = [];
+  for (let i = 0; i < 400; i++) {
+    if (i < 1
+==================================================
+
+POSITION: 47254
+the question and identify which data columns or lines are required.
+* Step C: Use rough approximations instead of precise long divisions to eliminate options quickly.`;
+  }
+  
+  if (normName.includes("series")) {
+    return `Master the core pattern recognition rules for Missing and Wrong number series in ${courseTitle}. This handbook covers difference patterns, double differences, geometric progressions, prime number series, and solving heuristics.
+
+### 1. Common Series Patterns
+* Arithmetic/Difference Series: Constant difference between terms.
+==================================================
+
+POSITION: 124212
+ngine] Error saving responses:", err);
+    res.status(500).json({ error: "Failed to submit responses to database." });
+  }
+});
+
+const cleanOptions = (options) => {
+  if (!Array.isArray(options)) return [];
+  const seenTexts = new Set();
+  const uniqueOptions = [];
+  const validIds = ["A", "B", "C", "D"];
+  
+  options.forEach(o => {
+    let text = "";
+    if (typeof o === 'object' && o !== null) {
+      text = (o.text || o.option_text || "").trim();
+    } else {
+      text = String(o).trim();
+    }
+    
+    if (text && !seenTexts.has(text.toLowe
+==================================================
+
+POSITION: 124247
+r);
+    res.status(500).json({ error: "Failed to submit responses to database." });
+  }
+});
+
+const cleanOptions = (options) => {
+  if (!Array.isArray(options)) return [];
+  const seenTexts = new Set();
+  const uniqueOptions = [];
+  const validIds = ["A", "B", "C", "D"];
+  
+  options.forEach(o => {
+    let text = "";
+    if (typeof o === 'object' && o !== null) {
+      text = (o.text || o.option_text || "").trim();
+    } else {
+      text = String(o).trim();
+    }
+    
+    if (text && !seenTexts.has(text.toLowerCase())) {
+      seenTexts.add(tex
+==================================================
+
+POSITION: 124373
+ {
+  if (!Array.isArray(options)) return [];
+  const seenTexts = new Set();
+  const uniqueOptions = [];
+  const validIds = ["A", "B", "C", "D"];
+  
+  options.forEach(o => {
+    let text = "";
+    if (typeof o === 'object' && o !== null) {
+      text = (o.text || o.option_text || "").trim();
+    } else {
+      text = String(o).trim();
+    }
+    
+    if (text && !seenTexts.has(text.toLowerCase())) {
+      seenTexts.add(text.toLowerCase());
+      uniqueOptions.push({
+        id: validIds[uniqueOptions.length] || String.fromCharCode(65 + uniqueOpti
+==================================================
+
+POSITION: 130084
+  ...q,
+              section: sec.name
+            });
+          }
+        }
+      });
+
+      return mockQuestions.map(q => ({
+        ...q,
+        options: cleanOptions(q.options)
+      }));
+    }
+  }
+
+  const filtered = questions.filter(q => {
+    const fileClean = q.source_file ? q.source_file.toLowerCase().replace(/[^a-z0-9]+/g, '') : '';
+    const queryClean = sub_type ? sub_type.toLowerCase().replace(/[^a-z0-9]+/g, '') : '';
+    const isSpecificFileQuery = queryClean.length > 15;
+
+    if (isSpecificFileQuery) {
+      const fileCleanNoEx
+==================================================
+
+POSITION: 130108
+ction: sec.name
+            });
+          }
+        }
+      });
+
+      return mockQuestions.map(q => ({
+        ...q,
+        options: cleanOptions(q.options)
+      }));
+    }
+  }
+
+  const filtered = questions.filter(q => {
+    const fileClean = q.source_file ? q.source_file.toLowerCase().replace(/[^a-z0-9]+/g, '') : '';
+    const queryClean = sub_type ? sub_type.toLowerCase().replace(/[^a-z0-9]+/g, '') : '';
+    const isSpecificFileQuery = queryClean.length > 15;
+
+    if (isSpecificFileQuery) {
+      const fileCleanNoExt = fileClean.replace(/(
+==================================================
+
+POSITION: 132023
+{
+    const shuffledSec = shuffle(sections[secName]);
+    finalQuestions.push(...shuffledSec);
+  }
+
+  return finalQuestions.map(q => ({
+    ...q,
+    options: cleanOptions(q.options)
+  }));
+};
+
+app.get("/api/exam/fetch-questions", async (req, res) => {
+  const { exam_type, sub_type } = req.query;
+  try {
+    const questions = await getMockEligibleQuestions(exam_type, sub_type);
+    console.log(`[Exam Engine] Served ${questions.length} segregated, cross-shuffled mock questions for Type: ${exam_type}, Sub-Type: ${sub_type}`);
+    res.json({ succe
+==================================================
+
+POSITION: 132047
+= shuffle(sections[secName]);
+    finalQuestions.push(...shuffledSec);
+  }
+
+  return finalQuestions.map(q => ({
+    ...q,
+    options: cleanOptions(q.options)
+  }));
+};
+
+app.get("/api/exam/fetch-questions", async (req, res) => {
+  const { exam_type, sub_type } = req.query;
+  try {
+    const questions = await getMockEligibleQuestions(exam_type, sub_type);
+    console.log(`[Exam Engine] Served ${questions.length} segregated, cross-shuffled mock questions for Type: ${exam_type}, Sub-Type: ${sub_type}`);
+    res.json({ success: true, count: questio
+==================================================
+
+POSITION: 151765
+ion, organization, offset = 0, limit = 20 } = req.query;
+  const filter = {};
+  
+  if (search) {
+    filter.$or = [
+      { title: { $regex: search, $options: "i" } },
+      { category: { $regex: search, $options: "i" } }
+    ];
+  }
+  if (state) filter.state = state;
+  if (qualification) filter.qualification = qualification;
+  if (organization) filter.organization = organization;
+
+  try {
+    const jobs = await Job.find(filter)
+      .sort({ created_at: -1 })
+      .skip(parseInt(offset))
+      .limit(parseInt(limit));
+    res.json(jobs);
+  } c
+==================================================
+
+POSITION: 151820
+;
+  const filter = {};
+  
+  if (search) {
+    filter.$or = [
+      { title: { $regex: search, $options: "i" } },
+      { category: { $regex: search, $options: "i" } }
+    ];
+  }
+  if (state) filter.state = state;
+  if (qualification) filter.qualification = qualification;
+  if (organization) filter.organization = organization;
+
+  try {
+    const jobs = await Job.find(filter)
+      .sort({ created_at: -1 })
+      .skip(parseInt(offset))
+      .limit(parseInt(limit));
+    res.json(jobs);
+  } catch (e) {
+    res.status(500).json({ error: e.message 
+==================================================
+
+POSITION: 169633
+lse if (cleanLetter === "d") correctIndex = 3;
+        else if (cleanLetter === "e") correctIndex = 4;
+
+        const optionStrings = Array.isArray(q.options)
+          ? q.options.map(o => {
+              if (typeof o === "object" && o !== null) {
+                return o.text || o.option_text || "";
+              }
+              return String(o);
+            })
+          : [];
+        let questionText = q.question_text || q.q;
+        if (questionText && questionText.startsWith("ParsedQuestion:")) {
+          questionText = questionText.repla
+==================================================
+
+POSITION: 169656
+ "d") correctIndex = 3;
+        else if (cleanLetter === "e") correctIndex = 4;
+
+        const optionStrings = Array.isArray(q.options)
+          ? q.options.map(o => {
+              if (typeof o === "object" && o !== null) {
+                return o.text || o.option_text || "";
+              }
+              return String(o);
+            })
+          : [];
+        let questionText = q.question_text || q.q;
+        if (questionText && questionText.startsWith("ParsedQuestion:")) {
+          questionText = questionText.replace("ParsedQuestion:", "
+==================================================
+
+POSITION: 171212
+e: {
+              category: mappedExamType || "General",
+              section: q.section || "General",
+              q: questionText,
+              options: optionStrings,
+              correct: correctIndex !== -1 ? correctIndex : 0,
+              correct_letter: letter.toUpperCase() || "A",
+              explanation: q.explanation || "",
+              exam_type: mappedExamType,
+              sub_type: mappedSubType,
+              question_number: q.question_number,
+              source_file: filename,
+              is_mock_eligible: true,
+ 
+==================================================
+
+POSITION: 176041
+'d') correctIndex = 3;
+      else if (cleanLetter === 'e') correctIndex = 4;
+
+      if (correctIndex === -1) {
+        continue;
+      }
+
+      const options = [];
+      if (row.option_a) options.push(String(row.option_a).trim());
+      if (row.option_b) options.push(String(row.option_b).trim());
+      if (row.option_c) options.push(String(row.option_c).trim());
+      if (row.option_d) options.push(String(row.option_d).trim());
+      if (row.option_e) options.push(String(row.option_e).trim());
+
+      if (options.length < 2) {
+        continue;
+
+==================================================
+
+POSITION: 176079
+cleanLetter === 'e') correctIndex = 4;
+
+      if (correctIndex === -1) {
+        continue;
+      }
+
+      const options = [];
+      if (row.option_a) options.push(String(row.option_a).trim());
+      if (row.option_b) options.push(String(row.option_b).trim());
+      if (row.option_c) options.push(String(row.option_c).trim());
+      if (row.option_d) options.push(String(row.option_d).trim());
+      if (row.option_e) options.push(String(row.option_e).trim());
+
+      if (options.length < 2) {
+        continue;
+      }
+
+      mappedQuestions.push({
+
+==================================================
+
+POSITION: 176146
+-1) {
+        continue;
+      }
+
+      const options = [];
+      if (row.option_a) options.push(String(row.option_a).trim());
+      if (row.option_b) options.push(String(row.option_b).trim());
+      if (row.option_c) options.push(String(row.option_c).trim());
+      if (row.option_d) options.push(String(row.option_d).trim());
+      if (row.option_e) options.push(String(row.option_e).trim());
+
+      if (options.length < 2) {
+        continue;
+      }
+
+      mappedQuestions.push({
+        category: row.exam_type || "General",
+        section: row.
+==================================================
+
+POSITION: 176213
+ (row.option_a) options.push(String(row.option_a).trim());
+      if (row.option_b) options.push(String(row.option_b).trim());
+      if (row.option_c) options.push(String(row.option_c).trim());
+      if (row.option_d) options.push(String(row.option_d).trim());
+      if (row.option_e) options.push(String(row.option_e).trim());
+
+      if (options.length < 2) {
+        continue;
+      }
+
+      mappedQuestions.push({
+        category: row.exam_type || "General",
+        section: row.section || "General",
+        q: String(questionText).trim(),
+     
+==================================================
+
+POSITION: 176280
+ (row.option_b) options.push(String(row.option_b).trim());
+      if (row.option_c) options.push(String(row.option_c).trim());
+      if (row.option_d) options.push(String(row.option_d).trim());
+      if (row.option_e) options.push(String(row.option_e).trim());
+
+      if (options.length < 2) {
+        continue;
+      }
+
+      mappedQuestions.push({
+        category: row.exam_type || "General",
+        section: row.section || "General",
+        q: String(questionText).trim(),
+        options: options,
+        correct: correctIndex,
+        correct
+==================================================
+
+POSITION: 176347
+ (row.option_c) options.push(String(row.option_c).trim());
+      if (row.option_d) options.push(String(row.option_d).trim());
+      if (row.option_e) options.push(String(row.option_e).trim());
+
+      if (options.length < 2) {
+        continue;
+      }
+
+      mappedQuestions.push({
+        category: row.exam_type || "General",
+        section: row.section || "General",
+        q: String(questionText).trim(),
+        options: options,
+        correct: correctIndex,
+        correct_letter: String(correctLetter).trim().toUpperCase(),
+        explan
+==================================================
+
+POSITION: 176401
+());
+      if (row.option_d) options.push(String(row.option_d).trim());
+      if (row.option_e) options.push(String(row.option_e).trim());
+
+      if (options.length < 2) {
+        continue;
+      }
+
+      mappedQuestions.push({
+        category: row.exam_type || "General",
+        section: row.section || "General",
+        q: String(questionText).trim(),
+        options: options,
+        correct: correctIndex,
+        correct_letter: String(correctLetter).trim().toUpperCase(),
+        explanation: String(row.explanation || "").trim(),
+        e
+==================================================
+
+POSITION: 176616
+tions.push({
+        category: row.exam_type || "General",
+        section: row.section || "General",
+        q: String(questionText).trim(),
+        options: options,
+        correct: correctIndex,
+        correct_letter: String(correctLetter).trim().toUpperCase(),
+        explanation: String(row.explanation || "").trim(),
+        exam_type: row.exam_type || "General",
+        sub_type: row.sub_type || "Mock Test",
+        question_number: parseInt(row.question_number || row.q_num) || 1,
+        source_file: req.file.originalname,
+        is_m
+==================================================
+
+POSITION: 176625
+h({
+        category: row.exam_type || "General",
+        section: row.section || "General",
+        q: String(questionText).trim(),
+        options: options,
+        correct: correctIndex,
+        correct_letter: String(correctLetter).trim().toUpperCase(),
+        explanation: String(row.explanation || "").trim(),
+        exam_type: row.exam_type || "General",
+        sub_type: row.sub_type || "Mock Test",
+        question_number: parseInt(row.question_number || row.q_num) || 1,
+        source_file: req.file.originalname,
+        is_mock_eligi
+==================================================

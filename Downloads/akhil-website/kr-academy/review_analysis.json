@@ -1,0 +1,54 @@
+{
+  "SCANNED_PAGE_OCR_REQUIRED": {
+    "count": 16,
+    "percentage": 0.7,
+    "examples": [
+      "SSC-CGL-Tier-2-Quants-18th-November-2020 (1).pdf",
+      "SSC-CGL-Tier-2-Quants-18th-November-2020.pdf",
+      "SSC-CGL-Tier-2-Quants-29th-January-2022 (1).pdf"
+    ],
+    "recommended_fix": "Implement upstream OCR layer using Tesseract/Vision API."
+  },
+  "MISSING_OPTION": {
+    "count": 680,
+    "percentage": 30.7,
+    "examples": [
+      "1782989033995-RRB-NTPC-UG-Question-Paper-7-May-2026-S2eng.-exam.pdf",
+      "1782989034009-RRB-NTPC-UG-Question-Paper-7-May-2026-S3eng.-exam.pdf",
+      "1782989034021-RRB-NTPC-UG-Question-Paper-16-June-2026-Shift-3-exam.pdf"
+    ],
+    "recommended_fix": "Refine geometry bands to split grouped columns properly."
+  },
+  "MISSING_ANSWER_KEY": {
+    "count": 680,
+    "percentage": 30.7,
+    "examples": [
+      "1782989033995-RRB-NTPC-UG-Question-Paper-7-May-2026-S2eng.-exam.pdf",
+      "1782989034009-RRB-NTPC-UG-Question-Paper-7-May-2026-S3eng.-exam.pdf",
+      "1782989034021-RRB-NTPC-UG-Question-Paper-16-June-2026-Shift-3-exam.pdf"
+    ],
+    "recommended_fix": "Map secondary highlight colors and check candidate chosen answers."
+  },
+  "NO_ANSWER": {
+    "count": 0,
+    "percentage": 0.0,
+    "examples": [],
+    "recommended_fix": "Allow fallback chosen option mapping if green highlights are missing."
+  },
+  "Low Confidence": {
+    "count": 837,
+    "percentage": 37.8,
+    "examples": [
+      "1782989033995-RRB-NTPC-UG-Question-Paper-7-May-2026-S2eng.-exam.pdf",
+      "1782989034009-RRB-NTPC-UG-Question-Paper-7-May-2026-S3eng.-exam.pdf",
+      "1782989034021-RRB-NTPC-UG-Question-Paper-16-June-2026-Shift-3-exam.pdf"
+    ],
+    "recommended_fix": "Adjust confidence scoring thresholds for long statement questions."
+  },
+  "Unknown": {
+    "count": 0,
+    "percentage": 0.0,
+    "examples": [],
+    "recommended_fix": "Audit individual question statement boundaries."
+  }
+}

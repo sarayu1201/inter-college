@@ -1,0 +1,3694 @@
+{
+  "parser_version": "V2.0.0",
+  "config_version": "1.0.0",
+  "publisher": "CRACKU",
+  "strategy": "CrackuStrategy",
+  "metrics": {
+    "pages_processed": 69,
+    "pages_failed": 0,
+    "questions_parsed": 187,
+    "accepted": 4,
+    "needs_review": 183,
+    "rejected": 0,
+    "duplicates": 0,
+    "average_confidence": 65.74866310160428,
+    "publisher": "CRACKU",
+    "strategy": "CrackuStrategy",
+    "processing_time_ms": 15722.350597381592,
+    "peak_memory_mb": 0.0
+  },
+  "questions": [
+    {
+      "question_id": "bb29269ccff3f7be",
+      "question_number": 1,
+      "question": "[PASSAGE] Directions : In each of the following questions, select the related letters/word/number from the given alternatives. [QUESTION] ACEG:SUWY::BDFH:? A TVZX B RTZV C TVXZ D RTVZ",
+      "options": [],
+      "answer": "C",
+      "explanation": "Observing ACEG and BDFH we deduce the analogy that the alphabets are increased by 1\nA + 1 = B , C + 1 = D , E + 1 = F , G + 1 = H\nTherefore applying the same analogy to SUWY we get \nS + 1 = T , U + 1 = V , W + 1 = X , Y + 1 = Z\nSSC CGL Free Mock Test",
+      "page": 2,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "2353b8bc37bf35a2",
+      "question_number": 2,
+      "question": "M/AC:N/AD::O/AE:? A P/AF B Q/AB C P/AC D R/AD",
+      "options": [],
+      "answer": "A",
+      "explanation": "Observing the question we can deduce the analogy that the alphabets at the extremes are increasing by 1 and \"/A\" remains constant.\nTherefore O + 1 = P , E + 1 = F\nP/AF",
+      "page": 2,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a7aad5528bb1cd9d",
+      "question_number": 3,
+      "question": "5:27::9:? A 83 B 81 C 36 D 18",
+      "options": [],
+      "answer": "A",
+      "explanation": "5 + 2 = 25 + 2 = 27\n9 + 2 = 81 + 2 = 83",
+      "page": 2,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "7b438a2accfaaab9",
+      "question_number": 4,
+      "question": "6:12::10:? A 6 B 17 C 20 D 30",
+      "options": [
+        {
+          "id": "A",
+          "text": "ACEG:SUWY::BDFH:? A TVZX B RTZV C TVXZ D RTVZ Answer: C Explanation: Observing ACEG and BDFH we deduce the analogy that the alphabets are increased by 1 A + 1 = B , C + 1 = D , E + 1 = F , G + 1 = H Therefore applying the same analogy to SUWY we get S + 1 = T , U + 1 = V , W + 1 = X , Y + 1 = Z SSC CGL Free Mock Test",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "M/AC:N/AD::O/AE:? A P/AF B Q/AB C P/AC D R/AD Answer: A Explanation: Observing the question we can deduce the analogy that the alphabets at the extremes are increasing by 1 and \"/A\" remains constant. Therefore O + 1 = P , E + 1 = F P/AF",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "5:27::9:? A 83 B 81 C 36 D 18 Answer: A Explanation: 5 + 2 = 25 + 2 = 27 9 + 2 = 81 + 2 = 83",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "6:12::10:?",
+          "is_correct": false
+        }
+      ],
+      "answer": "D",
+      "explanation": "=\n12\n6\na\n10\na =\n=\n6\n10∗12\n20\nSo,\nSSC CGL Previous Papers (DOWNLOAD PDF)",
+      "page": 2,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 100,
+      "status": "ok",
+      "validation_errors": [],
+      "review_question_text": false,
+      "review_options": false,
+      "review_answer_key": false
+    },
+    {
+      "question_id": "8fc154119ff61e13",
+      "question_number": 5,
+      "question": "ABE:8::KLO:? A 37 B 39 C 38 D 36",
+      "options": [],
+      "answer": "C",
+      "explanation": "Analogy - Alphanumeric series\nSo A = 1 , B = 2 , E = 5\nA + B + E = 8\nTherefore  K = 11 , L = 12 , O = 15\nK + L + O = 38",
+      "page": 3,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "fc858b66421a39a9",
+      "question_number": 6,
+      "question": "Sty:Pig::Byre:? A Eagle B Cow C Tiger D Hen",
+      "options": [],
+      "answer": "B",
+      "explanation": "Pig lives in a sty and Cow lives in a Byre",
+      "page": 3,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "d199307083e68f82",
+      "question_number": 7,
+      "question": "Patrol:Security::Insurance:? A Money B Policy C Savings D Protection",
+      "options": [],
+      "answer": "",
+      "explanation": "First ensures the second\nPatrol ensure security, similarly insurance ensures protection.\n25 SSC CHSL Mocks for just Rs. 149",
+      "page": 3,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "668fc82ea8a57a54",
+      "question_number": 8,
+      "question": "ADBC:EHFG::ILJK:? A MOPN B MPNO C ORPQ D MPON",
+      "options": [],
+      "answer": "B",
+      "explanation": "ADBC : EHFG\nA + 4 = E\nD + 4 = H\nB + 4 = F\nC + 4 = G\nFollowing the same analogy\nI + 4 = M\nL + 4 = P\nJ + 4 = N\nK + 4 = O\nInstructions [9 - 14 ]",
+      "page": 4,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "0809b451f5d6744f",
+      "question_number": 9,
+      "question": "[PASSAGE] Directions :In each of the following questions, select the one which is different from the other three responses. [QUESTION] Arrange the following words according to the dictionary ? 1. Inventory 2. Involuntary 3. Invisible 4. Invariable 5. Investigate A 4, 2, 5, 3, 1 B 4, 5, 1, 3, 2 C 2, 5, 4, 1, 3 D 4, 1, 5, 3, 2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inventory 2, 5, 3, 5, 1, 3, 5, 4, 1, 1, 5, 3, the first has 'a' 5 have before 3 word th rd the required",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "Involuntary alphabets the fourth as their fourth hence it the fourth order is",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "Invisible all the words so letter, so in and it",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "Invariable are inv, the first have to order and fourth",
+          "is_correct": false
+        },
+        {
+          "id": "E",
+          "text": "Investigate need to start checking with the fourth alphabet. order. their fifth letters which are 'n' and 's'. is third in the order. the order.",
+          "is_correct": false
+        }
+      ],
+      "answer": "D",
+      "explanation": "Since the first three alphabets of all the words are inv, we need to start checking with the fourth alphabet.\n4\nword has 'a' as the fourth alphabet so it is the first in the order.\n1 and 5 have 'e' as their fourth letter, so we have to check their fifth letters which are 'n' and 's'.\n'n' comes before 's', hence it is second in the order and fifth is third in the order.\nIn the 3 word 'i' is the fourth letter and it comes fourth in the order.\nth\nst\nth\nrd\nHence the required order is 4,1,5,3,2",
+      "page": 6,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 100,
+      "status": "ok",
+      "validation_errors": [],
+      "review_question_text": false,
+      "review_options": false,
+      "review_answer_key": false
+    },
+    {
+      "question_id": "6a263eebb3e3b6b5",
+      "question_number": 10,
+      "question": "Find the next two letters in the given series. B C E H L ? ? A XY B MN C QW D OP",
+      "options": [],
+      "answer": "C",
+      "explanation": "The  order is B + 1 = C\nC + 2 = E\nE + 3 = H\n                  H + 4 = L\nSo the next term would be L + 5 = Q\nQ + 6 = W\n1500 + Free Must Solved SSC Questions (With Solutions)",
+      "page": 6,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "888d19c4543084ad",
+      "question_number": 11,
+      "question": "Which one set of letters when sequentially placed at the gaps in the given letter series shall complete it ? a_ b_ a_ _n_bb_abbn A abnabb B bnbban C bnbbna D babban",
+      "options": [],
+      "answer": "B",
+      "explanation": "The pattern is abbn\nSo the first two blanks in a_b_ should be filled with b and n\nThe next two blanks a_ _ n should be filled with b and b\nThe next two blanks in _bb_ should be filled with a and n.\nSo the required letters are b,n,b,b,a and n.",
+      "page": 7,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "851bfb8d4f703f2d",
+      "question_number": 12,
+      "question": "Find out a set of numbers amongst the four sets of numbers given in the alternatives, which is the most similar to the numbers given in the question. Given:(6, 30, 90) A 6, 42, 86 B 7, 42, 218 C 6, 24, 70 D 8, 48, 192",
+      "options": [],
+      "answer": "D",
+      "explanation": "6 × 5 = 30, 6 ×\n×\n2\n6\n5 = 90\nThe relation between 6,30 and 90 is\n8 × 6 = 48, 8 ×\n×\n2\n8\n6 = 192\nSo verifying option D, we get",
+      "page": 7,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "c96f2eb783db853f",
+      "question_number": 13,
+      "question": "Which one number is wrong in the given series? 126, 98, 70, 41, 14 A 98 B 70 C 126 D 41",
+      "options": [],
+      "answer": "D",
+      "explanation": "Sum of the alphabets in each of the number is\n1+2+6 = 9\n9 + 8 = 17 , 1 + 7 = 8\n7 + 0 = 7\n4 + 1 = 5 ≠ 6\n1 + 4 = 5\nHence fouth number is the odd one in the series and option D is the right choice.\nGeneral Science Notes for SSC CGL",
+      "page": 7,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "b83ae31fba67eb3f",
+      "question_number": 14,
+      "question": "Arrange the following in the meaningful/logical order 1. Exhaust 2. Night 3. Day 4. Sleep 5. Work A 1,3,5,2,4 B 3,5, 1,4,2 C 3, 5, 1, 2, 4 D 3, 5, 2, 1, 4",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exhaust 1,4,2 5, 1, 5, 2, begins to work the order",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "Night with get 3,5,1,2,4. 18 ]",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "Day day.",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "Sleep by night.",
+          "is_correct": false
+        },
+        {
+          "id": "E",
+          "text": "Work Then go to sleep.",
+          "is_correct": false
+        }
+      ],
+      "answer": "C",
+      "explanation": "Everything begins with the day.\nWe go to work and get exhausted by night. Then go to sleep.\nHence the order is 3,5,1,2,4.\nInstructions [15 - 18 ]",
+      "page": 8,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 100,
+      "status": "ok",
+      "validation_errors": [],
+      "review_question_text": false,
+      "review_options": false,
+      "review_answer_key": false
+    },
+    {
+      "question_id": "e295fb0edb739730",
+      "question_number": 15,
+      "question": "[PASSAGE] Directions :In each of the following questions, a series is given with one term missing. Choose the correct alternative from the given ones that will complete the series. [QUESTION] 3, 4, 7, 11, 18, 29,? A 31 B 39 C 43 D 47",
+      "options": [],
+      "answer": "D",
+      "explanation": "The series is fibonacci with the succeeding number being the sum of two preceeding numbers.\n3 + 4 = 7\n4 + 7 = 11\n7 + 11 = 18\n11 + 18 = 29\n18 + 29 = 47",
+      "page": 8,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "d58c5a9e17935173",
+      "question_number": 16,
+      "question": "AGMSY, CIOUA, EKQWC, ? , IOUAG, KQWCI A GMSYE B FMSYE C GNSYD D FMYES",
+      "options": [],
+      "answer": "A",
+      "explanation": "AGMSY, CIOUA, EKQWC, ? , IOUAG, KQWCI\nA + 2 = C , G + 2 = I , M + 2 = O , S + 2 = U, Y + 2 = A\nC + 2 = E , I + 2 = K , O + 2 = Q , U + 2 = W , A + 2 = C\nE + 2 = G , K + 2 = M , Q + 2 = S , W + 2 = Y , C + 2 = E\nSo GMSYE is the right answer and option A is the right choice.\nFree SSC Study Material (18,000 Solved Questions)",
+      "page": 8,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a7a63b63e103d052",
+      "question_number": 17,
+      "question": "975, 864, 753, 642, ? A 431 B 314 C 531 D 532",
+      "options": [],
+      "answer": "C",
+      "explanation": "975 - 111 = 864 , 864 - 111 = 753, 753 - 111 = 642, 642 - 111 = 531",
+      "page": 9,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "ce3748d41a56a53d",
+      "question_number": 18,
+      "question": "8, 24, 12, ? , 18,54 A 28 B 36 C 46 D 38",
+      "options": [],
+      "answer": "B",
+      "explanation": "8 × 3 = 24,\n=\n2\n24\n12, 12 × 3 = 36,\n=\n2\n36\n18, 18 × 3 = 54\nThe pattern in\nSo 36 should come in place of the question mark and option B is the right choice.",
+      "page": 9,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "3033cc38d58789f4",
+      "question_number": 19,
+      "question": "Ashok's mother was 3 times as old as Ashok 5 years ago. After 5 years she will be twice as old as Ashok. How old is Ashok today ? A 10 years B 15 years C 20 years D 25 years",
+      "options": [],
+      "answer": "B",
+      "explanation": "Let Ashok's present age be A and his mother's present age be M\nFive year ago they are A-5, M-5\nSo M - 5 = 3(A - 5)\nM + 5 = 2(A + 5)\nSubtracting both the equations above we get A =15\nSSC Exam Free Videos (Youtube)",
+      "page": 9,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "6a561a98f54c6943",
+      "question_number": 20,
+      "question": "M is the son of P. Q is the granddaughter of O, who is the husband of P. How is M related to O? A Son B Daughter C Mother D Father",
+      "options": [],
+      "answer": "A",
+      "explanation": "M is the son of P and O is the husband of O, therefore M is the son of O.",
+      "page": 10,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "ef025645d501f2c2",
+      "question_number": 21,
+      "question": "In a row of boys, Srinath is 7th from the left and Venkat is 12th from the right. If they interchange their positions, Srinath becomes 22nd from the left. How many boys are there in the row ? A 19 B 31 C 33 D 34",
+      "options": [],
+      "answer": "C",
+      "explanation": "After interchanging position 12th position from right will be 22nd position from left\nHence total no. of students will be 22+11 = 33",
+      "page": 10,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "8a17766ba02e1b51",
+      "question_number": 22,
+      "question": "From the given alternative words, select the word which cannot be formed using the letters of the given word given: IMPASSIONABLE A IMPASSABLE B IMPOSSIBLE C IMPASSIVE D IMPASSION",
+      "options": [],
+      "answer": "C",
+      "explanation": "In option C, letter V couldn't be available from letters of word IMPASSIONABLE.\nSSC Free Preparation App",
+      "page": 10,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "c1a12b0bffee1395",
+      "question_number": 23,
+      "question": "Only one meaningful word can be formed by rearranging the letter of the given jumbled word. Find out that word. Given:MUSPOPAPOTIH A METAMORPHIC B PHILANTHROPIST C HIPPOCAMPUS D HIPPOPOTAMUS",
+      "options": [],
+      "answer": "D",
+      "explanation": "Only in option D, HIPPOPOTAMUS , all the letters are available in word MUSPOPAPOTIH",
+      "page": 10,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "9b44121036c043aa",
+      "question_number": 24,
+      "question": "Which number is wrong in the given series ? 1, 9, 25, 50, 81 A 1 B 25 C 50 D 81",
+      "options": [],
+      "answer": "C",
+      "explanation": "1 =\n2\n1\n3 =\n2\n9\n5 =\n2\n25\n7 =\n2\n49\n50\n9 =\n2\n81\nnot",
+      "page": 11,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "9d63eef40882f467",
+      "question_number": 25,
+      "question": "A bus leaves Delhi with half the number of women as men. At Meerut, ten men get down and five women get in. Now there are equal number of men and women. How many passengers boarded the bus initially at Delhi ? A 36 B 45 C 15 D 30",
+      "options": [],
+      "answer": "B",
+      "explanation": "x\n2\nx\nlet's say intially men were  so women will be\nx −10\n+\n2\nx\n5\nx −10\n+\n2\nx\n5\nx\nAfter getting in and leaving bus men will be \n and women will be\nso \n =\nor  = 30 (men) and women will be 15\nTotal persons who boarded bus = 45\nDaily Free SSC Practice Set",
+      "page": 11,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "93106e4b216a1c31",
+      "question_number": 26,
+      "question": "If the day before yesterday was Sunday, what day will it be three days after the day after tomorrow A Sunday B Monday C Wednesday D Saturday",
+      "options": [],
+      "answer": "",
+      "explanation": "Day before yesterday was sunday, so today will be tuesday and day after tomorrow will be thursday.\n3 days after thurday will be sunday.\nInstructions [27]",
+      "page": 11,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "96c30817aa2e9335",
+      "question_number": 27,
+      "question": "[PASSAGE] Directions :In the following question, one statement is given followed by two assumptions I and II. You have to consider the statement to be true even if it seems to be at variance from commonly known facts. You have to decide which of the given assumptions, if any, follow from the given statement. [QUESTION] Statement: Politicians become rich by the votes of the people. Assumptions: I. People vote to make politician rich. II. Politicians become rich by their virtue. A Only I is implicit B Only II is implicit C Both I and II are implicit D Both I and II are not implicit",
+      "options": [],
+      "answer": "D",
+      "explanation": "Assumption 1 is indirectly stating the statement and assumption 2 is also not valid\nHence answer will be D.\nInstructions [28]",
+      "page": 12,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "c30c1badee8eabaa",
+      "question_number": 28,
+      "question": "[PASSAGE] Directions :In the following question, two statements P and Q are given followed by four conclusions I II, III and IV. You have to consider the two statements to be true even if the seem to be at variance from commonly known facts. You have to decide which of the given conclusions, if any, follow the given statements. [QUESTION] Statements: P. All men are women. Q. All women are crazy. Conclusions: I. All men are crazy. II. All the crazy are men. III. Some of the crazy are men. IV. Some of the crazy are women A None of the conclusions follow B All the conclusions follow C Only I, III and IV follow D Only II and III follow",
+      "options": [],
+      "answer": "C",
+      "explanation": "All men are subset of all women and all women are subset of all crazy.\nSo only conclusions 1,3 and 4 follows.\nSSC CGL Free Online Coaching",
+      "page": 12,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "b083c028e8b0352a",
+      "question_number": 29,
+      "question": "If HOSPITAL is written as 32574618 in a certain code, how would POSTAL be written in that code? A 752618 B 725618 C 725168 D 725681",
+      "options": [],
+      "answer": "B",
+      "explanation": "From given word HOSPITAL \nP-7\nO-2\nS-5\nT-6\nA-1\nL-8",
+      "page": 12,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a85a0e8af9c5aa1b",
+      "question_number": 30,
+      "question": "Find the missing number from the given responses. 173 (24) 526 431 (18) 325 253 (?) 471 A 22 B 42 C 30 D 06",
+      "options": [],
+      "answer": "A",
+      "explanation": "Number in bracket is sum of digits of number on its right and left part.\nSo missing number will be = 2+5+3+4+7+1 = 22\n÷",
+      "page": 13,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "75f8b38fefba513c",
+      "question_number": 31,
+      "question": "After interchanging and +, 12 and 18, which one of the following equations becomes correct? A (90 x 18) + 18 = 60 ÷ B (18 +6) 12 = 20 C (72 =18) x 18 = 72 D (12 + 6) x 18 = 36",
+      "options": [],
+      "answer": "B",
+      "explanation": "After changing signs and numbers in option B it will be\n÷\n(12 \n 6) + 18 = 20 which is balanced.\nSSC CHSL Previous Question papers (download pdf)",
+      "page": 13,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "7ef34bd541b8b060",
+      "question_number": 32,
+      "question": "If SPARK is coded as TQBSL, what will be the code for FLAME ? A GMBNF B GNBNF C GMCND D GMBMF",
+      "options": [],
+      "answer": "A",
+      "explanation": "SPARK is coded by taking every letter of it one ahead as TQBSL.\nSo for FLAME it will be GMBNF",
+      "page": 13,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "cdc8b326f4ed116f",
+      "question_number": 33,
+      "question": "Find out the correct answer for the unsolved equation on the basis of the given equations. If 6*5 = 91 8 * 7 = 169 10*7 = 211 then 11 * 10 = ? A 331 B 993 C 678 D 845",
+      "options": [],
+      "answer": "A",
+      "explanation": "Given eq. follow a pattern like\n6 ∗5 = 6 +\n2\n5 +\n2\n6 × 5 = 91\n8 ∗7 = 8 +\n2\n7 +\n2\n7 × 8 = 169\n11 ∗10 = 11 +\n2\n10 +\n2\n11 × 10\nSo",
+      "page": 14,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "262292e0d831e3f7",
+      "question_number": 34,
+      "question": "A child is looking for his father. He went 90 metres in the east before turning to his right. He went 20 metres before turning to his right again to look for his father at his uncle's place 30 metres from this point. His father was not here. From here he went 100 metres to his north before meeting his father in a street. How far did the son meet his father from the starting point? A 90 m B 100 m C 260 m D 140 m",
+      "options": [],
+      "answer": "B",
+      "explanation": "In above diagram A is starting point and E is point where he met his father.\nHere AB = 90 , CD = 30, DE=100 so EF is 80 and AF is 60\nHence AE will be 100.\nFree SSC Study Material (18,000 Solved Questions)",
+      "page": 14,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "950cf0350f2ab7fe",
+      "question_number": 35,
+      "question": "In the following question, A stands for any of the mathematical signs at different places, which are given as choices under each question. Select the choice with the correct sequence of signs which when substituted makes the question as a correct equation. 24 A 4 A 5 A 4 × A + = × B = + × C + = × D = +",
+      "options": [],
+      "answer": "B",
+      "explanation": "With option B\n24 = 4 × 5 + 4\nequation will be",
+      "page": 15,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "cfcefb38e84fa83f",
+      "question_number": 36,
+      "question": "What is the number missing from the third target? 5 9 15 16 29 ? 49 89 147 A 45 B 48 C 51 D 54",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 15,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "af5c6541d1ef736a",
+      "question_number": 37,
+      "question": "In a classroom, there are 5 rows, and 5 children A, B, C, D and E are seated one behind the other in 5 separate rows as follows:A is sitting behind C, but in front of B. C is sitting behind E. D is sitting in front of E. The order in which they are sitting from the first row to the last is A DECAB B BACED C ACBDE D ABEDC",
+      "options": [],
+      "answer": "A",
+      "explanation": "According to given question sitting arrangement will be\nB\nA\nC\nE\nD\nWhere first row is bottom one where D is present.\nSo order will be DECAB.\nLatest Job Updates on Telegram - Join here",
+      "page": 16,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "4e51fb05e6c9bcbe",
+      "question_number": 38,
+      "question": "Little wooden cubes each with a side of one inch are put together to form a solid cube with a side of three inches. This big cube is then painted red all over on the outside. When the big cube is broken up into the original little ones, how any cubes will have paint on two sides ? A 4 B 8 C 12 D 0",
+      "options": [],
+      "answer": "C",
+      "explanation": "To make a cube of side of 3 inch, total 27 cubes will be needed of 1 inch\nAnd cubes having 2 side painted will be 2nd cube of 1st and 3rd row of every surface. Moreover in the middle row, there will be 2 cubes\non both faces which have 2 sides painted\nSo total will be 12 small cubes having 2 side painted.",
+      "page": 16,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "b192637890bbfaee",
+      "question_number": 39,
+      "question": "K is a place which is located 2 km away in the north-west direction from the capital P. R is another place that is located 2 km away in the south-west direction from K. M is another place and that is located 2 km away in the north-west direction from R. T is yet another place that is located 2 km away in the south-west direction from M. In which direction is T located in relation to P ? A South-west B North-west C West D North",
+      "options": [],
+      "answer": "C",
+      "explanation": "It can be clearly seen from the above diagram that T is in west direction to P.",
+      "page": 16,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "fc03d787b99f09a9",
+      "question_number": 40,
+      "question": "Find out which of the diagrams given in the alternatives correctly represents the relationship stated in the question. Sharks, Whales, Turtles. A B C D",
+      "options": [],
+      "answer": "C",
+      "explanation": "As sharkes , whales and turtles don't have anything in common , so option C will be more appropriate answer to this question.\nJoin SSC Daily Quiz Telegram Group",
+      "page": 17,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "dcf97853d1156794",
+      "question_number": 41,
+      "question": "In this question, among the four answer figures, which figure can be formed from the cut-pieces given below in the question figure. A B C D",
+      "options": [],
+      "answer": "C",
+      "explanation": "The first and the last option, have five figures while there are only 4 in the question figures.\nClearly, the third option is the correct choice as it contains all the figures as marked above.\n=> Ans - (C)\nA    11\nB    13\nC    9\nD    15\n\n.\nTriangles are:\nB,C,F,D,E\nContaining two triangles: BF, CF, DE, AB, AC\nContaing three triangles: DCF\nContaing four triangles: BCAF\nContaing all small triangles : ABCDEF\nTotal 13 triangles will be there.\nA\nB\nC\nD\nOnly in option D it is embedded as given in question.\nSSC CGL Free Mock Test",
+      "page": 18,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "2db17dcc37fc3ad7",
+      "question_number": 44,
+      "question": "Which answer figure is the exact mirror image of the given question figure when the mirror is held from the right at PQ ? D",
+      "options": [],
+      "answer": "C",
+      "explanation": "As we know in mirror image questions distance of a point remain same on both sides of mirror and right side of real object appear as\nleft side and left side appear as right side.\nHence option C will be the answer.\nSSC CGL Previous Papers (DOWNLOAD PDF)",
+      "page": 22,
+      "subject": "General Intelligence and Reasoning",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "195d327ae9bff741",
+      "question_number": 45,
+      "question": "A concave lens always forms which image ? A real and erect B virtual and erect C real and inverted D virtual and inverted",
+      "options": [],
+      "answer": "B",
+      "explanation": "25 SSC CHSL Mocks for just Rs. 149",
+      "page": 24,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "95f849eb32dfd4c9",
+      "question_number": 46,
+      "question": "Which vitamin requires cobalt for its activity? A Vitamin B12 B Vitamin D C Vitamin B2 D Vitamin A",
+      "options": [],
+      "answer": "A",
+      "explanation": "",
+      "page": 24,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "7bdaa64ac1c2ce3e",
+      "question_number": 47,
+      "question": "One of the constituents of tear gas is A Ethane B Ethanol C Ether D Chloropicrin",
+      "options": [],
+      "answer": "D",
+      "explanation": "",
+      "page": 24,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "563a2f9e00e4920b",
+      "question_number": 48,
+      "question": "The modulus of rigidity is the ratio of A longitudinal stress to longitudinal strain B Volume stress to volume strain C shear stress to shear strain D tensile stress to tensile strain",
+      "options": [],
+      "answer": "C",
+      "explanation": "SSC CGL Tier-2 Previous Papers PDF",
+      "page": 25,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "949516f98391e74b",
+      "question_number": 49,
+      "question": "The propagation of sound waves in a gas involves A adiabatic compression and rarefaction B isothermal compression and rarefaction C isochoric compression and rarefaction D isobaric compression and rarefaction",
+      "options": [],
+      "answer": "A",
+      "explanation": "",
+      "page": 25,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "4cd4448a4394840c",
+      "question_number": 50,
+      "question": "An atomic clock is based on transitions in A Sodium B Caesium C Magnesium D Aluminium",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 25,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "283e8a2ed4fb9f6b",
+      "question_number": 51,
+      "question": "Plasma membrane in eukaryotic cells is made up of which bilayer? A Phospholipid B Lipoprotein C Phospholipo-protein D Phospho-protein",
+      "options": [],
+      "answer": "A",
+      "explanation": "SSC CGL Important Questions PDF\nA    Golgi body\nB    Mitochondrion\nC    Ribosome\nD    Lysosome",
+      "page": 25,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "c7f0f7c7ede0b642",
+      "question_number": 53,
+      "question": "What is the chemical name of vinegar ? A Citric acid B Acetic acid C Pyruvic acid D Malic acid",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 26,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "65ed4b73d875e9a4",
+      "question_number": 54,
+      "question": "Which of the following is not a property of heavy water? A Boiling point of heavy water is lower than that or ordinary water B Density of heavy water is higher than that of ordinary water C Freezing point of heavy water is higher than that of ordinary water D It produces corrosion",
+      "options": [],
+      "answer": "A",
+      "explanation": "1500 + Free Must Solved SSC Questions (With Solutions)",
+      "page": 26,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "548336c26a8244ee",
+      "question_number": 55,
+      "question": "Which biological process results in energy release? A Respiration B Photosynthesis C Ingestion D Absorption",
+      "options": [],
+      "answer": "A",
+      "explanation": "",
+      "page": 26,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "887a39070a0d2f03",
+      "question_number": 56,
+      "question": "Animals living in the tree trunks are known as A Arboreal B Volant C Amphibious D Aquatic",
+      "options": [],
+      "answer": "",
+      "explanation": "",
+      "page": 26,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "806b98eb3069ef7a",
+      "question_number": 57,
+      "question": "Arrange the following in chronological order: 1. Tughlaqs 2. Lodis 3. Saiyids 4. Ilbari Turks 5. Khiljis A 1, 2, 3, 4, 5 B 5, 4, 3, 2, 1 C 2, 4, 5, 3, 1 D 4, 5, 1, 3, 2",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tughlaqs 2, 3, 4, 3, 2, 4, 5, 3, 5, 1,",
+          "is_correct": false
+        },
+        {
+          "id": "B",
+          "text": "Lodis",
+          "is_correct": false
+        },
+        {
+          "id": "C",
+          "text": "Saiyids",
+          "is_correct": false
+        },
+        {
+          "id": "D",
+          "text": "Ilbari Turks General",
+          "is_correct": false
+        },
+        {
+          "id": "E",
+          "text": "Khiljis Science Notes for SSC CGL",
+          "is_correct": false
+        }
+      ],
+      "answer": "D",
+      "explanation": "General Science Notes for SSC CGL",
+      "page": 27,
+      "subject": "General Awareness",
+      "confidence_score": 100,
+      "status": "ok",
+      "validation_errors": [],
+      "review_question_text": false,
+      "review_options": false,
+      "review_answer_key": false
+    },
+    {
+      "question_id": "799d013e24b2b768",
+      "question_number": 58,
+      "question": "The book titled 'The Indian War of Independence' was written by A Krishna Verma B Madame Carna C B.G. Tilak D V.D. Savarkar",
+      "options": [],
+      "answer": "D",
+      "explanation": "",
+      "page": 27,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "31ec52e4f8f295ba",
+      "question_number": 59,
+      "question": "Who was the founder of the 'Servants of India Society'? A G.K. Gokhale B M.G. Ranade C B.G. Tilak D Bipin Chandra Pal",
+      "options": [],
+      "answer": "A",
+      "explanation": "",
+      "page": 27,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "8029227d9cdfb656",
+      "question_number": 60,
+      "question": "The term 'Caste' was derived from which language A Portuguese B Dutch C German",
+      "options": [],
+      "answer": "",
+      "explanation": "",
+      "page": 27,
+      "subject": "General Awareness",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a9f2a0d9b98f16b0",
+      "question_number": 61,
+      "question": "The term 'Greater India' denotes A Political unity B Cultural unity C Religious unity D Social unity",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 27,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "f74448a8e2f2f989",
+      "question_number": 62,
+      "question": "Formalised system of trading agreements with groups of countries is known as A Trading blocks B Trade ventures C Trade partners D Trade organizations",
+      "options": [],
+      "answer": "A",
+      "explanation": "",
+      "page": 28,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a072dbd0d8c21065",
+      "question_number": 63,
+      "question": "Mahatma Gandhi was profoundly influenced by the writings of A Bernard Shaw B Karl Marx C Lenin D Leo Tolstoy",
+      "options": [],
+      "answer": "D",
+      "explanation": "SSC Exam Free Videos (Youtube)",
+      "page": 28,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "38705d960822a81f",
+      "question_number": 64,
+      "question": "Seismic sea waves which approach the coasts at greater force are known as: A Tides B Tsunami C Current D Cyclone",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 28,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "6cd5ad58f2555b65",
+      "question_number": 65,
+      "question": "Depression formed due to deflating action of winds are called? A Playas B Yardang C Ventifacts D Sand dunes",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 28,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "ddaba3461ae1040a",
+      "question_number": 66,
+      "question": "Which land has maximum biodiversity? A Tropical B Temperate C Monsoonal D Equatorial",
+      "options": [],
+      "answer": "A",
+      "explanation": "SSC Free Preparation App",
+      "page": 28,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "af5d0ab1c5f79ae0",
+      "question_number": 67,
+      "question": "If input frequency of a full wave rectifier be n, then output frequency would be: A n/2 B n C 3n/2 D 2n",
+      "options": [],
+      "answer": "D",
+      "explanation": "",
+      "page": 29,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "e7a0d969bf715811",
+      "question_number": 68,
+      "question": "Heat transfer horizontally within the atmosphere is called A Conduction B Convection C Absorption D Advection",
+      "options": [],
+      "answer": "D",
+      "explanation": "",
+      "page": 29,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "11a5249c58e8c34f",
+      "question_number": 69,
+      "question": "Indian Standard Time relates to o A 75.5 E longitude o B 82.5 E longitude o C 90.5 E longitude o D 0 longitude",
+      "options": [],
+      "answer": "B",
+      "explanation": "Daily Free SSC Practice Set",
+      "page": 29,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "de20cce626976c2d",
+      "question_number": 70,
+      "question": "Who is rightly called the 'Father of Local Self Government' in India ? A Lord Mayo B Lord Ripon C Lord Curzon D Lord Clive",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 29,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "b3222be05e4ffaf6",
+      "question_number": 71,
+      "question": "The Directive Principles of State Policy was adopted from the A British Constitution B Swiss Constitution C U.S. Constitution D Irish Constitution",
+      "options": [],
+      "answer": "D",
+      "explanation": "",
+      "page": 30,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "6a935658991156d2",
+      "question_number": 72,
+      "question": "Which is the second nearest star to the Earth after the Sun ? A Vega B Sirius C Proxima Centauri D Alpha Centauri",
+      "options": [],
+      "answer": "C",
+      "explanation": "SSC CGL Free Online Coaching",
+      "page": 30,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "4105d0b0041163e9",
+      "question_number": 73,
+      "question": "The two forms of democracy are A Parliamentary and Presidential B Direct and Indirect C Monarchical and Republican D Parliamentary and King",
+      "options": [],
+      "answer": "A",
+      "explanation": "",
+      "page": 30,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "0fe641abd38225ae",
+      "question_number": 74,
+      "question": "Which is an extra-Constitutional body ? A Language Commission B Planning Commission C Election Commission D Finance Commission",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 30,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "8fb97575b061c3dc",
+      "question_number": 75,
+      "question": "The Prime Minister of India is A Elected B Appointed C Nominated D Selected",
+      "options": [],
+      "answer": "B",
+      "explanation": "SSC CHSL Previous Question papers (download pdf)",
+      "page": 30,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "436b10f35c6d3c74",
+      "question_number": 76,
+      "question": "Which is not an All India Service? A Indian Administration Service B Indian Police Service C Indian Foreign Service D Indian Forest Service",
+      "options": [],
+      "answer": "C",
+      "explanation": "",
+      "page": 31,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "1f4adb78abeffe07",
+      "question_number": 77,
+      "question": "The forest in Sunderban is called A Scrub jungle B Mangrove C Deciduous forest D Tundra",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 31,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "1918e70d4d05b84c",
+      "question_number": 78,
+      "question": "Noise is measured in A Watt B REM C Centigrade D Decibel",
+      "options": [],
+      "answer": "D",
+      "explanation": "Free SSC Study Material (18,000 Solved Questions)",
+      "page": 31,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "3b06c26cd431739a",
+      "question_number": 79,
+      "question": "Who among the following captured his third consecutive National Billiards title in the year 2009 A Pankaj Advani B DevendraJoshi C Geet Sethi D Dhruv Sitawala",
+      "options": [],
+      "answer": "A",
+      "explanation": "",
+      "page": 31,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "5ff997c7c8bf8bfa",
+      "question_number": 80,
+      "question": "The Messenger Satellite launched by NASA is to study A Mercury B Venus C Saturn D Jupiter",
+      "options": [],
+      "answer": "A",
+      "explanation": "",
+      "page": 31,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "65c2a07383e6ee4f",
+      "question_number": 81,
+      "question": "What was the name of the ship that sank near the Paradip Port in September, 2009 causing an oil spill? A Red Rose B Black Rose C White Rose D Green Rose",
+      "options": [],
+      "answer": "A",
+      "explanation": "Latest Job Updates on Telegram - Join here",
+      "page": 32,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "7589f7fea118864c",
+      "question_number": 82,
+      "question": "Who among the following has been honoured with the prestigious Dadasaheb Phalke Award for 2007? A YashChopra B Ustsad Amjad Ali Khan C Manna Dey D A. Nageshwara Rao",
+      "options": [],
+      "answer": "C",
+      "explanation": "",
+      "page": 32,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "df8bd7316db861f7",
+      "question_number": 83,
+      "question": "An Intelligent terminal A has a microprocessor, but cannot be programmed by the user B can process small data processing jobs, with the use of a large CPU",
+      "options": [],
+      "answer": "",
+      "explanation": "",
+      "page": 32,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "70900b724135d201",
+      "question_number": 84,
+      "question": "Which one of the following is not a method of estimating National Income ? A Expenditure method B Product method C Matrix method D Income method",
+      "options": [],
+      "answer": "C",
+      "explanation": "Join SSC Daily Quiz Telegram Group",
+      "page": 32,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a8c51ed25a6d5b92",
+      "question_number": 85,
+      "question": "The monetary policy in India is formulated by A Central Government B Industrial Financial Corporation of India C Reserve Bank of India D Industrial Development Bank of India",
+      "options": [],
+      "answer": "C",
+      "explanation": "",
+      "page": 33,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "ee7bde65d3284cb3",
+      "question_number": 86,
+      "question": "A short-term government security paper is called A Share B Debenture C Mutual fund D Treasury bill",
+      "options": [],
+      "answer": "D",
+      "explanation": "",
+      "page": 33,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "f3d79db60f318f45",
+      "question_number": 87,
+      "question": "WTO basically promotes A Financial support B Global peace C Unilateral trade D Multilateral trade",
+      "options": [],
+      "answer": "D",
+      "explanation": "SSC CGL Free Mock Test",
+      "page": 33,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "6d0e41c6f5ac27fa",
+      "question_number": 88,
+      "question": "Under which market condition do firms have excess capacity ? A Perfect competition B Monopolistic competition C Duopoly D Oligopoly",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 33,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "33242d2baa608cc8",
+      "question_number": 89,
+      "question": "Price theory is also known as A Macro Economics B Development Economics C Public Economics D Micro Economics",
+      "options": [],
+      "answer": "D",
+      "explanation": "",
+      "page": 33,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "e1b527ae41b1920b",
+      "question_number": 90,
+      "question": "At present, India is following which kind of exchange rate? A Fixed exchange rate B Floating exchange rate C Pegged up exchange rate D Pegged down exchange rate",
+      "options": [],
+      "answer": "B",
+      "explanation": "SSC CGL Previous Papers (DOWNLOAD PDF)",
+      "page": 34,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "30a86016dc92cbd7",
+      "question_number": 91,
+      "question": "Who among the following won the 'ICC Cricketer of the Year Award' for the year 2009 ? A M.S. Dhoni B Gautam Gambhir C Mitchell Johnson D Tillakaratne Dilshan",
+      "options": [],
+      "answer": "C",
+      "explanation": "",
+      "page": 34,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "1e785c19571dac73",
+      "question_number": 92,
+      "question": "The bats can fly in the dark because A they can see the objects in darkness B they have weak legs and are likely to be attacked by predators C they generate flashes of light D they generate ultrasonic sound waves",
+      "options": [],
+      "answer": "D",
+      "explanation": "",
+      "page": 34,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "64b75a7e4656181c",
+      "question_number": 93,
+      "question": "What changes will happen to a bowl of ice and water kept at exactly zero degree Celsius ? A All ice will melt B All water will become ice C No change will happen D Only some ice will melt",
+      "options": [],
+      "answer": "C",
+      "explanation": "25 SSC CHSL Mocks for just Rs. 149",
+      "page": 34,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "6bfc1e0ef2d0ff37",
+      "question_number": 94,
+      "question": "What is meant by National Income? A Net National Product at market price B Net National Product at factor cost C Net Domestic Product at market price D Net domestic Product at factor cost",
+      "options": [],
+      "answer": "B",
+      "explanation": "SSC CGL Tier-2 Previous Papers PDF",
+      "page": 34,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "51b3e1e03597bb67",
+      "question_number": 95,
+      "question": "The H.C.F. and L.C.M. of, two numbers are 8 and 48 respectively. If one of the numbers is 24, then the other number is A 48 B 36 C 24 D 16",
+      "options": [],
+      "answer": "D",
+      "explanation": "Given:-\nNumbers- First = 24\nSecond = x (suppose)\n              H.C.F. of numbers = 8\n              L.C.M. of numbers = 48\nAs we know:\nH.C.F.* L.C.M. = Product of numbers\nHence\n48*8 = 24*x\nx = 16\nSSC CGL Important Questions PDF",
+      "page": 35,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "24b6a00c92c70c51",
+      "question_number": 96,
+      "question": "The greatest number, which when subtracted from 5834, gives a number exactly divisible by each of 20, 28, 32 and 35, is A 1120 B 4714 C 5200 D 5600",
+      "options": [],
+      "answer": "B",
+      "explanation": "Given: Numbers- First = 5834\nSecond = x (Suppose)\n                        And number (5834 - x) is divisible by each of 20,28,32,35\n                        Let's say it is y\n                        Hence 5834 - x = y\n                        or x = 5834 - y\nNow for x to be greatest y should be least\nhence y should be least common multiple of 20,28,32,35\ny = 1120\nnow x = 5834 - 1120\nx = 4714",
+      "page": 35,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "c6aec7cb9c22b055",
+      "question_number": 97,
+      "question": "The ninth term of the sequence 0, 3, 8, 15, 24, 35, is A 63 B 70 C 80 D 99",
+      "options": [],
+      "answer": "C",
+      "explanation": "Given:\nSequence of numbers 0,3,8,15,24,35\nTo know:\n9th term of the sequence\nAs we can see difference of sequence is in arthmatic progression of 3,5,7,9,11,13 and so on.\n6th term of sequence is 35\nand adding common difference for it (that is 13) , hence 7th term will be 48\naccordingly 9th term will be 80\ny\nx\ny",
+      "page": 36,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "0826d514491f12a1",
+      "question_number": 98,
+      "question": "x+y = 9 and = 1.25, then is equal to x A 0.3 B 0.5 C 0.8 D 0.9",
+      "options": [],
+      "answer": "C",
+      "explanation": "y\nx\nGiven:  = 1.25\nor x/y = 125/100\n         hence y/x = 4/5\n                        =  0.8\n1500 + Free Must Solved SSC Questions (With Solutions)",
+      "page": 36,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "df213a8d82652d22",
+      "question_number": 99,
+      "question": "The sum of the series (1 + 0.6 + 0.06 + 0.006 + 0.0006 + ....) is 3 2 A 1 3 1 B 1 3 1 C 2 3 2 D 2",
+      "options": [],
+      "answer": "A",
+      "explanation": "Given:\nSummation of numbers (1 + 0.6 + 0.06....)\nas we can see that the sequence 0.6, 0.06, 0.006 is making infinite g.p. with common ratio of 0.1\n1−r\na\nas we know summation of an infinite g.p. is \n (where a is first term and r is common ratio)\n1−0.1\n0.6\n3\n2\nhence summation will be \n =\n3\n2\n3\n2\nNow the total sum will be 1+ = 1\n0.002×0.008×0.0002\n0.009×0.36×0.016×0.08",
+      "page": 36,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "edec7831a0deb551",
+      "question_number": 100,
+      "question": "is equal to A 34 B 36 C 38 D 39",
+      "options": [],
+      "answer": "B",
+      "explanation": "Given:\n0.002×.008×.0002\n0.009×.36×.016×.08\n2×8×2×10−10\n9×36×16×8×10−10\nor\nSolving it,  we will get it as 36",
+      "page": 37,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "21e40aaeb8a578dc",
+      "question_number": 101,
+      "question": "A number, when divided by 114, leaves remainder 21. If the same number is divided by 19, then the remainder will be A 1 B 2 C 7 D 17",
+      "options": [],
+      "answer": "B",
+      "explanation": "Let the given number be x\nLet a be the quotient when x is divided by 114\n114\n21\n114\nx\nSo \n = a\nso x = 114a + 21\nwhen x is divided by 19 it can be written as\n19\n114a+21\n=\n19\nx\n114 is divisible by 19 and 21 leaves a remainder of 2.\nGeneral Science Notes for SSC CGL",
+      "page": 37,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "3adc97d05b0ef745",
+      "question_number": 102,
+      "question": "The square root of 0.09 is A 0.30 B 0.03 C 0.81 D 0.081",
+      "options": [],
+      "answer": "A",
+      "explanation": "100\n9\n0.09 =\n=\n100\n9\n10\n3\n= 0.3",
+      "page": 37,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "f8be98a047210335",
+      "question_number": 103,
+      "question": "The number 0. 121212.... in the P form p/q is equal to A 4/11 B 2/11 C 4/33 D 2/33",
+      "options": [],
+      "answer": "C",
+      "explanation": "Let\nx = 0.121212  be equation 1\n100x = 12.121212 be equation 2\nSubtracting 1 from 2\n99x = 12\n99\n12\nx =\n33\n4\n=\n( ) ( )\n5\n3 3 5\n3\n-6\n( )\n5\n3\n2x-1",
+      "page": 38,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "13c84d0a95df03b2",
+      "question_number": 104,
+      "question": "If = then x is equal to A -2 B 2 C -1 D 1",
+      "options": [],
+      "answer": "C",
+      "explanation": "( ) ( )\n5\n3 3 5\n3\n-6\n( )\n5\n3\n2x-1\n= \nwe know that a a\na\nm n = m+n\n( ) ( )\n5\n3 3 5\n3\n-6\n( )\n5\n3\n3-6 ( )\n5\n3\n-3\n= \n= \nSo now\n-3 = 2x-1\n2x = -2\nx = -1\nFree SSC Study Material (18,000 Solved Questions)",
+      "page": 38,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "29507c20de743a22",
+      "question_number": 105,
+      "question": "Two numbers are in the ratio 3:4. Their L.C.M. is 84. The greater number is A 21 B 24 C 28 D 84",
+      "options": [],
+      "answer": "C",
+      "explanation": "Let the numbers be 3x, 4x\nLCM of 3x and 4x is = 12x\nSo the number 84 is divisible by 12\n12\n84\n= 7\nThe numbers are 7x3 = 21 , 7x 4 = 28\nThe greatest number is 28\n4\n3\n2\n1",
+      "page": 38,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "f871e8dc67c89533",
+      "question_number": 106,
+      "question": "A drum of kerosene is full. When 30 litres of kerosene is drawn from it, it remains full. The capacity of the drum is A 120 litres B 135 litres C 150 litres D 180 litres",
+      "options": [],
+      "answer": "A",
+      "explanation": "4\n3\nDrum is  full.\n2\n1\nWhen 30 liters are drawn out of it, it becomes  full.\n4\n3\n2\n1\nTherefore  -  of drum = 30\n4\n1\nof drum = 30\n×\nTotal capacity of drum = 30 \n 4 = 120 litres",
+      "page": 39,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "aab352257ba67443",
+      "question_number": 107,
+      "question": "By what least number should 675 be multiplied so as to obtain a perfect cube number ? A 3 B 5 C 24 D 40",
+      "options": [],
+      "answer": "B",
+      "explanation": "Factorising 675 we get\n×\n×\n×\n×\n675 = 5 \n 5 \n 3 \n 3 \n 3 \nThere in order to make 675 a perfect cube, it has to be multiplied by 5.\nSSC Exam Free Videos (Youtube)\n1\n+\n2\n1\n11\n+\n2\n1\n111\n+\n2\n1\n1111 2\n1",
+      "page": 39,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "fc9b915519365f93",
+      "question_number": 108,
+      "question": "is equal to A 1236 B 3456 C 618 D 617",
+      "options": [],
+      "answer": "A",
+      "explanation": "1\n+\n2\n1\n11\n+\n2\n1\n111\n+\n2\n1\n1111\n=\n2\n1\n+\n2\n3\n+\n2\n23\n+\n2\n223\n=\n2\n2223\n=\n2\n3+23+223+2223\n=\n2\n2472\n1236\n0.001",
+      "page": 39,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "664a268854edd88e",
+      "question_number": 109,
+      "question": "is equal to A 1/1000 B 1/999 C 1/99 D 1/9",
+      "options": [],
+      "answer": "B",
+      "explanation": "x = 0.001\nLet \n be the first equation\n1000x = 1000 × 0. 01\n0\n1.001\n=\n1000x = 1.001\nLet \n be second equation\nSubtracting equation 1 from 2\n999x = 1\nx = 999\n2.1×1.6×0.21\n4.41×0.16",
+      "page": 40,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "449df87e4cdca149",
+      "question_number": 110,
+      "question": "is equal to A 1 B 0.1 C 0.01 D 10",
+      "options": [],
+      "answer": "A",
+      "explanation": "2.1×1.6×0.21\n4.41×0.16\n2.1×0.16×10×0.21\n2.1 ×0.16\n2\n=\n2.1×0.16×2.1\n2.1 1×0.16\n2\n=\n2.1 ×0.16\n2\n2.1 ×0.16\n2\n=\nSSC Free Preparation App\n(a −\n4\nb )\n4",
+      "page": 40,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "c9103975070831ad",
+      "question_number": 111,
+      "question": "If a and b are two odd positive integers, by which of the following integers is always divisible ? A 3 B 6 C 8 D 12",
+      "options": [],
+      "answer": "C",
+      "explanation": "(a −\n4\nb ) =\n4\n(a +\n2\nb ) ×\n2\n(a −\n2\nb )\n2\n(a +\n2\nb ) ×\n2\n(a + b) × (a −b)\n=\nLet a = 5 , b= 3\n     5 - 3 = (5 + 3 )(5 + 3)(5 - 3) = 34 x 8 x 2 which is divisible by 8\nLet a  = 7 and b = 5\n      7 - 5 = (7 + 5 )(7 + 5)(7 - 5) = 74 x 12 x 2 which is also divisible by 8\n4 \n4\n2\n2\n4\n4 \n2\n2\na −b\n3\n3\na +b +ab\n2\n2",
+      "page": 41,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "1b3aa97a59c5a450",
+      "question_number": 112,
+      "question": "If a = 11 and b = 9, then the value of is 2 1 A B C D",
+      "options": [],
+      "answer": "A",
+      "explanation": "=\na −b\n3\n3\na +b +ab\n2\n2\n=\n(a−b)(a +b +ab)\n2\n2\na +b +ab\n2\n2\n=\na−b\n1\n=\n11−9\n1\n2\n1\n112\n256×256−144×144",
+      "page": 41,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "ea030754fb8eb43b",
+      "question_number": 113,
+      "question": "is equal to A 420 B 400 C 360 D 320",
+      "options": [],
+      "answer": "B",
+      "explanation": "=\n112\n256×256−144×144\n=\n112\n256 −144\n2\n2\n=\n112\n(256−144)(256+144)\n=\n112\n(112)(400)\nDaily Free SSC Practice Set\na −\n2\nb =\n2\n19",
+      "page": 41,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "7898630995384fc5",
+      "question_number": 114,
+      "question": "If a and b be positive integers such that , then the value of a is A 19 B 20 C 9 D 10",
+      "options": [],
+      "answer": "D",
+      "explanation": "a −\n2\nb =\n2\n19\n19 is a prime number \n(a + b)(a - b) = 19 x 1\nSo a + b = 19\na - b = 1\nAdding both the equations we get 2a = 20\na = 10",
+      "page": 41,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "8a8d94cdef709e6f",
+      "question_number": 115,
+      "question": "If the ratio of cost price and selling price of an article be as 10:11, the percentage of profit is A 8 B 10 C 11 D 15",
+      "options": [],
+      "answer": "B",
+      "explanation": "Let the cost price be 10x and selling price be 11x\n10x\n11x−10x\nPercentage Profit = \n x 100 = 10",
+      "page": 42,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "0d420a818367fc0a",
+      "question_number": 116,
+      "question": "A manufacturer marked an article at Rs. 50 and sold it allowing 20% discount. If his profit was 25%, then the cost price of the article was A Rs. 40 B Rs. 35 C Rs. 32 D Rs. 30",
+      "options": [],
+      "answer": "C",
+      "explanation": "Given: Marked Price = 50\n50 × 0.5\nDiscount = 20%of 50 = \n = 10\n         Hence sold price = 50 - 10 = 40\nLet's say cost price is\nx\n4\nx\nProfit = 25% of x (Always remember profit and loss applicable only on cost price) =\n4\n5x\nx\n4\nx\nHence sold price will be  +  =\n4\n5x\nor \n = 40\n= 32\nx\nSSC CGL Free Online Coaching",
+      "page": 42,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "275197a7a363a6d6",
+      "question_number": 117,
+      "question": "A shopkeeper earns a profit of 12% on selling a book at 10% discount on the printed price. The ratio of the cost price and the printed price of the book is A 45:56 B 45:51 C 47:56 D 47:51",
+      "options": [],
+      "answer": "A",
+      "explanation": "Given: Profit = 12%\nDiscount on printed price = 10%\nLet's say cost price is  and printed price is\nx\ny\nx\n100\n12x\ny\n100\n10y\nhence sold price will be  + \n and  - \n         Both should be equal:\nx\n100\n12x\ny\n100\n10y\nhence  + \n =  -\ny\nx\n56\n45\n=",
+      "page": 43,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "76d6956c76736319",
+      "question_number": 118,
+      "question": "By selling a bicycle for Rs. 2,850, a shopkeeper gains 14%. If the profit is reduced to 8%, then the selling price will be A Rs. 2,600 B Rs. 2,700 C Rs. 2,800 D Rs. 3,000",
+      "options": [],
+      "answer": "B",
+      "explanation": "Given: Initial selling price = 2,850\nProfit = 14%\n         As we know profit and loss is applicable on cost price only\nlet's say it is\nx\nx\n100\n14x\nhence +\n = 2,850\n100\n114x\nor  \n = 2,850\nor    = 2500\nNow new profit is 8% of 2500 i.e. 200 hence new sold price will be 2700\nx",
+      "page": 43,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "bf9e0856e3ca70b2",
+      "question_number": 119,
+      "question": "By selling an article, a man makes a profit of 25% of its selling price. His profit per cent is A 20 B 25 C 30 D 33.33",
+      "options": [],
+      "answer": "D",
+      "explanation": "Given Profit on selling price is 25%\n4\ny\nhence profit will be  and cost price will be\n4\n3y\n×\n4\n3y\n4\ny\nNow profit percentage on cost price will be\n3\n100\ni.e. \n = 33.33\nSSC CHSL Previous Question papers (download pdf)",
+      "page": 43,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "ab4975853830d7b4",
+      "question_number": 120,
+      "question": "If A's income is 50% less than that of B's, then B's income is what per cent more than that of A? A 125 B 100 C 75 D 50",
+      "options": [],
+      "answer": "B",
+      "explanation": "Let's say B's income is 100\nHence A's income will be 50\nNow B's income is 50 more than A's\n×\n50\n50\n100\n×\nAi\nd\n100\nHence it is \n percent (\n where d is difference in income and Ai is A's income) more than A's",
+      "page": 44,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "f7b495789656e4e7",
+      "question_number": 121,
+      "question": "1.14 expressed as a per cent of 1.9 is A 6% B 10% C 60% D 90%",
+      "options": [],
+      "answer": "C",
+      "explanation": "Let's say 1.14 is  percent of 1.9\nx\n100\n1.9×x\nhence 1.14 =\nwill be 60\nx",
+      "page": 44,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "5a376239fbea064e",
+      "question_number": 122,
+      "question": "Two natural numbers are in the ratio 3:5 and their product is 2160. The smaller of the numbers is A 36 B 24 C 18 D 12",
+      "options": [],
+      "answer": "A",
+      "explanation": "Given:\nRatio of two numbers = 3:5\n3x\n5x\nHence we can say first number is \n and second number is\n15x2\nor \n = 2160\nor  = 12\nhence numbers will be 30 and 60\nx\nFree SSC Study Material (18,000 Solved Questions)",
+      "page": 44,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "e8649e9bca1d3be6",
+      "question_number": 123,
+      "question": "If 60% of A = 48% of B, then A:B is A 9:20 B 20:9 C 4:5 D 5:4",
+      "options": [],
+      "answer": "C",
+      "explanation": "Given 60% of A = 48% of B\nHence A:B = 48 : 60\nor       A:B = 4 : 5",
+      "page": 45,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "44bb69abddb59bca",
+      "question_number": 124,
+      "question": "Two successive price increase of 10% and 10% of an article are equivalent to a single price increase of A 19% B 20% C 21% D 22%",
+      "options": [],
+      "answer": "C",
+      "explanation": "Let's say price of article is 100\n100\n10\nAfter first increase its price will be 100(1+ \n) = 110\nNow second increment will be applied on 110\n100\n10\nHence new price will be 110(1+ \n ) = 121\nWhich is 21 more than before any increment\nHence total percentage increment = 21\n−\n3+x\n3−x\n+\n3+x\n3−x",
+      "page": 45,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "ffbc1507c06b2e2d",
+      "question_number": 125,
+      "question": "= 2 then x is equal to A 5/12 B 12/5 C 5/7 D 7/5",
+      "options": [],
+      "answer": "B",
+      "explanation": "3 + x\n3 −x\nLet's say \n = a\nand \n = b\na−b\na+b\nhence \n = 2\nb\na\ny\nNow let's say  =\ny−1\ny+1\na−b\na+b\nAccording to ratio proportionate rule  \n =\nAfter putting value and solving for , its value will be 3\ny\nb\na\nhence  = 3\n3 + x\n3 −x\nx\nx\n5\n12\nnow putting a = \n and \n = b and solving for\nwe will get =\nLatest Job Updates on Telegram - Join here",
+      "page": 45,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "f61cbf2009756182",
+      "question_number": 126,
+      "question": "An equilateral triangle of side 6cm has its corners cut off to form a regular hexagon. Area (in cm ) of this regular hexagon will be ? 3 3 A 3 6 B 6 3 C 2 5 3 D",
+      "options": [],
+      "answer": "C",
+      "explanation": "The hexagon is composed of 6 equilateral triangles, each with a side of 2.\ns\n4\n3\n2\nArea of an equilateral triangle =\n×\n=> Area of regular hexagon = 6 \n area of small equilateral triangles\n6 ×\n×\n4\n3\n(2)2\n=\n6\n3 cm2\n=\n=> Ans - (C)",
+      "page": 46,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "98c66cade5d1d9bd",
+      "question_number": 127,
+      "question": "The length (in metres) of the longest rod that can he put in a room of dimensions 10 m x 10 m x 5m is 15 3 A B 10 2 C 5 2 3 D",
+      "options": [],
+      "answer": "B",
+      "explanation": "The longest length in the room will be along to its diagonal\nhence let's say diagonal of room = a \ndiagonal of base = b\nHeight = 5 (Given)\n100 + 100\n10\n2\n10\n2\na2\nb2\nnow diagonal of base will be \n =\nso b =\nnow as we know \n = \n + 25\nhence a = 15",
+      "page": 46,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "400516a1145a3c9f",
+      "question_number": 128,
+      "question": "If Rs. 1000 is divided between A and B in the ratio 3:2, then A will receive A Rs. 400 B Rs. 500 C Rs. 600 D Rs. 800",
+      "options": [],
+      "answer": "C",
+      "explanation": "Given: ratio of A and B is 3:2 and total money to be divided 1000\n3x\n2x\n3x\n2x\nx\nlet's say A received \n and B received\nhence  \n +  \n = 1000\nor  = 200\nhence A will receive 600\nJoin SSC Daily Quiz Telegram Group",
+      "page": 47,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "4e9b4066393e51b5",
+      "question_number": 129,
+      "question": "What must be added to each term of the ratio 7:11, so as to make it equal to 3:4 ? A 8 B 7.5 C 6.5 D 5",
+      "options": [],
+      "answer": "D",
+      "explanation": "Given: Terms are in ratio 7:11\n7x\n11x\ny\n7x + y\n11x + y\nlet's say first term \n and second term\nadding  to each term, it will be \n and \nand its ratio will be 3:4\n7x + y 11x + y\n5x\ny\nhence \n : \n = 3:4\non solving above equation we get \n = \nhence adding number should be a multiple of 5.\nanswer will be (D)",
+      "page": 47,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "16ac8bc70150020c",
+      "question_number": 130,
+      "question": "A sum of money at compound interest doubles itself in 15 years. It will become eight times of itself in? A 45 years B 48 years C 54 years D 60 years",
+      "options": [],
+      "answer": "A",
+      "explanation": "Let's assume sum of money to be  and rate of compound interest is\nx\nr\nx × (1 +\n)\n100\nr\n15\n2x\n(1 +\n)\n100\nr\n15\nhence \n =\nor \n = 2\n(1 +\n)\n100\nr\n2 15\n1\n= \nnow we have to find time in which it got 8 times, let's say it is n\nx × (1 +\n)\n100\nr\nn\n8x\n(1 +\n)\n100\nr\nn\n8\n2 15\nn\nhence \n =\nor \n =\nor \n = \nwe get n = 45",
+      "page": 47,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "968dc5b889cbb7e9",
+      "question_number": 131,
+      "question": "Buses start from a bus terminal with a speed of 20 km/hr at intervals of 10 minutes. What is the speed of a man coming from the opposite direction towards the bus terminal if he meets the buses at intervals of 8 minutes ? A 3 km/hr B 4 km/hr C 5 km/hr D 7 km/hr",
+      "options": [],
+      "answer": "C",
+      "explanation": "20 × 60\n10\n3\n10\nDistance between buses will \n = \n km.\nx\n60\n83\n10\nhence (20+ ) =\nNow man is travelling this distance in 8 min. with the relative speed of (20+ ) (let's assume speed of man is  km/hr )\nx\nx\n= 5\nx\nSSC CGL Free Mock Test",
+      "page": 48,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "b0c91ee9097e2c1f",
+      "question_number": 132,
+      "question": "If the circumference of a circle is decreased by 50% then the percentage of decrease in its area is: A 25 B 50 C 60 D 75",
+      "options": [],
+      "answer": "D",
+      "explanation": "As we know circumference of a circle will be directly proportional to its radius \n \nhence when it got half its radius will also get half\nnow area of a circle is directly proportional to square of its radius\nr1\n4\n1\nhence when its radius gets half its area gets th of its value\nlet us say area was A\n4\nA\nafter decrement it will be\n4\n3A\nDecrement is of \n which is 75% of its original value.",
+      "page": 48,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "5749421c6b5e7191",
+      "question_number": 133,
+      "question": "At what rate per cent per annum will a sum of Rs. 1,000 amount to Rs. 1,102.50 in 2 years at compound interest ? A 5 B 5.5 C 6 D 6.5",
+      "options": [],
+      "answer": "A",
+      "explanation": "Let's say rate is r\n1000 × (1 +\n)\n100\nr\n2\nhence \n = 1102.5\nnow on solving the we will get r = 5",
+      "page": 48,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "e620984c4f5a5a62",
+      "question_number": 134,
+      "question": "What annual payment will discharge a debt of Rs. 6,450 due in 4 years at 5% per annum simple interest ? A Rs. 1,400 B Rs. 1,500 C Rs. 1,550 D Rs. 1,600",
+      "options": [],
+      "answer": "B",
+      "explanation": "Let's annual payment of a year is A.\nSo net due principal after 4 years will be 5375-3A\n×(5375 × 4 −6A)\n(21500 −6A) × 5\nand net interest due after 4 years will be 5%\nSo  (5375-3A)+\n%=A (as final annual payment A should clear all remaining dues)\nWe will get A as 1500.\nSSC CGL Previous Papers (DOWNLOAD PDF)",
+      "page": 49,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "52a3720c6364475a",
+      "question_number": 135,
+      "question": "The average of the first 100 positive integers is A 100 B 51 C 50.5 D 49.5",
+      "options": [],
+      "answer": "C",
+      "explanation": "2\nn×(n+1)\nsummation of first n natural numbers is \nnow putting n = 100\nsummation will be 5050\nhence average will be 50.5",
+      "page": 49,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "97dabdaf93a884f2",
+      "question_number": 136,
+      "question": "In a family, the average age of a father and a mother is 35 years. The average age of the father, mother and their only son is 27 years. What is the age of the son? A 12 years B 11 years C 10.5 years D 10 years",
+      "options": [],
+      "answer": "B",
+      "explanation": "35 × 2\n27 × 3\nTotal age of father and mother will be = \n = 70\nTotal age of father , mother and son will be = \n = 81\nAge of son = 11",
+      "page": 49,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "d03b42ef2dd7529e",
+      "question_number": 137,
+      "question": "If 5 men or 7 women can earn Rs. 5,250 per day, how much would 7 men and 13 women earn per day ? A Rs. 11,600 B Rs. 11,700 C Rs. 16,100 D Rs. 17,100",
+      "options": [],
+      "answer": "D",
+      "explanation": "5 men earn 5,250\nso 1 man will 1050\n7 women earn 5,250\nso 1 woman will earn 750\n7 × 1050 + 13 × 750\nnow 7 men and 13 women will earn =\n= 17100\n25 SSC CHSL Mocks for just Rs. 149",
+      "page": 50,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "7df1b08b3661942c",
+      "question_number": 138,
+      "question": "If A and B together can complete a piece of work in 15 days and B alone in 20 days, in how many days can A alone complete the work ? A 60 B 45 C 40 D 30",
+      "options": [],
+      "answer": "A",
+      "explanation": "B does complete work in 20 days\n20\n1\nhence in unit time amount of work done will be\nsuppose in unit time amount of work done by A will be \nhence when they are working together amount of work done in unit time will be\nx\nx\n20\n1\n15\n1\n+ \n = \n (given)\nx\n60\n1\n=\n60\n1\nit means A does \n amount of work in unit time\nnow unit work will be done ,when A alone is working, in 60 days",
+      "page": 50,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "903a15dc163cb609",
+      "question_number": 139,
+      "question": "By walking at 3/4 of his usual speed, a man reaches his office 20 minutes later than his usual time. The usual time taken by him to reach his office is A 75 minutes B 60 minutes C 40 minutes D 30 minutes",
+      "options": [],
+      "answer": "B",
+      "explanation": "As distance is constant and we know s = \\frac{d}{t} (where s is distance and t is time)\nhence st = constant\nor \n=\ns t\n1 1 s t\n2 2\ns t\n1 1\ns (t +\n4\n3\n1\n1\n20)\nt1\nor \n=\nhence \n = 60",
+      "page": 50,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "ee9485e4adb6241d",
+      "question_number": 140,
+      "question": "A can complete a piece of work in 18 days, B in 20 days and C in 30 days. B and C together start the work and are forced to leave after 2 days. The time taken by A alone to complete the remaining work is A 10 days B 12 days C 15 days D 16 days",
+      "options": [],
+      "answer": "C",
+      "explanation": "+\n20\n1\n30\n1\n60\n5\nAmount of work done by B and C together in unit time will be \n=\n60\n10\nhence in two days amount of work done by B and C together =\n6\n1\n=\n6\n5\nremaining work =\n18\n1\nA does \n amount of work in unit time\n6\n5\nhence   amount of work will be done in 15 days.\nSSC CGL Tier-2 Previous Papers PDF",
+      "page": 51,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "879b18e398174945",
+      "question_number": 141,
+      "question": "A train, 300m long, passed a man, walking along the line in the same direction at the rate of 3 km/hr in 33 seconds. The speed of the train is A 30 km/h B 32 km/h C 32.8 km/h D 35.7 km/h",
+      "options": [],
+      "answer": "D",
+      "explanation": "Let's say speed of train is \nand man is going along the train\nx\nhence its relative speed will be ( -3), through which it is covering a distance of .3 km in 33 seconds\nx\nx −3 =\n3600\n33.3\nso\non solving for  we get  = 35.7 km.\nx\nx\nInstructions [142 - 144 ]",
+      "page": 51,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "f1e92bafa821b072",
+      "question_number": 142,
+      "question": "[PASSAGE] Directions :The pie chart, given here, represents the number of valid votes obtained by four students who contested election for school leadership. The total number of valid votes polled was 720. Observe the chart and answer the questions based on it. [QUESTION] What was the minimum number of votes obtained by any candidate ? A 100 B 110 C 120 D 130",
+      "options": [],
+      "answer": "C",
+      "explanation": "Numbers of votes will be proportional to degree of angles in pie chart\nhence minimum angle is representing the minimum distribution\n×\n360\n60\n720 = 120\nso yasin will be having minimum number of votes which will be",
+      "page": 52,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "b58c1108b8028ff1",
+      "question_number": 143,
+      "question": "What was the winner ? A Sivaraman B Paramjeet C Yasin D Vishwanath",
+      "options": [],
+      "answer": "A",
+      "explanation": "Person having maximum no. of distribution will have max. no. of votes\nSSC CGL Important Questions PDF",
+      "page": 52,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a3bbf6d61162deae",
+      "question_number": 144,
+      "question": "By how many votes did the winner defeat his nearest rival ? A 40 B 45 C 48 D 50",
+      "options": [],
+      "answer": "A",
+      "explanation": "As we know the number of votes will be directly proportional to the distribution\n×\n360\n120\n720\n×\n360\n100\n720\nShivaraman has the maximum no. of votes which will be \n=240\nand secondly viswanath has number of votes \n=200\nHence difference will be 40\n1500 + Free Must Solved SSC Questions (With Solutions)",
+      "page": 52,
+      "subject": "Quantitative Aptitude",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "4e39830f4710f520",
+      "question_number": 145,
+      "question": "[PASSAGE] Directions: In the following questions,some of the sentences have errors and some have none. Find out which part of a sentence has an error. The number of that part is your answer. Your answer is 'd' i.e., No error. [QUESTION] He is a university professor/but of his three sons/neither has any merit./No error. A He is a university professor B but of his three sons C neither has any merit. D No error",
+      "options": [],
+      "answer": "C",
+      "explanation": "Neither is used to describe the absence of two things and is usually followed by the use of nor. 'None' is used to describe the quality of\neach object/person in the buch/group of objects/persons.\nSo 'neither has any merit' should be replaced by 'none of them has any merit'.\nGeneral Science Notes for SSC CGL",
+      "page": 53,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "94c822a47d075c67",
+      "question_number": 146,
+      "question": "After knowing truth,/they took the right decision/in the matter./No error. A After knowing truth, B they took the right decision C in the matter. D No error",
+      "options": [],
+      "answer": "A",
+      "explanation": "There should be 'the' in between knowing and truth, because truth is a common noun.",
+      "page": 53,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "e29e88f62cbf73b2",
+      "question_number": 147,
+      "question": "It is time you/decide on your next/course of action./No error. A It is time you B decide on your next C course of action. D No error",
+      "options": [],
+      "answer": "B",
+      "explanation": "The word 'on' can be omitted from the phrase 'decide on your next course of action'.",
+      "page": 53,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "ca6f033e1224d75a",
+      "question_number": 148,
+      "question": "He who has suffered most/for the cause,/let him speak/No error. A He who has suffered most B for the cause, C let him speak D No error",
+      "options": [],
+      "answer": "C",
+      "explanation": "The phrase 'let him speak' is incomplete and has to be replaced by 'should be let to speak'.\nFree SSC Study Material (18,000 Solved Questions)",
+      "page": 54,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "489acaaf502756a2",
+      "question_number": 149,
+      "question": "A cup of coffee/is an excellent complement/to smoked salmon./No error. A A cup of coffee B is an excellent complement C to smoked salmon. D No error",
+      "options": [],
+      "answer": "D",
+      "explanation": "There is no grammatical and vocabulary related error in the sentence.\nInstructions [150 - 154 ]",
+      "page": 54,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "c58e58a80f74ba40",
+      "question_number": 150,
+      "question": "[PASSAGE] Directions :Sentences are given with blanks to be filled in with an appropriate word(s). Four alternatives are suggested for each question. Choose the correct alternative out of the four. [QUESTION] The hotel was not too expensive A was it ? B wasn't it? C is it ? D isn't it ?",
+      "options": [],
+      "answer": "A",
+      "explanation": "The correct answer is option A.\nQuestion tag -It is used when one wants to reconfirm ones statement.It is a statement followed by a question.\nIf the statement is positive, question tag will be negative and vice versa.\nFor ex- Shyam is working in a bank, isn't he?\nQuestion tags are formed with the auxiliary or modal verb from the statement and the appropriate subject.\nA subject pronoun comes after an auxiliary or after `to be' form of the verb & is used to replace the noun.\nHere in the given question-\nHotel was not too expensive, wasn't it?\nSince the statement /main part of the sentence is in positive form, question tag will be negative.\nHere `was' is used in main part of the sentence,so in question tag we use `wasn't'.\n(Same verb/(auxiliary,modal,main)as that of the sentence)\nTo indicate `Hotel',here we used pronoun`it'.\n..",
+      "page": 54,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "952b25eaccf098a2",
+      "question_number": 151,
+      "question": "Like humans, zoo animals must have a dentist to __ their teeth A fill B filled C filling D to be filled",
+      "options": [],
+      "answer": "A",
+      "explanation": "The correct answer is option number 1st.\nTo +V1 is called as the infinitive form if the verb.\nAfter `to' we use first form if the verb.\nInfinitive form if the verb is used when we want to express the purpose,to answer why.\nEx-He studied hard to make his parents proud.\nWhy he do study -to make his parents proud.\nInfinitive form is used as a subject of verb,as a object of verb,as the complement of the verb,as a object of preposition,to qualify noun,to\nqualify a sentence.\nHere it is used as a `Adverb'.It qualifies verb `Studied'.\nIn the given example, options -`to be filled,filling,filled'are wrong.Because after `to' we can't use 3rd form of the verb,rest options are\ngrammatically incorrect.\nSSC Exam Free Videos (Youtube)",
+      "page": 55,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "cc5cf125c499d330",
+      "question_number": 152,
+      "question": "It was very kind of you to do the washing-up, but you _ it. A didn't have to do B hadn't to do C mightn't have done D mustn't have done",
+      "options": [],
+      "answer": "D",
+      "explanation": "Mustn't have done is the correct answer.\nMustn't have -Must is a modal verb,it adds meaning to another verb.\nMustn't we use to show possibility or necessity.\nMust not -We use to talk about things we need to avoid doing or while telling someone to not do it.\nRest options are grammatically & contextual incorrect.\nHadn't to do -Had we use to indicate past things.Also hadn't to do is grammatically incorrect.\nMight -We use might to show prediction, possibility, probability.\nEx- the Prime Minister might visit the town.\nHere indicating possibility.\nMight & hadn't is inappropriate because sentence is in the present tense.\nUsage of didn't is not contextually correct.\nDidn't have to do -We say didn't have to represent specific point of time that has already passed.\nOnly option `Mustn't have do' is grammatically & contextually correct.",
+      "page": 55,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "bbd71cc3571c4f75",
+      "question_number": 153,
+      "question": "He went __ sea alone. A in B to C into D on",
+      "options": [],
+      "answer": "B",
+      "explanation": "The correct answer is option B.\nHere it's prepositional error.\nPreposition `TO' is used to show destination.\nAlso `go to sea ' is an idiom which means to become a seller,to embark on a voyage.\nWe see uses of other preposition\nInto- we use this to show moment,any action which show moment.\nEx- He jumped into the well.\nIn -It is use to show place,time.\nEx- There is a pen in the cupboard.\nOn -it is use to indicate time,place.(When things are in direct contact,at surface area,in rest position)\nEx- there is a book on the table.",
+      "page": 56,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "47207868c254335c",
+      "question_number": 154,
+      "question": "The __ of our civilization from an agricultural society to today's complex industrial world was accompanied by war. A adjustment B migration C route D metamorphosis",
+      "options": [],
+      "answer": "D",
+      "explanation": "The correct answer is option number D.\nThe sentence implies here the transformation /changes in civilization (human society) from agriculture to today's industrial world was\naccompanied by war.\nMeaning of remaining options.\nAdjustment (noun)-\na small change, corrections, modification.\nEx -The stock market exchange made an adjustment in their policy to get more investors.\nRoute (Noun)\nA way ,road,path, approach,method.\nEx- The route to Theni from Madurai is 70kms.\nMigration (Noun)\nAn instance of moving to live in another place for a while.Movement, journey.\nEx- Migration of outsiders to Delhi make the city over- populated.\nSSC Free Preparation App\nInstructions [155 - 159 ]",
+      "page": 56,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "0ec52074761a7565",
+      "question_number": 155,
+      "question": "[PASSAGE] Directions :In the following questions choose the word opposite in meaning to the given word. [QUESTION] FLORID A Weak B Pale C Monotonous D Ugly",
+      "options": [],
+      "answer": "B",
+      "explanation": "Florid means having a red or flushed complexion.\nIn the given options A and C can be eliminated because they aren't relevant. Option D doesn't mean that somebody is not red.\nSo the remaining option B is the right choice as \"Pale\" means light faded colour(red).",
+      "page": 57,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a1246c8aeaeb2274",
+      "question_number": 156,
+      "question": "VERITY A Sanctity B Reverence C Falsehood D Rarity",
+      "options": [],
+      "answer": "C",
+      "explanation": "Verity means something that is regarded true.\nSo option C, Falsehood is the only word in the options which gives the opposite meaning of the given word.",
+      "page": 57,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "ad91207c60f4870e",
+      "question_number": 157,
+      "question": "PERSPICUITY A Vagueness B Dullness C Unfairness D Unwillingness",
+      "options": [],
+      "answer": "A",
+      "explanation": "Perspecuity means to see through, and vagueness means to have a rough imagery or not clear a image.\nDaily Free SSC Practice Set",
+      "page": 57,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "0ecffe94b278cf28",
+      "question_number": 158,
+      "question": "FERVENT A Inexcitable B Enduring C Dispassionate D Subdued",
+      "options": [],
+      "answer": "C",
+      "explanation": "Fevent means showing a passionate intensity.\nSo option C, \"Dispassionate\", is clearly the antonym for fervent.",
+      "page": 58,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "8501fa88b278a8fa",
+      "question_number": 159,
+      "question": "MEANDERING A Sliding B Sloping C Strained D Straight",
+      "options": [],
+      "answer": "D",
+      "explanation": "Meandering means \"being a curvy path\" and the word straight is the perfect antonym.\nInstructions [160 - 164 ]",
+      "page": 58,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "3309a5307363163c",
+      "question_number": 160,
+      "question": "[PASSAGE] Directions :In the following questions out of the four alternatives, choose the one which best expresses the meaning of the given word. [QUESTION] LUXURIANT A Luxury-loving B Lovely C Rich D Abundant",
+      "options": [],
+      "answer": "D",
+      "explanation": "SSC CGL Free Online Coaching",
+      "page": 58,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "73f9493d392bb974",
+      "question_number": 161,
+      "question": "CANTANKEROUS A Cancerous B Ferocious C Quarrelsome D Fissiparous",
+      "options": [],
+      "answer": "C",
+      "explanation": "",
+      "page": 59,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "38e3d210c96de425",
+      "question_number": 162,
+      "question": "ONUS A Sadness B Happiness C Responsibility D Criticism",
+      "options": [],
+      "answer": "C",
+      "explanation": "",
+      "page": 59,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "9c2873945ecdf83e",
+      "question_number": 163,
+      "question": "DERISION A Humiliation B Embarrassment C Ridicule D Condemnation",
+      "options": [],
+      "answer": "C",
+      "explanation": "SSC CHSL Previous Question papers (download pdf)",
+      "page": 59,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "920c195cc7aa0d42",
+      "question_number": 164,
+      "question": "TRITE A Commonplace B Clever C Brief D Impudent",
+      "options": [],
+      "answer": "A",
+      "explanation": "Instructions [165 - 169 ]",
+      "page": 59,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "51e4c6eca8281b20",
+      "question_number": 165,
+      "question": "[PASSAGE] Directions :In the following questions a part of the sentence is bold. Below are given alternatives to the bold part at a, b and c which may improve the sentence. Choose the correct alternative. In case no improvement is needed, your answer is d. [QUESTION] Obviously he isn't cut up to be a good teacher. A cut out B cut in C cut for D No improvement",
+      "options": [],
+      "answer": "A",
+      "explanation": "Cut out for doing something means possessing the qualities required for doing that job",
+      "page": 59,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "8e792817de916643",
+      "question_number": 166,
+      "question": "Power got with money is the most craved for today. A sought after B wished for C welcomed for D No improvement",
+      "options": [],
+      "answer": "D",
+      "explanation": "Craved for= correct use of phrasal verb\nFree SSC Study Material (18,000 Solved Questions)",
+      "page": 60,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "818a18cf8d3daede",
+      "question_number": 167,
+      "question": "The brown shirt wants washing. A has to wash B is in need of a wash C requires awash D No improvement",
+      "options": [],
+      "answer": "C",
+      "explanation": "Structural and correct usage = requires a wash",
+      "page": 60,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a00641638e26e057",
+      "question_number": 168,
+      "question": "You are asked to copy this letter word by word. A word for word B word with word C word to word D No improvement",
+      "options": [],
+      "answer": "A",
+      "explanation": "Word for word - in exactly the same or, when translated, exactly equivalent words.",
+      "page": 60,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "b6bb610ec350f0f5",
+      "question_number": 169,
+      "question": "The weak man is a slave to his sensuous pleasures. A sensory B sensual C secondary D No improvement",
+      "options": [],
+      "answer": "B",
+      "explanation": "Sensual -of or arousing gratification of the senses and physical, especially sexual, pleasure.\nLatest Job Updates on Telegram - Join here\nInstructions [170 - 174 ]",
+      "page": 60,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "588fc314ac1fc018",
+      "question_number": 170,
+      "question": "[PASSAGE] Directions :In the following questions, out of the four alternatives, choose the one which can be substituted for the given words/sentence. [QUESTION] An underhand device resorted to in order to justify misconduct A Subterfuge B Manoeuvre C Stratagem D Complicity",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 61,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "6c26d4fea6f57d6a",
+      "question_number": 171,
+      "question": "Impossible to describe A Miraculous B Ineffable C Stupendous D Appalling",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 61,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "55c6f920350f7db0",
+      "question_number": 172,
+      "question": "One who criticises popular beliefs which he thinks is mistaken or unwise A Philistine B Iconoclast C Imposter D Cannibal",
+      "options": [],
+      "answer": "B",
+      "explanation": "Join SSC Daily Quiz Telegram Group",
+      "page": 61,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "334c1ebf3838bd74",
+      "question_number": 173,
+      "question": "Detaining and confining someone A Interruption B Interrogation C Interment D Internment",
+      "options": [],
+      "answer": "D",
+      "explanation": "",
+      "page": 61,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "030dd9bf9f7ce541",
+      "question_number": 174,
+      "question": "Science of the races of mankind A Genealogy B Epistemology C Ethnology D Sociology",
+      "options": [],
+      "answer": "C",
+      "explanation": "Instructions [175 - 179 ]",
+      "page": 62,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "4d35627b5df7e25f",
+      "question_number": 176,
+      "question": "[PASSAGE] Directions :In the following questions, the 1 stand the last sentences of the passage are numbered 1 and 6. The rest of the passage is split into four parts and named P, Q, R and S. These four parts are not given in their proper order. Read the sentence and find out which of the four combinations is correct. Then find the correct answer. [QUESTION] 1. It is easy to criticize the people at the helm, for the slow progress in every field. P. We are well aware that the intellectuals are leaving our country for better employment opportunities. Q. Then question remains unanswered because our country cannot show opportunities to the intellectuals. R. Then, what about their obligation to the Motherland ? S. First, we should ask ourselves as to what is happening to the young intellectuals in India. 6. This situation of 'Brain-Drain' leads to a variety of problems. A PSQR B RPSQ C PSRQ D SPRQ",
+      "options": [],
+      "answer": "D",
+      "explanation": "The correct answer is option number -D.\n1st sentence-It is easy to criticize the people at the helm, for the slow progress in every field.\nConnectors- First, we should ask ourselves as to what is happening to the young intellectuals in India.\nThe introductory part of the sentence talks about general statement of criticising people for the slow progress.\nNext part should tells more about that -sentence `S' is telling about that -it says instead of criticising people we should ask ourselves\nwhat is happening to the young intellectuals.\nConnectors-We are well aware that the intellectuals are leaving our country for better employment opportunities .\nWhat is happening to the young intellectuals of the country?\nThis question is answered in sentence `P'.\nConnectors- Then, what about their obligation to the Motherland ?\nsentence `P' answered about the young intellectuals,only sentence `R' seems to be most logical to follow after P.\nConnectors-Then question remains unanswered because our country cannot show opportunities to the intellectuals.\nSentence `R' questions about the obligation of young intellectuals towards Motherland.\nSentence `Q' inform about that.Key is `Then question remains unanswered'\nSo correct sequence is- SPRQ.\n25 SSC CHSL Mocks for just Rs. 149",
+      "page": 64,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "855a1d27c3bdfc66",
+      "question_number": 177,
+      "question": "1. It is the responsibility of parents to teach the young moral values in life. P P Many children take advantage of their parents' busy schedule.",
+      "options": [
+        {
+          "id": "Q",
+          "text": "This results in children's ignorance of social values.",
+          "is_correct": false
+        },
+        {
+          "id": "R",
+          "text": "The reason behind it is that parents are quite busy nowadays.",
+          "is_correct": false
+        },
+        {
+          "id": "S",
+          "text": "Nowadays parents spend very meagre time with children.",
+          "is_correct": false
+        }
+      ],
+      "answer": "",
+      "explanation": "",
+      "page": 64,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a99f959c83193352",
+      "question_number": 6,
+      "question": "As such, the society is going away from the value system. A SRPQ B PQRS C SQRP D SPQR",
+      "options": [],
+      "answer": "A",
+      "explanation": "The correct answer is option number -A.\nThe 1st sentence-It is the responsibility of parents to teach the young moral values in life\nConnectors-Nowadays parents spend very meagre time with children.\nOnly option `S' will follow after 1st sentence.\nConnectors-The reason behind it is that parents are quite busy nowadays\nOption `R' explains why parents are unable to spend less time with children.\nConnectors-Many children take advantage of their parents' busy schedule.\nConnectors-This results in children's ignorance of social values.\nThe correct sequence therefore is -SRPQ.",
+      "page": 64,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "a1cea09488ca2759",
+      "question_number": 178,
+      "question": "1. The man who does his duty without any selfish desire for fruit may be called a sanyasi as well as yogi.",
+      "options": [
+        {
+          "id": "Q",
+          "text": "He would practise yoga, i.e., evenness of temper, and cannot but perform action.",
+          "is_correct": false
+        },
+        {
+          "id": "R",
+          "text": "The root of the matter is that one should not allow his mind to flit from object of desire to another and from that to a third.",
+          "is_correct": false
+        },
+        {
+          "id": "S",
+          "text": "But he who abstains from action altogether is only an idler.",
+          "is_correct": false
+        }
+      ],
+      "answer": "",
+      "explanation": "",
+      "page": 65,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "308dbc3250e4431a",
+      "question_number": 6,
+      "question": "A yogi is one who is not attached to his objects of sense or to action and whose mind has ceased to roam restlessly. A SRQP B RQPS C QRSP D PRSQ",
+      "options": [],
+      "answer": "A",
+      "explanation": "1sentence - The man who does his duty without any selfish desire for fruit may be called a sanyasi as well as yogi.\nConnectors-But he who abstains from action altogether is only an idler.\nConnectors-The root of the matter is that one should not allow his mind to flit from object of desire to another and from that to a third\n1st sentence,define what is yogi/Sanyansi.\nOption-S-tells about idle-the one who didn't do anything.\nConnectors-The root of the matter is that one should not allow his mind to flit from object of desire to another and from that to a\nthird.\nConnectors-He would practise yoga, i.e., evenness of temper, and cannot but perform action\nLast part is\nThe man who has achieved much evenness of temper will be serene, because his mere thoughts are changed with the strength of\nThe correct sequence is SRQP.",
+      "page": 65,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "aa5f0b3bbcf12dca",
+      "question_number": 179,
+      "question": "1. This was an important day for Alan. P. It was a cold day, but Alan would be warm. Q. For the first time he was going to hunt seals alone. R. First he put on his fur-lined jacket. S. Then he put on mittens and boots of deerskin to protect his hands and feet from the cold. 6. Finally he picked up the gun he had cleaned so carefully the day before. A PQRS B QPRS C PRSQ D QRPS",
+      "options": [],
+      "answer": "B",
+      "explanation": "The correct answer is option number -B\n1st sentence-This was an important day for Alan.\nConnectors from Part Q to Part P-\nConnectors-For the first time he was going to hunt seals alone.\nSentence Q connects sentence P\nSentence Q-tells that for Alan it was an important day.Since pronoun `He' is used in other sentences,first sentence should mention the\nname.Option,Q is hence the correct choice.\nThe next sentence should explain why it is an important day for Alan\nOnly sentence `P'  explains that\nFor the 1st time he was going for hunting alone.\nConnectors from Part P to Part R\nConnectors-It was a cold day, but Alan would be warm\nConnectors-First he put on his fur-lined jacket.\nNow,only one option is remaining-\nThen he put on mittens and boots of deerskin to protect his hands and feet from the cold\nLast sentence will be -\nFinally he picked up the gun he had cleaned so carefully the day before.\nThe correct sequence is therefore-QPRS.\nSSC CGL Tier-2 Previous Papers PDF\nInstructions [180 - 184 ]",
+      "page": 66,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "9a2757b77be3c9ba",
+      "question_number": 180,
+      "question": "[PASSAGE] Directions :In the following questions, a sentence has been given in Active Voice/Passive Voice, Out of the four alternatives suggested, select the one which best expresses the same sentence in Passive/ Active Voice. [QUESTION] They have made a film based on this novel. A A film was based on this novel and made. B A film have been made based on, this novel. C A film, based on this novel, has been made D A film has been based and made on this novel.",
+      "options": [],
+      "answer": "C",
+      "explanation": "The correct answer is option number -C\nThe given sentence is in the active voice.\nWe need to change it into passive voice.\nIt is in\nS +H.V+(V2)+ O. (Active Voice)\nIn passive voice it will be,\nO+H.V+been+V2+by+Subject\nActive Voice-They have made a film based on this novel.\nPassive Voice- A film, based on this novel, has been made.\nThe given sentence is in the present perfect form.\nWhile changing it into passive voice,we need to use `been' after helping verb.\nThe correct choice is C.\nOption A -is in past form.(was is used)\nOption B & D are grammatically incorrect.",
+      "page": 66,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "b4086f56680d0fdf",
+      "question_number": 181,
+      "question": "The people couldn't move me to the hospital and the doctor operated on me at home. A I couldn't be moved to the hospital and was operated on at home by the doctor. B I couldn't be moved to the hospital and I had to be operated on at home. C I couldn't be moved to the hospital and I was operated at home by the doctor. D I couldn't be moved to the hospital by the people and operated on at home.",
+      "options": [],
+      "answer": "A",
+      "explanation": "Given sentence is in active voice(compounded using 'and ') and change it into passive voice.\nSince there are two simple sentence and we should change the voices of both the sentences\nIt is in the form of ' sub1 + modal auxiliary +not+ V1+ obj' and ' sub2 + V2 + obj'\nIt is to be converted into the from of ' obj+ modal auxiliary +not+be+ V3+ sub1 and obj + was/were+ v3 + by+ sub2'.\nIn this case we can eliminate the group of people. Simply I couldn't be moved conveys the actual meaning. Then the word ' I ' don't need\nto place again. since it's connected using 'and'.\nSo the correct answer is A.",
+      "page": 67,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "af08f1197c5892e6",
+      "question_number": 182,
+      "question": "Why did he deprive you of the membership ? A Why you were deprived of the membership? B Why were you deprived of his membership by him ? C Why was he deprived of his membership D Why were you deprived of your membership by him ?",
+      "options": [],
+      "answer": "D",
+      "explanation": "It's in the form of 'Wh question + auxiliary verb + subject +V1+obj'\nSo we need to convert in the form of ''Wh question + auxiliary verb + obj + V2 + by + subject'\nBy considering option B & D, since the subject is you  it should be our membership, the correct Answer is D.\nSSC CGL Important Questions PDF",
+      "page": 67,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "b983719b9103eac8",
+      "question_number": 183,
+      "question": "The news has been brought to us by him. A He brought us the news. B He has brought us the news. C He was brought the news to us. D We brought the news to him.",
+      "options": [],
+      "answer": "B",
+      "explanation": "Given sentence is in passive voice. According to the given instruction change it into active voice.\nIt's given in the form of 'Obj+have/has been+V3+ by+ subject'.\nThe active form of  the above sentence is 'subject +have /has +V3 + object '.\nSo the option B is correct answer",
+      "page": 68,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "10d44fa83d0d6d10",
+      "question_number": 184,
+      "question": "Not a word was spoken by the criminal in self defence. A The criminal spoke not a word in self defence. B The criminal in self defence spoke no word. C The criminal did not speak a word in self defence. D The criminal spoke in self defence not a word.",
+      "options": [],
+      "answer": "C",
+      "explanation": "Given sentence is passive voice. According to the given instruction change it into active voice .\nThe given sentence is in past tense in the form of 'was not + V3 + by'.\nTo convert it into active voice Change it in the form of  'did not + V1'.\nSo option C suits the best of all other options.\nInstructions [185 - 189 ]",
+      "page": 68,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "69f33a606e45dfb1",
+      "question_number": 185,
+      "question": "Special words used in technical discussion A may become part of common speech B never last long C should resemble mathematical formula D should be confined to scientific fields",
+      "options": [],
+      "answer": "C",
+      "explanation": "1500 + Free Must Solved SSC Questions (With Solutions)",
+      "page": 68,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "b94e030e0b80e051",
+      "question_number": 186,
+      "question": "The writer of this article is A a scientist B a politician C a linguist D a businessman",
+      "options": [],
+      "answer": "C",
+      "explanation": "",
+      "page": 69,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "e2a2e278d736e4b0",
+      "question_number": 187,
+      "question": "This passage is primarily concerned with A various occupations and professions B technical terminology C scientific undertakings D a new language",
+      "options": [],
+      "answer": "B",
+      "explanation": "",
+      "page": 69,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "6c4fe96fa7494d48",
+      "question_number": 188,
+      "question": "It is true that A various professions and occupations often interchange words B there is always a non-technical word that may be substituted for the technical word C the average man often uses in his own vocabulary what was once technical language not meant for him D everyone is interested in scientific findings",
+      "options": [],
+      "answer": "C",
+      "explanation": "General Science Notes for SSC CGL",
+      "page": 69,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    },
+    {
+      "question_id": "e6da66e8acab8342",
+      "question_number": 189,
+      "question": "In recent years, there has been a marked increase in the number of technical terms in the nomenclature of A Farming B Fishing C Sports D Government",
+      "options": [],
+      "answer": "D",
+      "explanation": "Free SSC Study Material (18,000 Solved Questions)\nSSC CGL Free Mock Test\nSSC CGL Previous Papers (DOWNLOAD PDF)\n25 SSC CHSL Mocks for just Rs. 149\nSSC CGL Tier-2 Previous Papers PDF\nSSC CGL Important Questions PDF\n1500 + Free Must Solved SSC Questions (With Solutions)\nGeneral Science Notes for SSC CGL\nFree SSC Study Material (18,000 Solved Questions)\nSSC Exam Free Videos (Youtube)\nSSC Free Preparation App\nDaily Free SSC Practice Set\nSSC CGL Free Online Coaching\nSSC CHSL Previous Question papers (download pdf)\nFree SSC Study Material (18,000 Solved Questions)\nLatest Job Updates on Telegram - Join here\nJoin SSC Daily Quiz Telegram Group",
+      "page": 69,
+      "subject": "English Comprehension",
+      "confidence_score": 65,
+      "status": "needs_review",
+      "validation_errors": [
+        "MISSING_OPTION",
+        "NO_ANSWER"
+      ],
+      "review_question_text": false,
+      "review_options": true,
+      "review_answer_key": true
+    }
+  ]
+}
