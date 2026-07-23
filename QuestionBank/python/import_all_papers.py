@@ -296,39 +296,39 @@ def import_all_papers(json_dir, images_dir, mongo_uri, db_name="kr_academy"):
             total_error += 1
             continue
 
-        # Apply LaTeX conversions and save back to disk
-        modified = False
-        for q in questions_list:
-            # Check question
-            old_q = q.get("question", "") or ""
-            new_q = to_latex(old_q)
-            if old_q != new_q:
-                q["question"] = new_q
-                modified = True
-                
-            # Check explanation
-            old_exp = q.get("explanation", "") or ""
-            new_exp = to_latex(old_exp)
-            if old_exp != new_exp:
-                q["explanation"] = new_exp
-                modified = True
-                
-            # Check options
-            options = q.get("options", [])
-            for opt in options:
-                if isinstance(opt, dict):
-                    old_text = opt.get("text", "") or ""
-                    new_text = to_latex(old_text)
-                    if old_text != new_text:
-                        opt["text"] = new_text
-                        modified = True
-
-        if modified:
-            try:
-                with open(filepath, "w", encoding="utf-8") as fw:
-                    json.dump(questions_list, fw, indent=2, ensure_ascii=False)
-            except Exception as e:
-                print(f"  Warning: failed to write updated JSON back to disk: {e}")
+        # Apply LaTeX conversions and save back to disk (Commented out to prevent corruption of clean templates)
+        # modified = False
+        # for q in questions_list:
+        #     # Check question
+        #     old_q = q.get("question", "") or ""
+        #     new_q = to_latex(old_q)
+        #     if old_q != new_q:
+        #         q["question"] = new_q
+        #         modified = True
+        #         
+        #     # Check explanation
+        #     old_exp = q.get("explanation", "") or ""
+        #     new_exp = to_latex(old_exp)
+        #     if old_exp != new_exp:
+        #         q["explanation"] = new_exp
+        #         modified = True
+        #         
+        #     # Check options
+        #     options = q.get("options", [])
+        #     for opt in options:
+        #         if isinstance(opt, dict):
+        #             old_text = opt.get("text", "") or ""
+        #             new_text = to_latex(old_text)
+        #             if old_text != new_text:
+        #                 opt["text"] = new_text
+        #                 modified = True
+        # 
+        # if modified:
+        #     try:
+        #         with open(filepath, "w", encoding="utf-8") as fw:
+        #             json.dump(questions_list, fw, indent=2, ensure_ascii=False)
+        #     except Exception as e:
+        #         print(f"  Warning: failed to write updated JSON back to disk: {e}")
 
         for idx, q in enumerate(questions_list):
             try:
