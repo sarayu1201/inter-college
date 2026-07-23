@@ -21,6 +21,30 @@ export const cleanAndEnsureMathDelimiters = (text) => {
   str = str.replace(/\\\(\}/g, '}');
   str = str.replace(/\^\\\)/g, '^');
 
+  // Merge adjacent math blocks that were split by non-alphabetic math connectors or "of"
+  // E.g. \)\% \text{ of } \( -> \% \text{ of }
+  str = str.replace(/\\\)\s*([^\)]*?)\s*\\\(/g, (match, p1) => {
+    let cleaned = p1
+      .replace(/\\text\s*\{\s*of\s*\}/g, '')
+      .replace(/\\text\s*\{\s*is\s*\}/g, '')
+      .replace(/\\frac/g, '')
+      .replace(/\\div/g, '')
+      .replace(/\\times/g, '')
+      .replace(/\\sqrt/g, '')
+      .replace(/\\left/g, '')
+      .replace(/\\right/g, '')
+      .replace(/\bof\b/g, '')
+      .replace(/\bis\b/g, '');
+      
+    if (/[a-zA-Z]{2,}/.test(cleaned)) {
+      return match;
+    }
+    return p1;
+  });
+
+  // Pull trailing math operators/symbols at the end of a math block inside it
+  str = str.replace(/\\\)\s*([\^_\d\+\-\*\/%]+)/g, '$1\\)');
+
   // 3. Convert \( and \) to $
   str = str.replace(/\\\(/g, '$').replace(/\\\)/g, '$');
   // Convert \[ and \] to $$
