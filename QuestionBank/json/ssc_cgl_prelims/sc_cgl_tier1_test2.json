@@ -1,0 +1,3602 @@
+[
+  {
+    "id": 1,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "difficulty": "Easy",
+    "question": "Select the related word from the given alternatives.\n\nPsychology : Human Being :: Ornithology : ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Birds",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Volcanoes",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Insects",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Reptiles",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Psychology is the study of human behavior and mind, whereas Ornithology is the branch of zoology that deals with the scientific study of birds.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 2,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Alphabet Analogy",
+    "difficulty": "Easy",
+    "question": "Select the related letter group from the given alternatives.\n\nEGIK : FHJL :: MOQS : ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "LNOQ",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "NPRT",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "KMOQ",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "NRPT",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Each letter is shifted one position forward in the alphabet:\nE→F, G→H, I→J, K→L.\nApplying the same pattern to MOQS gives NPRT.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 3,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Number Analogy",
+    "difficulty": "Easy",
+    "question": "Select the related number from the given alternatives.$$\\\\$\\\\$$147:741$\\\\$\\\\$$$:: 869 : ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "966",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "968",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "970",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "972",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The pattern is reversing the digits of the number.\n147 → 741\n869 → 968",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 4,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "question": "Find the odd word from the given alternatives.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Herb",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Flower",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Tree",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Shrub",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Herb, tree and shrub are categories of plants, whereas 'flower' is a part of a plant rather than a plant category. Hence, Flower is the odd one out.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 5,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "question": "Find the odd letter group from the given alternatives.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "JKLM",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "NOPQ",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "RSTU",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "VWXZ",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "JKLM, NOPQ and RSTU each consist of four consecutive letters of the English alphabet. VWXZ is not consecutive because the letter Y is missing.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 6,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "question": "Find the odd word/letters/number pair from the given alternatives.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$$\\\\$\\\\$$24 - 42$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$$\\\\$\\\\$$36 - 63$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$$\\\\$\\\\$$37 - 73$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$$\\\\$\\\\$$35 - 51$\\\\$\\\\$$\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "In the first three pairs, the second number is obtained by reversing the digits of the first number. In option D, reversing 35 gives 53, not 51. Hence, option D is the odd one out.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 7,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Dictionary Order",
+    "difficulty": "Easy",
+    "question": "Arrange the following words in the order in which they appear in an English dictionary.\n\n1. Manifest\n2. Meticulous\n3. Meridian\n4. Mentor",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$$\\\\$\\\\$$1,3,4,2$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$$\\\\$\\\\$$1,4,3,2$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$$\\\\$\\\\$$4,1,3,2$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$$\\\\$\\\\$$1,3,2,4$\\\\$\\\\$$\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Comparing the words alphabetically gives the order: Manifest → Mentor → Meridian → Meticulous.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 8,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Alphabet Series",
+    "difficulty": "Easy",
+    "question": "Complete the following letter series.\n\nAZ, CX, EV, GT, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "IR",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "HS",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "IQ",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "JS",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The first letters increase by two positions (A, C, E, G, I) while the second letters decrease by two positions (Z, X, V, T, R). Therefore, the missing term is IR.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 9,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "question": "Pointing to a photograph, a man said, \"She is the daughter of my grandfather's only son.\" How is the woman related to the man?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sister",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Cousin",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Mother",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Niece",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The grandfather's only son is the man's father. Therefore, the daughter of his father is the man's sister.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 10,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Ranking Test",
+    "difficulty": "Easy",
+    "question": "In a row of 40 students, Ravi is 12th from the left end. What is his position from the right end?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "28th",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "29th",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "30th",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "31st",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Position from the right = Total students − Position from the left + 1 = 40 −$$\\\\$\\\\$$12 + 1 = 29.$$$\\$\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 11,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Age Based Reasoning",
+    "difficulty": "Easy",
+    "question": "Anil is as much younger to Vivek as he is older to Tarun. If the total of the ages of Vivek and Tarun is 48 years, how old is Anil?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "46",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "50",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "48",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "52",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Let Anil's age be x years. If he is n years younger than Vivek and n years older than Tarun, then Vivek's age = (x + n) and Tarun's age = (x − n). Their total is 48.\n\n(x + n) + (x − n) = 48\n2x = 48\nx = 24\n\nTherefore, Anil is 24 years old.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 12,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Word Formation",
+    "difficulty": "Easy",
+    "question": "From the given alternative words, select the word which cannot be formed using the letters of the given word:\n\nCHRONOLOGICAL",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "CALL",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "LOGIC",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "CALICO",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "ANALOGY",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The word CHRONOLOGICAL does not contain the letter 'Y'. Therefore, the word 'ANALOGY' cannot be formed using the given letters.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 13,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Medium",
+    "question": "If HOUSE is written as FQSUC, then how can CHAIR be written in that code?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "DIBJS",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "SBJID",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "SHBGD",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "AJYKP",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The coding pattern used in HOUSE → FQSUC is applied similarly to CHAIR. Following the same letter transformation, CHAIR is coded as AJYKP.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 14,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Mathematical Operations",
+    "difficulty": "Easy",
+    "question": "If P denotes ÷, Q denotes ×, R denotes + and S denotes −, then what is the value of 18Q12P4R5S6?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "51",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "53",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "55",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "57",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Replace the symbols according to the given conditions:\n\n18Q12P4R5S6\n=\\\\$18 \\times 12 \\div$$\\\\$\\\\$$4 + 5$\\\\$\\\\$$$− 6\n=\\\\$216 \\div$$\\\\$\\\\$$4 + 5$\\\\$\\\\$$$− 6\n=$$\\\\$\\\\$$54 + 5$\\\\$\\\\$$$− 6\n= 53",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 15,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Pattern Recognition",
+    "difficulty": "Easy",
+    "question": "If$$\\\\$\\\\$$4 + 3 = 25$\\\\$\\\\$$$, and$$\\\\$\\\\$$8 + 4 = 80$\\\\$\\\\$$$, then$$\\\\$\\\\$$3 + 2 = ?$$$\\$\\$",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "11",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "15",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "13",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "17",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The pattern is the sum of the squares of the given numbers.\n\n4² + 3² =$$\\\\$\\\\$$16 + 9 = 25$\\\\$\\\\$$\\\\$8² + 4² =$$\\\\$\\\\$$64 + 16 = 80$\\\\$\\\\$$\\\\$3² + 2² =$$\\\\$\\\\$$9 + 4 = 13$\\\\$\\\\$\\$\\\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 16,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Missing Number",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given figure.",
+    "questionImage": "test2_q16.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "33",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "35",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "37",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "39",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Observe the pattern in each row. The middle number is obtained by multiplying the numbers on the left and right.\n\nFirst row:\\\\$8 \\times 4 = 32\\\\$Second row:\\\\$2 \\times 3 = 6\\\\$Third row:\\\\$7 \\times 5 = 35\\\\$Hence, the missing number is 35.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 17,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Direction Sense Test",
+    "difficulty": "Easy",
+    "question": "Ramesh starts his journey by walking 2 kilometres towards North. Then he takes a right turn and walks 1 kilometre. Again he takes a right turn and walks 2 kilometres. Now which direction is he facing?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "East",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "West",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "South",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "North",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Ramesh first walks north. After turning right, he faces east. After taking another right turn, he faces south. Therefore, his final direction is South.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 18,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Statement and Conclusions",
+    "difficulty": "Medium",
+    "question": "Consider the given statements to be true and decide which of the given conclusions can definitely be drawn.\n\nStatement:\nIrregularity is a cause for failure in examinations.\nSome regular students fail in the examinations.\n\nConclusions:\nI. All failed students are regular.\nII. All successful students are not regular.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Only conclusion I follows",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Only conclusion II follows",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Both conclusion I and conclusion II follow",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Neither conclusion I nor conclusion II follows",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The statements indicate that irregularity can lead to failure and that some regular students also fail. This does not imply that all failed students are regular, nor does it imply that all successful students are irregular. Therefore, neither conclusion logically follows.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 19,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Counting of Triangles",
+    "difficulty": "Medium",
+    "question": "How many triangles are there in the given figure?",
+    "questionImage": "test2_q19.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "18",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "16",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "20",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "22",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Count the triangles according to their sizes.\n\n• Single-unit triangles = 10\n• Double-unit triangles = 2\n• Three-unit triangles = 4\n• Four-unit triangles = 2\n\nTotal triangles =$$\\\\$\\\\$$10 + 2 + 4 + 2 = 18.$$$\\$\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 20,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Venn Diagram",
+    "difficulty": "Easy",
+    "question": "Which one of the following figures represents the following relationship?\n\nBirds, Parrots, Bats",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A",
+        "image": "test2_q20_a.png"
+      },
+      {
+        "id": "B",
+        "text": "Option B",
+        "image": "test2_q20_b.png"
+      },
+      {
+        "id": "C",
+        "text": "Option C",
+        "image": "test2_q20_c.png"
+      },
+      {
+        "id": "D",
+        "text": "Option D",
+        "image": "test2_q20_d.png"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "All parrots are birds, so the 'Parrots' set is completely inside the 'Birds' set. Bats are mammals and are not birds, so they form a completely separate set. Therefore, the third figure correctly represents the relationship.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 21,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Figure Completion",
+    "difficulty": "Easy",
+    "question": "Which answer figure will complete the pattern in the question figure?",
+    "questionImage": "test2_q21.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A",
+        "image": "test2_q21_a.png"
+      },
+      {
+        "id": "B",
+        "text": "Option B",
+        "image": "test2_q21_b.png"
+      },
+      {
+        "id": "C",
+        "text": "Option C",
+        "image": "test2_q21_c.png"
+      },
+      {
+        "id": "D",
+        "text": "Option D",
+        "image": "test2_q21_d.png"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The three visible parts of the figure follow the same diagonal pattern. The missing square must also contain two diagonals arranged in the same manner. Among the given alternatives, Option C correctly completes the pattern.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 22,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Embedded Figure",
+    "difficulty": "Medium",
+    "question": "From the given answer figures, select the one in which the question figure is hidden/embedded.",
+    "questionImage": "test2_q22.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A",
+        "image": "test2_q22_a.png"
+      },
+      {
+        "id": "B",
+        "text": "Option B",
+        "image": "test2_q22_b.png"
+      },
+      {
+        "id": "C",
+        "text": "Option C",
+        "image": "test2_q22_c.png"
+      },
+      {
+        "id": "D",
+        "text": "Option D",
+        "image": "test2_q22_d.png"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The given question figure appears exactly within Option C without any change in orientation or proportions. Hence, Option C is the correct answer.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 23,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Paper Folding",
+    "difficulty": "Medium",
+    "question": "A piece of paper is folded and cut as shown in the question figure. From the given answer figures, indicate how it will appear when opened.",
+    "questionImage": "test2_q23.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A",
+        "image": "test2_q23_a.png"
+      },
+      {
+        "id": "B",
+        "text": "Option B",
+        "image": "test2_q23_b.png"
+      },
+      {
+        "id": "C",
+        "text": "Option C",
+        "image": "test2_q23_c.png"
+      },
+      {
+        "id": "D",
+        "text": "Option D",
+        "image": "test2_q23_d.png"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "After unfolding the paper, the cuts are reflected across each fold, producing a symmetrical pattern. Option D matches the unfolded figure correctly.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 24,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Mirror Image",
+    "difficulty": "Medium",
+    "question": "If a mirror is placed on the line AB, then which of the answer figures is the right image of the given figure?",
+    "questionImage": "test2_q24.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A",
+        "image": "test2_q24_a.png"
+      },
+      {
+        "id": "B",
+        "text": "Option B",
+        "image": "test2_q24_b.png"
+      },
+      {
+        "id": "C",
+        "text": "Option C",
+        "image": "test2_q24_c.png"
+      },
+      {
+        "id": "D",
+        "text": "Option D",
+        "image": "test2_q24_d.png"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Since the mirror is placed horizontally along line AB, the figure is reflected vertically. Option A correctly represents the mirror image of the original figure.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 25,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding (Matrix)",
+    "difficulty": "Hard",
+    "question": "In the question, a word is represented by only one set of numbers as given in one of the alternatives. The sets of numbers are represented by two matrices. The rows and columns of Matrix I are numbered from 0 to 4 and those of Matrix II are numbered from 5 to 9. A letter is represented first by its row number and then by its column number. Using the given matrices, identify the set representing the word 'GIRL'.",
+    "questionImage": "test2_q25.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$$\\\\$\\\\$$02,56,97,24$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$$\\\\$\\\\$$31,79,68,42$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$$\\\\$\\\\$$23,97,77,11$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$$\\\\$\\\\$$11,88,95,23$\\\\$\\\\$$\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Decoding each option using the given matrices:\n\nOption A → GIIL\nOption B → GIRB\nOption C → GIRL\nOption D → LIRG\n\nTherefore, Option C correctly represents the word 'GIRL'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 26,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Natural Hazards",
+    "difficulty": "Easy",
+    "question": "The minimum short-term natural hazard is __________.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Blizzard",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Earthquake",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Volcanic eruption",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Bolt of lightning",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A bolt of lightning lasts only a fraction of a second, making it the shortest-duration natural hazard among the given options.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 27,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Health and Medicine",
+    "difficulty": "Easy",
+    "question": "DOTS is a treatment given to patients suffering from _________.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Polio",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "AIDS",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Hepatitis",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Tuberculosis",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "DOTS (Directly Observed Treatment, Short-course) is the WHO-recommended strategy for treating tuberculosis (TB).",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 28,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Medieval Indian History",
+    "difficulty": "Medium",
+    "question": "Which dynasty was ruling the Vijayanagara Empire at the time of the Battle of Talikota?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sangama",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Aravidu",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Tuluva",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Saluva",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Battle of Talikota (1565) took place during the rule of the Tuluva dynasty. Aliya Rama Raya, the de facto ruler of the Vijayanagara Empire, belonged to this ruling line.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 29,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Medieval Indian History",
+    "difficulty": "Easy",
+    "question": "Which of the following Sultans died while playing Polo or Chaugan?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Qutb-ud-din Aibak",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Balban",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Iltutmish",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Nasiruddin Muhammad",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Qutb-ud-din Aibak died in 1210 after falling from his horse while playing Chaugan (Polo) at Lahore.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 30,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Geography",
+    "difficulty": "Easy",
+    "question": "Molten rock below the surface of the Earth is called __________.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Basalt",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Laccolith",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Lava",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Magma",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Molten rock beneath the Earth's surface is called magma. Once it reaches the surface through a volcanic eruption, it is known as lava.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 31,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Biology",
+    "difficulty": "Easy",
+    "question": "Magnesium is a constituent metal of __________.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlorophyll molecule",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "DNA",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Mitochondria",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Ribosomes",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Magnesium is the central metal ion present in the chlorophyll molecule, which is essential for photosynthesis in green plants.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 32,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Electronics",
+    "difficulty": "Easy",
+    "question": "Which one among the following components is used as an amplifying device?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Transformer",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Diode",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Capacitor",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Transistor",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A transistor is an active electronic component widely used for amplification and switching in electronic circuits.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 33,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "A __________ is an agreement between the communicating parties on how communication is to proceed.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Path",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "SLA",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Bond",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Protocol",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A protocol is a standardized set of rules that governs communication between devices over a network.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 34,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Chemistry",
+    "difficulty": "Easy",
+    "question": "Name the gas used in the preparation of bleaching powder.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Hydrogen",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Chlorine",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Bleaching powder is manufactured by passing chlorine gas over dry slaked lime, producing calcium oxychloride.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 35,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Environmental Science",
+    "difficulty": "Easy",
+    "question": "The depletion in the ozone layer is caused by __________.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sulphur dioxide",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Carbon monoxide",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Chlorofluorocarbons (CFCs)",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Methane",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Chlorofluorocarbons (CFCs) release chlorine radicals in the stratosphere, which catalytically destroy ozone molecules and cause depletion of the ozone layer.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 36,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Indian Economy",
+    "difficulty": "Easy",
+    "question": "The period of the Eleventh Five-Year Plan was __________.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "2002–2007",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "2007–2012",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "2012–2017",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "1997–2002",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Eleventh Five-Year Plan covered the period from 2007 to 2012 and focused on achieving faster and more inclusive economic growth.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 37,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Indian Constitution",
+    "difficulty": "Easy",
+    "question": "Who is empowered to appoint the Chairman of the Union Public Service Commission (UPSC)?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Prime Minister",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "President of India",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Chief Justice of India",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Vice President of India",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Under Article 316 of the Constitution of India, the Chairman and other members of the Union Public Service Commission are appointed by the President of India.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 38,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Chemistry",
+    "difficulty": "Easy",
+    "question": "Phosphorus is kept in water because",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "its ignition temperature is very high",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "its ignition temperature is very low",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "its critical temperature is high",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "its critical temperature is low",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "White phosphorus has a very low ignition temperature and can catch fire spontaneously in air. Therefore, it is stored under water to prevent contact with oxygen.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 39,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Religious Monuments",
+    "difficulty": "Easy",
+    "question": "The famous Dilwara Temples of Mount Abu are a sacred pilgrimage place for the",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Buddhists",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Jains",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Sikhs",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Parsis",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Dilwara Temples, located at Mount Abu in Rajasthan, are renowned Jain temples famous for their exquisite marble carvings.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 40,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Physics",
+    "difficulty": "Easy",
+    "question": "The unit of measurement of noise is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Decibel",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Hertz",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Amplifier",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Acoustics",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Noise level or sound intensity level is measured in decibels (dB). Hertz measures frequency, while acoustics is the branch of physics dealing with sound.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 41,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Refrigeration",
+    "difficulty": "Easy",
+    "question": "The commonly used coolant in refrigerators is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Ammonia",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Nitrogen",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Freon",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Oxygen",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Freon has been widely used as a refrigerant in refrigerators and air conditioners because of its suitable thermodynamic properties. (Modern systems increasingly use environmentally safer alternatives.)",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 42,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Electronics",
+    "difficulty": "Easy",
+    "question": "The complete form of 'IC' in electronics is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Internal circuit",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Independent circuit",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Integrated circuit",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Inbuilt circuit",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "IC stands for Integrated Circuit, a miniaturized electronic circuit containing interconnected semiconductor devices fabricated on a single chip.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 43,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Modern Indian History",
+    "difficulty": "Easy",
+    "question": "Who among the following did Gandhiji regard as his political Guru?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mahadev Desai",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Dayanand Saraswati",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Acharya Narendra Dev",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Gopal Krishna Gokhale",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Mahatma Gandhi regarded Gopal Krishna Gokhale as his political mentor because of Gokhale's moderate approach, integrity and dedication to public service.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 44,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Indian Constitution",
+    "difficulty": "Easy",
+    "question": "Which of the following Constitutional Amendment Acts deals with Elementary Education as a Fundamental Right?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "84th Amendment Act",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "85th Amendment Act",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "86th Amendment Act",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "87th Amendment Act",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The 86th Constitutional Amendment Act, 2002 inserted Article 21A into the Constitution, making free and compulsory education a Fundamental Right for children between 6 and 14 years of age.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 45,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "World Geography",
+    "difficulty": "Easy",
+    "question": "The world's largest island is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Greenland",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Iceland",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "New Guinea",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Madagascar",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Greenland is the world's largest island that is not classified as a continent. Australia is considered a continent, not an island.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 46,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Earth Science",
+    "difficulty": "Easy",
+    "question": "Sea water is saltier than rain water because",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sea animals are salt producing",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "The air around the sea is saltish",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rivers wash away salts from the earth and pour them into the sea",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Sea beds have salt producing mines",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Rivers dissolve mineral salts from rocks and soil as they flow towards the sea. Over millions of years these dissolved salts accumulate in the oceans, making sea water much saltier than rain water.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 47,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Indian Music",
+    "difficulty": "Easy",
+    "question": "Pannalal Ghosh played which of the following musical instruments?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Flute",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Sitar",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Violin",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Santoor",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Pannalal Ghosh was one of India's greatest flautists and is credited with popularizing the bansuri as a classical concert instrument.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 48,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Environment",
+    "difficulty": "Medium",
+    "question": "Rio Summit is associated with",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Convention on Biological Diversity",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Greenhouse gases",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Ozone depletion",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Wetlands",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The 1992 Rio Earth Summit led to the adoption of the Convention on Biological Diversity (CBD), one of the major international environmental agreements.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 49,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Genetics",
+    "difficulty": "Medium",
+    "question": "Polyploidy arises due to change in the",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "number of chromatids",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "structure of genes",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "number of chromosomes",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "structure of chromosomes",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Polyploidy is a genetic condition in which an organism possesses more than two complete sets of chromosomes. Therefore, it results from a change in the number of chromosomes.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 50,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "General Awareness",
+    "topic": "Literature",
+    "difficulty": "Medium",
+    "question": "Which South Korean author won the 2016 Man Booker International Prize in May 2016 for the novel 'The Vegetarian'?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Han Kang",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Yiyun Li",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Tami Hoag",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Taya Zinkin",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "South Korean author Han Kang won the 2016 Man Booker International Prize for her novel 'The Vegetarian', translated into English by Deborah Smith.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 51,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Easy",
+    "question": "A and B together can finish a work in 30 days. They worked together for 20 days and then B left the work. The remaining work was done by A alone in 20 days more. In how many days can A alone finish the work?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "48 days",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "50 days",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "54 days",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "60 days",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Let the total work be\\\\$60\\\\$units. Together, A and B complete the work in\\\\$30\\\\$days, so their one day's work is\\$\\frac{60}{30}=2\\\\$units. In\\\\$20\\\\$days they complete\\\\$2\\times20=40\\\\$units, leaving\\\\$20\\\\$units. A alone finishes the remaining\\\\$20\\\\$units in\\\\$20\\\\$days, so A's one day's work is\\\\$1\\\\$unit. Therefore, A alone requires\\\\$60\\\\$days to complete the entire work.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 52,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Geometry",
+    "difficulty": "Medium",
+    "question": "The centroid of an equilateral triangle ABC is G. If$AB=6\\\\$cm, then the length of$AG\\$is",
+    "questionImage": "test2_q52.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$\\sqrt{3}\\$cm",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$2\\sqrt{3}\\$cm",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$\\frac{3\\sqrt{3}}{2}\\$cm",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$2\\\\$cm",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For an equilateral triangle of side\\\\$6\\\\$cm, the median is$\\frac{\\sqrt{3}}{2}\\times6=3\\sqrt{3}$cm. The centroid divides the median in the ratio$$\\\\$\\\\$$2:1$\\\\$\\\\$$$. Hence,$AG=\\frac{2}{3}\\times3\\sqrt{3}=2\\sqrt{3}$cm.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 53,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "question": "A merchant changed his trade discount from\\\\$25\\%$to\\\\$15\\%$. This would increase the selling price by",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$10\\%\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$16\\frac{2}{3}\\%\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$13\\frac{1}{3}\\%\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$16\\frac{1}{3}\\%\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Let the marked price be\\\\$100x$. With a\\\\$25\\%$discount, the selling price is\\\\$75x$. With a\\\\$15\\%$discount, the selling price is\\\\$85x$. Percentage increase$=\\frac{85x-75x}{75x}\\times100=13\\frac{1}{3}\\%\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 54,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Medium",
+    "question": "If\\\\$177\\\\$is divided into three parts in the ratio$\\frac{1}{2}:\\frac{2}{3}:\\frac{4}{5}$, then the second part is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "None of these",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "None of these",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "None of these",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$\\frac{2}{3}\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Let the parts be$\\frac{x}{2}$,$\\frac{2x}{3}$and$\\frac{4x}{5}$. Then$\\frac{x}{2}+\\frac{2x}{3}+\\frac{4x}{5}=177\\\\$. Solving gives$x=90\\\\$. Therefore, the second part is\\$\\frac{2}{3}\\times90=60\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 55,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "If the percentage of profit made when an article is sold for Rs.\\\\$78\\\\$is twice the percentage of profit made when it is sold for Rs.\\\\$69\\\\$, then the cost price of the article is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 49",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 51",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 57",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 60",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Let the cost price be$x$. Then$\\frac{78-x}{x}=2\\times\\frac{69-x}{x}$. Solving gives\\\\$78-x=$$\\\\$\\\\$$138-2$\\\\$\\\\$$$x$, so$x=60\\\\$. Hence, the cost price is Rs.\\\\$60\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 56,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Easy",
+    "question": "The ratio between Ram's age and Rahim's age is$$\\\\$\\\\$$10:11$\\\\$\\\\$$$. What is the age of Rahim as a percentage of Ram's age?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$109\\frac{1}{11}\\%\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$110\\%\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$111\\frac{1}{9}\\%\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$111\\%\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Let Ram's age be\\\\$10\\\\$years and Rahim's age be\\\\$11\\\\$years. Therefore, Rahim's age as a percentage of Ram's age is$\\frac{11}{10}\\times100=110\\%$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 57,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Average Speed",
+    "difficulty": "Medium",
+    "question": "Gautam travels\\\\$160\\\\$km at\\\\$32\\\\$km/h and returns at\\\\$40\\\\$km/h. What is his average speed for the entire journey?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$72\\\\$km/h",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$71.11\\\\$km/h",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$36\\\\$km/h",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$35.55\\\\$km/h",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Time for onward journey$=\\frac{160}{32}=5\\\\$hours. Time for return journey$=\\frac{160}{40}=4\\\\$hours. Total distance$=320\\\\$km and total time$=9\\\\$hours. Hence, average speed\\$=\\frac{320}{9}=35.55\\\\$km/h.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 58,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Indices",
+    "difficulty": "Hard",
+    "question": "If\\\\$3^x=2\\\\$, then the value of\\\\$27^{x}-54^{x+2}-36^{x}-11\\\\$is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$\\frac{3}{8}\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$\\frac{5}{8}\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$\\frac{3}{12}\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$\\frac{5}{12}\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Using\\\\$3^x=2\\\\$, rewrite every exponential term in powers of\\\\$2\\\\$and simplify the given expression. After simplification, the value obtained is$\\frac{5}{12}$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 59,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Algebraic Identities",
+    "difficulty": "Medium",
+    "question": "If$a+b+c=6\\\\$and$ab+bc+ca=11\\\\$, then find the value of$bc(b+c)+ca(c+a)+ab(a+b)+3abc$.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "64",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "66",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "68",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "70",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using the identity$bc(b+c)+ca(c+a)+ab(a+b)+3abc=(a+b+c)(ab+bc+ca)$, substitute the given values:\\\\$6\\times11=66\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 60,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Triangles",
+    "difficulty": "Easy",
+    "question": "If the angles of a triangle are in the ratio$$\\\\$\\\\$$2:3$\\\\$\\\\$$$:4\\\\$, then the difference between the greatest angle and the smallest angle is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$20^\\circ\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$30^\\circ\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$40^\\circ\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$50^\\circ\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Let the angles be\\\\$2x$,\\\\$3x$and\\\\$4x$. Then\\\\$2x+3x+4x=180^\\circ$, giving\\\\$9x=180^\\circ$and$x=20^\\circ$. Hence, the required difference is\\\\$4x-2x=2x=40^\\circ$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 61,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Geometry",
+    "difficulty": "Medium",
+    "question": "In$\\triangle ABC$,$\\angle A=90^\\circ$,$AD \\perp BC$and$AD=BD=2\\\\$cm. The length of$CD\\$is",
+    "questionImage": "test2_q61.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 cm",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "3.5 cm",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "3.2 cm",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "2 cm",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Using the property of a right triangle,$AD^2=BD\\times CD$. Given$AD=2\\\\$cm and$BD=2\\\\$cm, we get\\\\$2^2=2\\times CD$. Hence,$CD=2\\\\$cm.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 62,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Trigonometry",
+    "difficulty": "Easy",
+    "question": "If$\\tan45^\\circ=\\cot\\theta$, then the value of$\\theta$, in radians, is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$\\pi\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$\\frac{\\pi}{9}\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$\\frac{\\pi}{2}\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$\\frac{\\pi}{4}\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Since$\\tan45^\\circ=1\\\\$, we have$\\cot\\theta=1\\\\$. Therefore,$\\theta=45^\\circ=\\frac{\\pi}{4}$radians.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 63,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Indices",
+    "difficulty": "Medium",
+    "question": "The expression$(2^{51}+2^{52}+2^{53}+2^{54}+2^{55})$is divisible by",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "122",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "126",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "124",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "128",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Factor out\\\\$2^{51}$:\\\\$2^{51}$$$$$(1+2+4+8+16)=2$\\\\$\\\\$$\\$^{51}\\times31\\\\$. Since\\\\$124=4\\times31\\\\$, the expression is divisible by\\\\$124\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 64,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "question": "The average of\\\\$12\\\\$numbers is\\\\$9\\\\$. If each number is multiplied by\\\\$2\\\\$and then increased by\\\\$3\\\\$, what will be the average of the new set of numbers?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "19",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "23",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "21",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "25",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When every observation is transformed using\\\\$2x+3\\\\$, the average also transforms the same way. Hence, new average$=2\\times$$\\\\$\\\\$$9+3=21$\\\\$\\\\$$\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 65,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Surds",
+    "difficulty": "Hard",
+    "question": "If$\\left(a+\\frac{1}{a}\\right)=3\\\\$, then the value of$a^6-\\frac{1}{a^6}\\$is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "-2",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "2",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "0",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "4",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Using the given relation$a+\\frac{1}{a}=3\\\\$, we obtain$a\\times\\frac{1}{a}=1\\\\$and simplify the required expression using standard identities. The expression evaluates to\\\\$0\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 66,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Surds",
+    "difficulty": "Hard",
+    "question": "If$\\sqrt{2+x}+\\sqrt{2-x}=2\\\\$, then the value of$\\sqrt{2+x}-\\sqrt{2-x}\\$is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$\\frac{4}{5}\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$\\frac{3}{5}\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$\\frac{8}{5}\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$\\frac{1}{5}\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Let$a=\\sqrt{2+x}$and$b=\\sqrt{2-x}$. Given$a+b=2\\\\$. Using$(a+b)^2=4+x+2\\sqrt{4-x^2}=4\\\\$, we obtain$\\sqrt{4-x^2}=0\\\\$, which gives the required value after simplifying$(a-b)^2=(a+b)^$$\\\\$\\\\$$2-4$\\\\$\\\\$$$ab=\\frac{64}{25}$. Hence,$a-b=\\frac{8}{5}\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 67,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Similar Triangles",
+    "difficulty": "Easy",
+    "question": "The perimeters of two similar triangles$\\triangle ABC$and$\\triangle PQR$are\\\\$36\\\\$cm and\\\\$24\\\\$cm respectively. If$PQ=10\\\\$cm, then the length of$AB\\$is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "18 cm",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "12 cm",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "15 cm",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "30 cm",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For similar triangles, the ratio of corresponding sides equals the ratio of their perimeters.$\\frac{AB}{PQ}=\\frac{36}{24}=\\frac{3}{2}$Therefore,\\$AB=10\\times\\frac{3}{2}=15\\\\$cm.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 68,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Triangles",
+    "difficulty": "Easy",
+    "question": "In a triangle$ABC$,$AB=8\\\\$cm,$AC=10\\\\$cm and$\\angle B=90^\\circ$. Then the area of$\\triangle ABC$is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$49\\text{ sq.cm}\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$36\\text{ sq.cm}\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$25\\text{ sq.cm}\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$24\\text{ sq.cm}\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Since$\\angle B=90^\\circ$,$AC$is the hypotenuse.\n\nUsing Pythagoras:$BC=\\sqrt{10^$$\\\\$\\\\$$2-8$\\\\$\\\\$$$^2}=\\sqrt{$$\\\\$\\\\$$100-64$\\\\$\\\\$$$}=6\\\\$cm.\n\nArea of the right triangle:$=\\frac{1}{2}\\times8\\times6=24\\text{ sq.cm}\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 69,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Trigonometry",
+    "difficulty": "Medium",
+    "question": "In$\\triangle ABC$, if$\\sin\\left(\\frac{A+B}{2}\\right)=\\frac{\\sqrt{3}}{2}$, then the value of$\\sin\\left(\\frac{C}{2}\\right)$is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$\\frac{\\sqrt{3}}{2}\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$\\frac{\\sqrt{2}}{2}\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$\\frac{1}{2}\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$\\frac{\\sqrt{3}}{3}\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Since$A+B+C=180^\\circ$, we have$\\frac{A+B}{2}=90^\\circ-\\frac{C}{2}$. Therefore,$\\sin\\left(90^\\circ-\\frac{C}{2}\\right)=\\cos\\left(\\frac{C}{2}\\right)=\\frac{\\sqrt{3}}{2}$.\n\nHence,$\\frac{C}{2}=30^\\circ$and$\\sin\\left(\\frac{C}{2}\\right)=\\sin30^\\circ=\\frac{1}{2}$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 70,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Compound Interest",
+    "difficulty": "Easy",
+    "question": "The compound interest on Rs.\\\\$64,000\\\\$for\\\\$3\\\\$years, compounded annually at\\\\$7.5\\%\\$per annum, is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 14,400",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 15,705",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 15,507",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 15,075",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Using the compound amount formula,$A=P\\left(1+\\frac{r}{100}\\right)^n$$=64000\\left(1+\\frac{7.5}{100}\\right)^3=64000(1.075)^3=79,507\\\\$.\n\nTherefore, compound interest$=79,$$\\\\$\\\\$$507-64$\\\\$\\\\$$$,000=15,507\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 71,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Heights and Distances",
+    "difficulty": "Medium",
+    "question": "The angles of elevation of the top of a temple, from the foot and the top of a building\\\\$30\\\\$m high, are\\\\$60^\\circ$and\\\\$30^\\circ$respectively. Then the height of the temple is",
+    "questionImage": "test2_q71.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "50 m",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "43 m",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "40 m",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "45 m",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Let the horizontal distance between the building and the temple be$x$m. Using$\\tan60^\\circ$and$\\tan30^\\circ$in the two right triangles,$\\tan60^\\circ=\\frac{x+30}{y}$and$\\tan30^\\circ=\\frac{x}{y}$.\n\nSubstituting the second equation into the first gives\\\\$2x=30\\\\$, so$x=15\\\\$m. Therefore, the height of the temple is$$\\\\$\\\\$$15+30=45$\\\\$\\\\$$\\$m.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 72,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Pie Chart",
+    "difficulty": "Easy",
+    "question": "Study the given pie chart and answer the following question.\n\nIf the miscellaneous charges are Rs.\\\\$6000\\\\$, then the advertisement charges are",
+    "questionImage": "test2_q72.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 12,000",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 27,000",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 90,000",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 25,000",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Let the total cost be Rs.\\\\$100x$. Miscellaneous charges are\\\\$4\\%$of the total, so\\\\$4x=6000\\\\$, giving$x=1500\\\\$. Advertisement charges are\\\\$18\\%$of the total, i.e.,\\\\$18x=18\\times1500=27,000\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 73,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Pie Chart",
+    "difficulty": "Easy",
+    "question": "Study the given pie chart and answer the following question.\n\nThe central angle of printing charge is$x$more than that of advertisement charge. Then the value of$x$is",
+    "questionImage": "test2_q72.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$72^\\circ\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$61.2^\\circ\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$60^\\circ\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$54.8^\\circ\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Printing charges constitute\\\\$35\\%$and advertisement charges constitute\\\\$18\\%$of the total. Their difference is\\\\$17\\%$. Hence, the difference in central angles is$\\frac{17}{100}\\times360^\\circ=61.2^\\circ\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 74,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Pie Chart",
+    "difficulty": "Easy",
+    "question": "Study the given pie chart and answer the following question.\n\nWhat should be the central angle of the sector representing 'Cost of Paper'?",
+    "questionImage": "test2_q72.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$22.5^\\circ\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$54.8^\\circ\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$36^\\circ\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$16^\\circ\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The percentage allotted to the cost of paper is\\\\$10\\%$. Therefore, the corresponding central angle is$\\frac{10}{100}\\times360^\\circ=36^\\circ\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 75,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "Quantitative Aptitude",
+    "topic": "Pie Chart",
+    "difficulty": "Easy",
+    "question": "Study the given pie chart and answer the following question.\n\nThe ratio between royalty and binder's charges is",
+    "questionImage": "test2_q72.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$$\\\\$\\\\$$5:6$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$$\\\\$\\\\$$5:8$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$$\\\\$\\\\$$6:5$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$$\\\\$\\\\$$8:13$\\\\$\\\\$$\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Royalty accounts for\\\\$15\\%$of the total cost, while binder's charges account for\\\\$18\\%$. Therefore, the required ratio is$$\\\\$\\\\$$15:18$\\\\$\\\\$$$=$$\\\\$\\\\$$5:6$\\\\$\\\\$$$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 76,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "In the following question, out of the four alternatives, choose the word which best expresses the meaning of the given word.\n\nRECEPTACLE",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Compartment",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Hole",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Container",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Funnel",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A receptacle is an object used to hold or contain something. Therefore, 'Container' is the closest synonym.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 77,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "question": "In the following question, out of the four alternatives, choose the word which is opposite in meaning to the given word.\n\nVANITY",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pride",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Love",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Courage",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Humility",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Vanity means excessive pride in one's appearance or abilities. Its opposite is 'Humility', which means modesty and lack of arrogance.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 78,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Spelling",
+    "difficulty": "Easy",
+    "question": "Four words are given, out of which only one word is spelt correctly. Choose the correctly spelt word.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Acquisision",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Acqiusition",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Acquisition",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Acquisetion",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "'Acquisition' is the correct spelling. The other options contain spelling errors.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 79,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "In the following question, one part of the sentence may have an error. Find out which part of the sentence has an error.\n\nIf you permit me to speak the truth (a) / I shall state without hesitation (b) / that you have done a mistake (c) / No Error (d)",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "If you permit me to speak the truth",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "I shall state without hesitation",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "that you have done a mistake",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No Error",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The phrase 'do a mistake' is incorrect. The correct expression is 'make a mistake'. Hence, part (c) contains the error.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 80,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "In the following question, one part of the sentence may have an error. Find out which part of the sentence has an error.\n\nI succeeded persuading him (a) / to come with me (b) / only after hours of argument (c) / No Error (d)",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "I succeeded persuading him",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "to come with me",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "only after hours of argument",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No Error",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The verb 'succeed' is followed by the preposition 'in' and a gerund. The correct expression is 'I succeeded in persuading him'. Therefore, part (a) contains the error.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 81,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "In the following question, one part of the sentence may have an error. Find out which part of the sentence has an error.\n\nVermin (a) / does much harm (b) / to crops (c) / No Error (d)",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Vermin",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "does much harm",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "to crops",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No Error",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'Vermin' is treated as a plural noun. Therefore, the verb should be 'do much harm' instead of 'does much harm'. Hence, part (b) contains the error.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 82,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "The sentence given with a blank is to be filled with an appropriate word.\n\nLight is _____ than sound.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "faster",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "more faster",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "sounder",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "lighter",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Light travels much faster than sound. Therefore, 'faster' is the correct word to complete the sentence.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 83,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Medium",
+    "question": "The sentence given with a blank is to be filled with an appropriate word.\n\nThe man _____ for the purpose never did what was expected of him.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "supplied",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "favoured",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "employed",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "cited",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "'Employed for the purpose' is the grammatically and contextually correct expression. The other options do not fit the sentence.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 84,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "The sentence given with a blank is to be filled with an appropriate word.\n\nThere was a serious _____ between the two brothers.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "altercation",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "alteration",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "aberration",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "altieration",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "'Altercation' means a noisy argument or quarrel, which correctly fits the context of the sentence.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 85,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Idioms and Phrases",
+    "difficulty": "Easy",
+    "question": "In each of the questions, four alternatives are given for the Idiom/Phrase. Choose the alternative which best expresses the meaning of the Idiom/Phrase.\n\nTo give oneself airs",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Space to breathe",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Time",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Acting strange",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Behaving arrogantly",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The idiom 'to give oneself airs' means to behave in a proud, conceited or arrogant manner.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 86,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Idioms and Phrases",
+    "difficulty": "Easy",
+    "question": "In each of the questions, four alternatives are given for the Idiom/Phrase. Choose the alternative which best expresses the meaning of the Idiom/Phrase.\n\nAt a stone's throw",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "At a short distance",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "At a place where quarrels take place",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "At a great distance",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "A quarry",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The idiom 'At a stone's throw' means very near or at a very short distance.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 87,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Idioms and Phrases",
+    "difficulty": "Easy",
+    "question": "In each of the questions, four alternatives are given for the Idiom/Phrase. Choose the alternative which best expresses the meaning of the Idiom/Phrase.\n\nBone of contention",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "A delicious non-vegetarian item",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "An item which made them content",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Cause for quarrel",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "A link between them",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The idiom 'Bone of contention' refers to a subject or issue that causes disagreement, dispute, or quarrel between people.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 88,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "difficulty": "Easy",
+    "question": "Out of the four alternatives, choose the one which can be substituted for the given words/sentences.\n\nA person who has lost the protection of the law",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Outlaw",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Immigrant",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Outcast",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Orphan",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An 'Outlaw' is a person who has been deprived of the protection of the law or has been declared outside the protection of legal authority.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 89,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "difficulty": "Easy",
+    "question": "Out of the four alternatives, choose the one which can be substituted for the given words/sentences.\n\nFalsification of documents etc.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Xeroxing",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Forgery",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Laminating",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Copying",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Forgery is the act of making or altering a document or signature with the intention to deceive. Hence, it is the correct one-word substitution.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 90,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "difficulty": "Medium",
+    "question": "Out of the four alternatives, choose the one which can be substituted for the given words/sentences.\n\nTo make atonement for one's sins",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Expiate",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Renounce",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Remonstrate",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Recant",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "'Expiate' means to make amends or atone for a fault, wrongdoing, or sin. Therefore, it is the correct one-word substitution.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 91,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "A sentence/a part of the sentence is underlined. Four alternatives are given to the underlined part which will improve the sentence. Choose the correct alternative. In case no improvement is needed, choose 'No improvement'.\n\nThe boys **absented themselves** for two days.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "were absented",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "absented",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "had absented",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The expression 'absented themselves' is grammatically correct and means 'stayed away'. Therefore, no improvement is required.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 92,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "A sentence/a part of the sentence is underlined. Four alternatives are given to the underlined part which will improve the sentence. Choose the correct alternative. In case no improvement is needed, choose 'No improvement'.\n\nMy mother insists on **setting up** something everyday for charity.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "on",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "in",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "aside",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The correct phrasal verb is 'set aside', meaning 'to save or reserve'. Therefore, 'setting aside' is the correct improvement.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 93,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Medium",
+    "question": "A sentence/a part of the sentence is underlined. Four alternatives are given to the underlined part which will improve the sentence. Choose the correct alternative. In case no improvement is needed, choose 'No improvement'.\n\nHe **began on** a new business venture.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "embarked",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "begun",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "opened",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The correct expression is 'embarked on a new business venture'. Hence, 'embarked' is the appropriate replacement.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 94,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "A sentence/a part of the sentence is underlined. Four alternatives are given to the underlined part which will improve the sentence. Choose the correct alternative. In case no improvement is needed, choose 'No improvement'.\n\nI have to **say** them the truth.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "tell",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "state",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "speak",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "We use 'tell someone the truth', not 'say someone the truth'. Therefore, 'tell' is the correct replacement.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 95,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "A sentence/a part of the sentence is underlined. Four alternatives are given to the underlined part which will improve the sentence. Choose the correct alternative. In case no improvement is needed, choose 'No improvement'.\n\nThe SSB will interview the candidate **between 11 a.m. and 3.00 p.m.**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "11.00 am to 3 pm",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "11.00 from 3 pm",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "11.am by 3.00 pm",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The preposition 'between' must be followed by 'and'. The sentence already uses the correct construction 'between 11 a.m. and 3.00 p.m.', so no improvement is required.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 96,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Read the following passage and answer the question.\n\nSettled life and cultivation gave man leisure; he had no longer to always think of getting food. During spare time he could make stone tools, hoes or pots and weave cloth. Some people spared from producing their own food could even devote themselves to other activities all the time. This resulted in a division of labour. The division of labour made it possible for various groups to specialize, that is, to acquire greater skill and learn better techniques in doing one kind of work.\n\nThe settled community life needed rules to regulate the behaviour of the members of the community. It is not possible to know exactly how regulations were established. It appears that the decisions regarding the community were taken by the people as a whole, or by a council of elders, as is the practice in tribal societies. There were perhaps no kings or any organized government. Most likely, there were chiefs elected by the community for their qualities of leadership. But these chiefs could not pass their positions on to their sons and they enjoyed few special privileges. Archaeological excavations have not revealed anything which would indicate the prevalence of a higher status for some members of the community. This is also supported by the study of life in many tribes in modern times. Thus, social inequalities do not seem to have emerged even in Neolithic times.\n\nWhat did man do in his spare time?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Made stone tools",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Made hoes or pots",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Weaved cloth",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "All of the above",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "According to the first paragraph, during his leisure time man made stone tools, hoes, pots and also wove cloth. Hence, all the given activities are correct.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 97,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "Read the following passage and answer the question.\n\nSettled life and cultivation gave man leisure; he had no longer to always think of getting food. During spare time he could make stone tools, hoes or pots and weave cloth. Some people spared from producing their own food could even devote themselves to other activities all the time. This resulted in a division of labour. The division of labour made it possible for various groups to specialize, that is, to acquire greater skill and learn better techniques in doing one kind of work.\n\nThe settled community life needed rules to regulate the behaviour of the members of the community. It is not possible to know exactly how regulations were established. It appears that the decisions regarding the community were taken by the people as a whole, or by a council of elders, as is the practice in tribal societies. There were perhaps no kings or any organized government. Most likely, there were chiefs elected by the community for their qualities of leadership. But these chiefs could not pass their positions on to their sons and they enjoyed few special privileges. Archaeological excavations have not revealed anything which would indicate the prevalence of a higher status for some members of the community. This is also supported by the study of life in many tribes in modern times. Thus, social inequalities do not seem to have emerged even in Neolithic times.\n\nIn the passage, 'division of labour' means",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Specialization to acquire greater skills",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Learning arithmetic",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Working in groups",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Working from home",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The passage states that the division of labour enabled different groups to specialize, acquire greater skills and learn better techniques. Therefore, option A is correct.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 98,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Read the following passage and answer the question.\n\nSettled life and cultivation gave man leisure; he had no longer to always think of getting food. During spare time he could make stone tools, hoes or pots and weave cloth. Some people spared from producing their own food could even devote themselves to other activities all the time. This resulted in a division of labour. The division of labour made it possible for various groups to specialize, that is, to acquire greater skill and learn better techniques in doing one kind of work.\n\nThe settled community life needed rules to regulate the behaviour of the members of the community. It is not possible to know exactly how regulations were established. It appears that the decisions regarding the community were taken by the people as a whole, or by a council of elders, as is the practice in tribal societies. There were perhaps no kings or any organized government. Most likely, there were chiefs elected by the community for their qualities of leadership. But these chiefs could not pass their positions on to their sons and they enjoyed few special privileges. Archaeological excavations have not revealed anything which would indicate the prevalence of a higher status for some members of the community. This is also supported by the study of life in many tribes in modern times. Thus, social inequalities do not seem to have emerged even in Neolithic times.\n\nTo which period do the Neolithic times refer?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Later part of the Stone Age",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Early part of the Stone Age",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Later part of the Ice Age",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Medieval times",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Neolithic Age is commonly known as the New Stone Age and represents the later phase of the Stone Age.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 99,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Read the following passage and answer the question.\n\nSettled life and cultivation gave man leisure; he had no longer to always think of getting food. During spare time he could make stone tools, hoes or pots and weave cloth. Some people spared from producing their own food could even devote themselves to other activities all the time. This resulted in a division of labour. The division of labour made it possible for various groups to specialize, that is, to acquire greater skill and learn better techniques in doing one kind of work.\n\nThe settled community life needed rules to regulate the behaviour of the members of the community. It is not possible to know exactly how regulations were established. It appears that the decisions regarding the community were taken by the people as a whole, or by a council of elders, as is the practice in tribal societies. There were perhaps no kings or any organized government. Most likely, there were chiefs elected by the community for their qualities of leadership. But these chiefs could not pass their positions on to their sons and they enjoyed few special privileges. Archaeological excavations have not revealed anything which would indicate the prevalence of a higher status for some members of the community. This is also supported by the study of life in many tribes in modern times. Thus, social inequalities do not seem to have emerged even in Neolithic times.\n\nChiefs were elected by the community for their",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "age",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "qualities of leadership",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "responsibility and courage",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "trust and loyalty",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage explicitly states that chiefs were elected by the community for their qualities of leadership.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 100,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "subject": "English Language",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "question": "Read the following passage and answer the question.\n\nSettled life and cultivation gave man leisure; he had no longer to always think of getting food. During spare time he could make stone tools, hoes or pots and weave cloth. Some people spared from producing their own food could even devote themselves to other activities all the time. This resulted in a division of labour. The division of labour made it possible for various groups to specialize, that is, to acquire greater skill and learn better techniques in doing one kind of work.\n\nThe settled community life needed rules to regulate the behaviour of the members of the community. It is not possible to know exactly how regulations were established. It appears that the decisions regarding the community were taken by the people as a whole, or by a council of elders, as is the practice in tribal societies. There were perhaps no kings or any organized government. Most likely, there were chiefs elected by the community for their qualities of leadership. But these chiefs could not pass their positions on to their sons and they enjoyed few special privileges. Archaeological excavations have not revealed anything which would indicate the prevalence of a higher status for some members of the community. This is also supported by the study of life in many tribes in modern times. Thus, social inequalities do not seem to have emerged even in Neolithic times.\n\nThe meaning of 'privilege' is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "allowance",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "favour",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "benefit",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "interest",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In the passage, 'privilege' refers to a special advantage or benefit enjoyed by a person. Hence, 'benefit' is the closest meaning.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  }
+]

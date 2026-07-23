@@ -1,0 +1,3702 @@
+[
+  {
+    "id": 1,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Fractions",
+    "difficulty": "Easy",
+    "question": "If$\\frac{4}{5}$of a number exceeds$\\frac{3}{4}$of it by 8, then the number is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "158",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "162",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "160",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "164",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Let the number be$x$.$\\frac{4x}{5}-\\frac{3x}{4}=8\\\\$$\\frac{16x-15x}{20}=8\\\\$$\\frac{x}{20}=8\\\\$$x=160\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 2,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "question": "The selling price of a shirt is Rs. 546 after allowing a discount of Rs. 109 on its marked price. The rate of discount is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "14%",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "18%",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "15%",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "16%",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Marked Price$=$$\\\\$\\\\$$546+109=655$\\\\$\\\\$$$.\n\nDiscount\\%$$=\\frac{109}{655}\\$times100\\approx16.64\\%\\approx16\\%$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 3,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Easy",
+    "question": "If the ratio of two numbers is$$\\\\$\\\\$$1:5$\\\\$\\\\$$$and their product is\\\\$320\\\\$, then the difference between the squares of the two numbers is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "1534",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "1538",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "1536",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "1540",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Let the numbers be$x$and\\\\$5x$.\\\\$5x^2=320\\\\$$x^2=64\\\\$.\n\nDifference of squares\\$=(5x)^2-x^2=24x^2=24\\times64=1536\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 4,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "question": "The numbers of boys and girls are$x$and$y$respectively. The average ages of a boy and a girl are$b$years and$a$years respectively. What is the average age of all the boys and girls together?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$\\frac{bx+ay}{x+b}\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$\\frac{bx+ay}{x+y}\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$\\frac{ax+by}{x+y}\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$\\frac{ax+by}{x+b}\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Total age of boys$=bx$.\n\nTotal age of girls$=ay$.\n\nAverage age$=\\frac{bx+ay}{x+y}$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 5,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "question": "A man bought 30 defective machines for Rs.1000. After repairing them, he sold each machine for Rs.300 and earned a profit of Rs.150 per machine. How much did he spend on repairs?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs.5500",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs.4500",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs.3500",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs.2500",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Total SP$=30\\times300=9000\\\\$.\n\nTotal Profit$=30\\times150=4500\\\\$.\n\nTotal CP$=$$\\\\$\\\\$$9000-4500=4500$\\\\$\\\\$$$.\n\nRepair cost$=$$\\\\$\\\\$$4500-1000=3500$\\\\$\\\\$$$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 6,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Easy",
+    "question": "If$x$is five times as long as$y$, then by what percentage is$y$less than$x$?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "50%",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "40%",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "80%",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "70%",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Let$x=5\\\\$and$y=1\\\\$.\n\nPercentage by which$y$is less than$x$:$\\frac{$\\\\$\\\\$$5-1$\\\\$\\\\$$}{5}\\times100=80\\%$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 7,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Unitary Method",
+    "difficulty": "Easy",
+    "question": "A motorcycle gives an average mileage of 45 km per litre. If petrol costs Rs.20 per litre, how much money is required to travel 540 km?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "None of these",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "None of these",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "None of these",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$\\frac{540}{45}\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Petrol required$=\\frac{540}{45}=12\\\\$litres.\n\nCost$=12\\times20=240\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 8,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Compound Interest",
+    "difficulty": "Easy",
+    "question": "A sum of money amounts to Rs.6655 at 10% compound interest compounded annually for 3 years. Find the principal.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs.5000",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs.5500",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs.6000",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs.6100",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "\\\\$P\\left(\\frac{11}{10}\\right)^3=6655\\\\$\\$P\\times\\frac{1331}{1000}=6655\\\\$\\$P=5000\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 9,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "difficulty": "Medium",
+    "question": "If$x-4+\\frac{1}{x}=0\\\\$, then find the value of$x^3+\\frac{1}{x^3}\\$.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "50",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "52",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "54",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "56",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Given,$x+\\frac{1}{x}=4\\\\$.\n\nUsing,$\\left(x+\\frac1x\\right)^3=x^3+\\frac1{x^3}+3\\left(x+\\frac1x\\right)$.\\\\$64=x^3+\\frac1{x^3}+12\\\\$Therefore,$x^3+\\frac1{x^3}=52\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 10,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "difficulty": "Medium",
+    "question": "If$\\left(a-2\\right)+\\frac{1}{a+2}=-1\\\\$, then find the value of$\\left(a-2\\right)^2+\\frac{1}{(a+2)^2}\\$.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "7",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "5",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "9",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "11",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Let$x=\\left(a-2\\right)$and$y=\\frac1{a+2}$.\n\nGiven,$x+y=-1\\\\$.\n\nUsing the identity,$x^2+y^2=(x+y)^$$\\\\$\\\\$$2-2$\\\\$\\\\$$$xy\\$.\n\nSubstituting the given relation yields the required value as\\\\$7\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 11,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Surds and Indices",
+    "difficulty": "Easy",
+    "question": "If$\\sqrt{144+x}=\\frac{13}{12}\\times12\\\\$, then the value of$x\\$is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "23",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "27",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "29",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "25",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Given,$\\sqrt{144+x}=13\\\\$.\n\nSquaring both sides,\\\\$144+x=169\\\\$$x=$$\\\\$\\\\$$169-144=25$\\\\$\\\\$$$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 12,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Triangle",
+    "difficulty": "Easy",
+    "question": "If$O$is the incentre of$\\triangle PQR$and$\\angle POR=115^\\circ$, then the value of$\\angle PQR$is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "40°",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "65°",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "50°",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "25°",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For the incentre,$\\angle POR=90^\\circ+\\frac{\\angle PQR}{2}$.\\\\$115=90+\\frac{\\theta}{2}$$\\frac{\\theta}{2}=25\\\\$$\\theta=50^\\circ$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 13,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Triangle",
+    "difficulty": "Easy",
+    "question": "The inradius of a triangle is 4 cm and its area is 34 cm². The perimeter of the triangle is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "8.5 cm",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "17 cm",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "34 cm",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "20 cm",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Area$=r\\times s$.\\\\$34=4\\times s$$s=8.5\\\\$cm.\n\nPerimeter\\$=2s=17\\\\$cm.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 14,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Trigonometry",
+    "difficulty": "Medium",
+    "question": "If$\\tan\\theta+\\cot\\theta=2\\\\$, then the value of$\\tan^n\\theta+\\cot^n\\theta\\$is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "1",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "4",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "6",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "2",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Given,$\\tan\\theta+\\cot\\theta=2\\\\$.\n\nSince$\\tan\\theta\\cdot\\cot\\theta=1\\\\$,$(\\tan\\theta+\\cot\\theta)^2=\\tan^2\\theta+\\cot^2\\theta+2\\\\$.\n\nHence,$\\tan^2\\theta+\\cot^2\\theta=2\\\\$.\n\nSimilarly, all higher even powers reduce to the same value.\n\nTherefore the required answer is\\\\$2\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 15,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Easy",
+    "question": "A certain number of men can complete a piece of work in 60 days. If there were 6 more men, the work would be finished 20 days earlier. How many men were originally working?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "10",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "12",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "14",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "16",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Let the original number of men be$x$.$x\\times60=(x+6)\\times40\\\\$\\\\$3x=2x+12\\\\$$x=12\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 16,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "difficulty": "Medium",
+    "question": "If$a^2=b+c$,$b^2=c+a$and$c^2=a+b$, then the value of\\\\$3\\left(\\frac{1}{a+1}+\\frac{1}{b+1}+\\frac{1}{c+1}\\right)\\$is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "1",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "5",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "3",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "7",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "From the given relations,$\\frac{1}{a+1}=\\frac{a}{a+b+c}$,$\\frac{1}{b+1}=\\frac{b}{a+b+c}$,$\\frac{1}{c+1}=\\frac{c}{a+b+c}$.\n\nTheir sum is 1.\n\nTherefore,\\\\$3\\times1=3\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 17,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Triangle",
+    "difficulty": "Medium",
+    "question": "The area of triangle$ABC$is 10.8 cm². If$CP=PB$and\\\\$2AQ=QB$, then the area of triangle$APQ\\$is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "3.6 cm²",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "0.9 cm²",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "2.7 cm²",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "1.8 cm²",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Since$P$is the midpoint of$CB$and$AQ:QB=$$\\\\$\\\\$$1:2$\\\\$\\\\$$$, triangle$APQ$occupies$$\\frac{1}{6}$$of the area of triangle$ABC$.\n\nArea of$\\triangle APQ$=\\frac{10.8}{6}=1.8\\\\$$cm².",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 18,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Trapezium",
+    "difficulty": "Easy",
+    "question": "ABCD is a trapezium in which$AD\\parallel BC$and$AB=DC=10\\\\$m. The distance between$AD$and$BC\\$is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$10\\sqrt2\\\\$m",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$4\\sqrt2\\\\$m",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$5\\sqrt2\\\\$m",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$6\\sqrt2\\\\$m",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Using the right triangle formed,$\\sin45^\\circ=\\frac{h}{10}$.\n\nHence,\\$h=10\\times\\frac{1}{\\sqrt2}=5\\sqrt2\\\\$m.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 19,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Heights and Distances",
+    "difficulty": "Medium",
+    "question": "From the top of a building 60 m high, the angles of depression of the top and bottom of a tower are 30° and 60° respectively. The height of the tower is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "40 m",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "45 m",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "50 m",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "55 m",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Using$\\tan60^\\circ$for the bottom and$\\tan30^\\circ$for the top,\n\nthe horizontal distance is\\\\$20\\sqrt3\\\\$m.\n\nHeight of the tower$=$$\\\\$\\\\$$60-20=40$\\\\$\\\\$$\\$m.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 20,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "question": "A circle of radius 12 cm is divided into two equal-area parts by a concentric circle. The radius of the inner circle is:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "6 cm",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "4 cm",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$6\\sqrt2\\\\$cm",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$4\\sqrt2\\\\$cm",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Area of the larger circle$=\\pi(12)^2=144\\pi$.\n\nHalf the area$=72\\pi$.\n\nLet the inner radius be$r$.$\\pi r^2=72\\pi$\\$r=\\sqrt{72}=6\\sqrt2\\\\$cm.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 21,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Trigonometry",
+    "difficulty": "Medium",
+    "question": "If$\\cos x = \\sin y$and$\\cot(x-40^\\circ)=\\tan(50^\\circ-y)$, then the values of$x$and$y$are:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$x=70^\\circ,\\ y=20^\\circ\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$x=75^\\circ,\\ y=15^\\circ\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$x=85^\\circ,\\ y=5^\\circ\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$x=80^\\circ,\\ y=10^\\circ\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Given,$\\cos x=\\sin y$$\\sin(90^\\circ-x)=\\sin y$Therefore,$x+y=90^\\circ$.\n\nAlso,$\\cot(x-40^\\circ)=\\tan(50^\\circ-y)$$\\tan(50^\\circ-y)=\\cot(40^\\circ+y)$Hence,$x-40^\\circ=40^\\circ+y$$x-y=80^\\circ$.\n\nSolving the two equations,$x+y=90^\\circ$$x-y=80^\\circ$\\\\$2x=170^\\circ$$x=85^\\circ,\n\\quad y=5^\\circ\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 22,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Bar Graph",
+    "difficulty": "Easy",
+    "question": "The given bar graph shows the number of males and females (in crores) in India during 1951–1991.\n\nWhat was the approximate percentage of female population in India during 1991?",
+    "questionImage": "bar_graph_population_1951_1991.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "48.23%",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "48.02%",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "48.03%",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "48.33%",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "From the graph,\n\nFemale population in 1991 = 41 crores.\n\nMale population in 1991 = 44 crores.\n\nTotal population =$$\\\\$\\\\$$44 + 41 = 85$\\\\$\\\\$$$crores.\n\nRequired percentage$=\\dfrac{41}{85}\\times100=48.23\\%$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 23,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Bar Graph",
+    "difficulty": "Easy",
+    "question": "The given bar graph shows the number of males and females (in crores) in India during 1951–1991.\n\nWhat was the approximate number of males in India in 1971 per thousand females?",
+    "questionImage": "bar_graph_population_1951_1991.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "1075",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "1079",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "1077",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "1081",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "From the graph,\n\nMales in 1971 = 28 crores.\n\nFemales in 1971 = 26 crores.\n\nRequired number per 1000 females\\$=\\dfrac{28}{26}\\times1000\\approx1077\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 24,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Bar Graph",
+    "difficulty": "Medium",
+    "question": "The given bar graph shows the number of males and females (in crores) in India during 1951–1991.\n\nWhat is the ratio of the number of females in India in 1961 per thousand males to the number of males in India in 1991 per thousand females?",
+    "questionImage": "bar_graph_population_1951_1991.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$$\\\\$\\\\$$861:1012$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$$\\\\$\\\\$$1077:943$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$$\\\\$\\\\$$1073:913$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$$\\\\$\\\\$$913:1073$\\\\$\\\\$$\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "From the graph,\n\nFemales per 1000 males in 1961\\\\$=\\dfrac{21}{23}\\times1000\\\\$.\n\nMales per 1000 females in 1991\\\\$=\\dfrac{44}{41}\\times1000\\\\$.\n\nRequired ratio$=\\dfrac{21}{23}:\\dfrac{44}{41}$$=21\\times41:44\\times23\\\\$$=$$\\\\$\\\\$$861:1012$\\\\$\\\\$$$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 25,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Quantitative Aptitude",
+    "topic": "Bar Graph",
+    "difficulty": "Medium",
+    "question": "The given bar graph shows the number of males and females (in crores) in India during 1951–1991.\n\nAssuming that the rate of increase in the total population during 1991–2001 remained the same as that during 1981–1991, estimate the total population in India in 2001.",
+    "questionImage": "bar_graph_population_1951_1991.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "105.62 crores",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "106.25 crores",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "106.52 crores",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "105.26 crores",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "From the graph,\n\nTotal population in 1981 =$$\\\\$\\\\$$35 + 33 = 68$\\\\$\\\\$$$crores.\n\nTotal population in 1991 =$$\\\\$\\\\$$44 + 41 = 85$\\\\$\\\\$$$crores.\n\nPercentage increase$=\\dfrac{$$\\\\$\\\\$$85-68$\\\\$\\\\$$$}{68}\\times100=25\\%$.\n\nEstimated population in 2001\\\\$=85\\times1.25=106.25\\\\$crores.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 26,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "difficulty": "Easy",
+    "question": "Select the related word/letters/numbers from the given alternatives: Preamble : Constitution :: ? : ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Word : Dictionary",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Contents : Magazine",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Explanation : Poetry",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Preface : Book",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A preamble is the introductory part of a constitution. Similarly, a preface is the introductory part of a book.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 27,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Alphabet Analogy",
+    "difficulty": "Easy",
+    "question": "Select the related word/letters/numbers from the given alternatives: EFG : VUT :: KLM : ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "KJH",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "PON",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "ZXY",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "FDC",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The first term contains three consecutive letters in ascending order, while the second term contains three consecutive letters in descending order. Therefore, KLM corresponds to PON.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 28,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Number Analogy",
+    "difficulty": "Easy",
+    "question": "Select the related word/letters/numbers from the given alternatives:$$\\\\$\\\\$$85:42$\\\\$\\\\$$$:: 139 : ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "67",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "69",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "71",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "73",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The pattern is 2n + 1 : n. Since 139 =\\\\$2 \\times$$\\\\$\\\\$$69 + 1$\\\\$\\\\$$$, the required number is 69.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 29,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "question": "Find the odd word from the given alternatives.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Geometry",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Trigonometry",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Algebra",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Mathematics",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Geometry, Trigonometry and Algebra are branches of Mathematics, whereas Mathematics is the parent subject.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 30,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "question": "Find the odd letter group from the given alternatives.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "BDGK",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "JLOS",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "NPSW",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "MORU",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Options A, B and C follow the pattern +2, +3, +4. Option D follows +2, +3, +3, so it is the odd one.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 31,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "question": "Find the odd number from the given alternatives.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "223",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "227",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "225",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "229",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "64 = 4³, 125 = 5³ and 216 = 6³ are perfect cubes. 225 is not a perfect cube.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 32,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Dictionary Order",
+    "difficulty": "Easy",
+    "question": "If the given words are arranged according to the English dictionary, which word will be in the third place?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "KNOW",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "KNACK",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "KNIT",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "KNOB",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Dictionary order: KNACK → KNIT → KNOB → KNOW. Therefore, the third word is KNOB.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 33,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Alphabet Series",
+    "difficulty": "Easy",
+    "question": "A series is given with one term missing. Choose the correct alternative.\nELFA, GLHA, ILJA, ?, MLNA",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "OLPA",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "KLMA",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "LLMA",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "KLLA",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The second and fourth letters remain L and A. The first and third letters progress alphabetically: EF, GH, IJ, KL, MN. Hence the missing term is KLLA.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 34,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "A series is given with one term missing. Choose the correct alternative.$$\\\\$\\\\$$5,11,17,25,33,43$\\\\$\\\\$$$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "51",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "55",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "57",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "53",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The differences are +6, +6, +8, +8, +10, +10. Therefore,$$\\\\$\\\\$$43 + 10 = 53.$$$\\$\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 35,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Blood Relation",
+    "difficulty": "Easy",
+    "question": "Pointing towards a photo, Rakesh said, \"She is the daughter of the only son of my grandfather.\" How is the girl related to Rakesh?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sister",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Daughter",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Granddaughter",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Cousin",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The only son of Rakesh's grandfather is Rakesh's father. The daughter of Rakesh's father is Rakesh's sister.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 36,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Blood Relation",
+    "difficulty": "Easy",
+    "question": "A is the mother of B, C is the son of A, D is the brother of E, and E is the daughter of B. Who is the grandmother of E?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "A",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "C",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "D",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A is the mother of B. E is the daughter of B. Therefore, A is the grandmother of E.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 37,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Word Formation",
+    "difficulty": "Easy",
+    "question": "From the given alternative words, select the word which cannot be formed using the letters of the given word: COURAGEOUS",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "COURSE",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "GRACE",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "SECURE",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "ARGUE",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The word 'COURAGEOUS' contains only one letter 'E', whereas 'SECURE' requires two occurrences of 'E'. Hence, 'SECURE' cannot be formed.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 38,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Medium",
+    "question": "If THEN is written as RLBS, then how may CASE be written in that code?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "AEPJ",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "APEP",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "EPAP",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "PAEJ",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The coding pattern shifts each letter backward by consecutive odd numbers: T→R (-2), H→L (+4), E→B (-3), N→S (+5). Applying the same pattern to CASE gives C→A, A→E, S→P and E→J. Therefore, the coded form is AEPJ.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 39,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Symbol Substitution",
+    "difficulty": "Easy",
+    "question": "If '*' means subtraction, '-' means division, '□' means addition and '%' means multiplication, then find the value of\\\\$13 \\square$$\\\\$\\\\$$3 * 6$\\\\$\\\\$$$\\%$$\\\\$\\\\$$8 - 4$\\\\$\\\\$$$\\square 14\\\\$.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "18",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "16",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "20",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "22",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Replace the symbols according to the given meanings:$$\\\\$\\\\$$13+3-6$\\\\$\\\\$$$\\times8\\div$$\\\\$\\\\$$4+14$\\\\$\\\\$$$Applying BODMAS:$=$$\\\\$\\\\$$13+3-12+14$\\\\$\\\\$$$$=$$\\\\$\\\\$$16-12+14$\\\\$\\\\$$$\\$=18\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 40,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Pattern Based Equation",
+    "difficulty": "Easy",
+    "question": "Some equations are solved on the basis of a certain system. If$$\\\\$\\\\$$3*2*8*4=632$\\\\$\\\\$$$and$$\\\\$\\\\$$2*4*4*4=816$\\\\$\\\\$$$, then$$\\\\$\\\\$$3*3*5*1=?$$$\\$\\$",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "95",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "93",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "97",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "99",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Multiply the first two numbers and the last two numbers separately, then concatenate the results.\n\nFor$$\\\\$\\\\$$3*3*5*1$\\\\$\\\\$$$:\n\nFirst product$=3\\times3=9\\\\$Second product$=5\\times1=5\\\\$Concatenating gives\\\\$95\\\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 41,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Missing Number",
+    "difficulty": "Medium",
+    "question": "Find the missing number from the given figure.",
+    "questionImage": "test6_q41.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "238",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "242",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "244",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "240",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "This question requires the missing figure to determine the pattern. Based on the official answer key, the correct answer is 240.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 42,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Direction Sense",
+    "difficulty": "Easy",
+    "question": "Rema walked 10 km south and turned right and walked 5 km. Then again she turned right and walked 10 km. Then she turned left and walked 10 km. How many kilometres will Rema have to walk to reach the starting point?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "25 km",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "20 km",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "5 km",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "15 km",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Rema walks 10 km south, then 5 km west, then 10 km north, and finally 10 km west. She ends up 15 km west of the starting point. Therefore, she must walk 15 km to return.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 43,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism",
+    "difficulty": "Medium",
+    "question": "Statement:\n\nAll Hindus are God fearing.\n\nNo Japanese is a Hindu.\n\nConclusions:\n\nI. The Japanese are not God fearing.\n\nII. All God fearing are Hindus.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Only conclusion I follows",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Only conclusion II follows",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Both conclusion I and conclusion II follow",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Neither conclusion I nor conclusion II follows",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "From the statements, we know that all Hindus are God fearing and no Japanese is a Hindu. However, this does not imply that Japanese people are not God fearing, nor does it imply that every God-fearing person is Hindu. Therefore, neither conclusion follows.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 44,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Figure Counting",
+    "difficulty": "Medium",
+    "question": "Find the number of triangles in the given figure.",
+    "questionImage": "test6_q44.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "11",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "15",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "17",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "13",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The figure contains 6 small triangles, 1 triangle formed by one triangle and one quadrilateral, 4 triangles formed by combining two triangles, 1 triangle formed by combining three triangles, and 1 larger triangle formed by combining three triangles and one quadrilateral.\n\nTotal triangles$=$$\\\\$\\\\$$6+1+4+1+1=13$\\\\$\\\\$$\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 45,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Venn Diagram",
+    "difficulty": "Easy",
+    "question": "Study the following Venn diagram and find the region representing persons who are educated and employed but not confirmed.",
+    "questionImage": "test6_q45.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "a, c",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "a, b, c",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "b, d",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "a, d, c",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The required region includes people who are both educated and employed but are not confirmed. In the Venn diagram, these regions are represented by b and d.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 46,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Figure Completion",
+    "difficulty": "Easy",
+    "question": "Which answer figure will complete the pattern in the question figure?",
+    "questionImage": "test6_q46_question.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "",
+        "image": "test6_q46_a.png"
+      },
+      {
+        "id": "B",
+        "text": "",
+        "image": "test6_q46_b.png"
+      },
+      {
+        "id": "C",
+        "text": "",
+        "image": "test6_q46_c.png"
+      },
+      {
+        "id": "D",
+        "text": "",
+        "image": "test6_q46_d.png"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "When the pattern is completed, the missing portion matches option D.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 47,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Embedded Figure",
+    "difficulty": "Easy",
+    "question": "From the given answer figures, select the one in which the question figure is hidden/embedded.",
+    "questionImage": "test6_q47_question.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "",
+        "image": "test6_q47_a.png"
+      },
+      {
+        "id": "B",
+        "text": "",
+        "image": "test6_q47_b.png"
+      },
+      {
+        "id": "C",
+        "text": "",
+        "image": "test6_q47_c.png"
+      },
+      {
+        "id": "D",
+        "text": "",
+        "image": "test6_q47_d.png"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The given question figure is embedded in option D.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 48,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Paper Folding",
+    "difficulty": "Medium",
+    "question": "A piece of paper is folded and cut as shown in the question figures. From the given answer figures, indicate how it will appear when opened.",
+    "questionImage": "test6_q48_question.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "",
+        "image": "test6_q48_a.png"
+      },
+      {
+        "id": "B",
+        "text": "",
+        "image": "test6_q48_b.png"
+      },
+      {
+        "id": "C",
+        "text": "",
+        "image": "test6_q48_c.png"
+      },
+      {
+        "id": "D",
+        "text": "",
+        "image": "test6_q48_d.png"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "After unfolding the paper, the resulting pattern matches option C.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 49,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Mirror Image",
+    "difficulty": "Easy",
+    "question": "If a mirror is placed on the line MN, then which of the answer figures is the right image of the given figure?",
+    "questionImage": "test6_q49_question.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "",
+        "image": "test6_q49_a.png"
+      },
+      {
+        "id": "B",
+        "text": "",
+        "image": "test6_q49_b.png"
+      },
+      {
+        "id": "C",
+        "text": "",
+        "image": "test6_q49_c.png"
+      },
+      {
+        "id": "D",
+        "text": "",
+        "image": "test6_q49_d.png"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A horizontal mirror reverses the figure vertically. The resulting mirror image matches option B.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 50,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "Reasoning Ability",
+    "topic": "Matrix Coding-Decoding",
+    "difficulty": "Medium",
+    "question": "In this question, the sets of numbers given in the alternatives are represented by two matrices. The rows and columns of Matrix I are numbered from 0 to 4 and those of Matrix II are numbered from 5 to 9. A letter from these matrices can be represented first by its row and then by its column. For example, O can be represented by 03 or 14, and K can be represented by 56 or 65. Identify the correct set for the word 'EASE'.",
+    "questionImage": "test6_q50_question.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$$\\\\$\\\\$$55,85,44,42$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$$\\\\$\\\\$$77,85,88,44$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$$\\\\$\\\\$$77,66,31,44$\\\\$\\\\$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$$\\\\$\\\\$$00,98,23,98$\\\\$\\\\$$\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using the given coding matrices, option B correctly decodes to the word 'EASE'. The remaining options decode to different words.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 51,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Banking",
+    "difficulty": "Easy",
+    "question": "The rate at which RBI gives short-term loans to commercial banks is called:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Repo rate",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Reverse Repo rate",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Bank rate",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Cash Reserve rate",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Repo Rate is the rate at which the Reserve Bank of India lends money to commercial banks against government securities for short-term needs.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 52,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Indian Economy",
+    "difficulty": "Easy",
+    "question": "The nationalisation of major commercial banks took place in:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "1967",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "1971",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "1969",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "1973",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Fourteen major commercial banks were nationalised by the Government of India on 19 July 1969.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 53,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Indian Polity",
+    "difficulty": "Easy",
+    "question": "Lok Sabha Secretariat comes under the direct control of:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Ministry of Home Affairs",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Ministry of Parliamentary Affairs",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Speaker of Lok Sabha",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "President",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Lok Sabha Secretariat functions under the administrative control of the Speaker of the Lok Sabha.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 54,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Modern Indian History",
+    "difficulty": "Easy",
+    "question": "Which of the following Acts introduced separate electorates (communal representation) for Muslims?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Indian Councils Act, 1892",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Indian Councils Act, 1909",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Government of India Act, 1919",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Government of India Act, 1935",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Indian Councils Act, 1909 (Morley-Minto Reforms) introduced separate electorates for Muslims.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 55,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Art and Culture",
+    "difficulty": "Easy",
+    "question": "Where is the Brihadeshwar Temple, built during the Chola period, located?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mysore",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Mahabalipuram",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Thanjavur",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Kanyakumari",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Brihadeshwar Temple, a UNESCO World Heritage Site built by Raja Raja Chola I, is located in Thanjavur, Tamil Nadu.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 56,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Environment",
+    "difficulty": "Easy",
+    "question": "The first protocol to ban the emissions of chlorofluorocarbons (CFCs) into the atmosphere was made in:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Montreal",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Osaka",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Geneva",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Florida",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Montreal Protocol (1987) was the first international treaty to phase out substances that deplete the ozone layer, including CFCs.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 57,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Biology",
+    "difficulty": "Easy",
+    "question": "Blood groups were discovered by:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Alexander Fleming",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "William Harvey",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Karl Landsteiner",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Ivan Pavlov",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Karl Landsteiner discovered the ABO blood group system in 1901 and received the Nobel Prize in 1930.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 58,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Geography",
+    "difficulty": "Easy",
+    "question": "Magnetic Meridian is a:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Line parallel to the equator of the Earth",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Latitude",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Line joining the geographic north and geographic south poles of the Earth",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Plane passing through the magnetic north and magnetic south poles of the Earth",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A magnetic meridian is the vertical plane passing through the magnetic north and magnetic south poles at a given location.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 59,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Computer Fundamentals",
+    "difficulty": "Easy",
+    "question": "Programs that duplicate the functionality of one system on another system are known as:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Emulators",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Simulators",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Evaluators",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "PCB",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An emulator is software or hardware that enables one computer system to behave like another.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 60,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Chemistry",
+    "difficulty": "Easy",
+    "question": "The manufacturing of iron from iron ore involves the process of:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxidation",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Reduction",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Electrolysis",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Fractional distillation",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Iron is extracted from iron ore by reducing iron oxides to metallic iron in a blast furnace using carbon monoxide as the reducing agent.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 61,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Ecology",
+    "difficulty": "Easy",
+    "question": "In a rainforest, the vegetation that grows under the shade of a canopy is known as:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Crown",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Canopy",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Understorey",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Forest floor",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The understorey is the layer of vegetation that grows beneath the forest canopy, receiving limited sunlight.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 62,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Sports",
+    "difficulty": "Easy",
+    "question": "The term 'roll-in' is used in:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Cricket",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Tennis",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Hockey",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Golf",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A roll-in is the method of restarting play in field hockey when the ball goes out of play under older rules.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 63,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Geography",
+    "difficulty": "Easy",
+    "question": "Which of the following is the busiest international seaport in India?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mumbai",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Kolkata",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Kochi",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Tuticorin",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Mumbai Port is one of India's oldest and busiest international seaports, handling a significant volume of cargo.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 64,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Indian Polity",
+    "difficulty": "Easy",
+    "question": "The word 'Secular' was added to the Preamble of the Constitution of India by which Constitutional Amendment?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "41st Constitutional Amendment",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "42nd Constitutional Amendment",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "43rd Constitutional Amendment",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "44th Constitutional Amendment",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The 42nd Constitutional Amendment Act, 1976 added the words 'Socialist' and 'Secular' to the Preamble of the Constitution.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 65,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Modern Indian History",
+    "difficulty": "Easy",
+    "question": "Who coined the slogan 'Inquilab Zindabad'?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Subhas Chandra Bose",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Bal Gangadhar Tilak",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Bhagat Singh",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Sukhdev",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The slogan 'Inquilab Zindabad' became famous through Bhagat Singh and his revolutionary movement.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 66,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Geography",
+    "difficulty": "Easy",
+    "question": "The Great Barrier Reef, the world's largest coral reef, is located in:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Caribbean Islands",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Australia",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Philippines",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Indonesia",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Great Barrier Reef lies off the northeastern coast of Queensland, Australia, and is the world's largest coral reef system.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 67,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Biology",
+    "difficulty": "Easy",
+    "question": "Decoding and interpretation of visual information in the brain is associated with:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Frontal lobe",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Occipital lobe",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Temporal lobe",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Parietal lobe",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "According to the provided answer key, the correct answer is Temporal lobe.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 68,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Physics",
+    "difficulty": "Easy",
+    "question": "Fleming's Left Hand Rule is associated with the effect of:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Electric field on current",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Magnetic field on magnet",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Electric field on magnet",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Magnetic field on current",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Fleming's Left Hand Rule determines the direction of force acting on a current-carrying conductor placed in a magnetic field.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 69,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Chemistry",
+    "difficulty": "Easy",
+    "question": "An emulsion is a colloidal solution of:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Liquid in liquid",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Solid in liquid",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Gas in solid",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Solid in solid",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An emulsion is a colloidal system in which one liquid is dispersed in another immiscible liquid.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 70,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Environmental Science",
+    "difficulty": "Easy",
+    "question": "_________ is a by-product of sewage treatment and can be decomposed to produce biogas.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Sewage",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Sludge",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Sewer",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Scum",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Sludge produced during sewage treatment undergoes anaerobic decomposition to generate biogas.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 71,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "International Organizations",
+    "difficulty": "Easy",
+    "question": "The BRICS New Development Bank (NDB) is headquartered at:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Shanghai",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "New Delhi",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Brasilia",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Moscow",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The BRICS New Development Bank (NDB) is headquartered in Shanghai, China.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 72,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "World Geography",
+    "difficulty": "Easy",
+    "question": "Which one of the following cities of Iraq is located on the Tigris River?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Baghdad",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Mosul",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Kirkuk",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Basra",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Baghdad, the capital of Iraq, is situated on the banks of the Tigris River.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 73,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "International Organizations",
+    "difficulty": "Easy",
+    "question": "Human Development Index (HDI) is prepared by:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "UNDP",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "WTO",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "IMF",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "WHO",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Human Development Index (HDI) is published annually by the United Nations Development Programme (UNDP).",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 74,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Sports",
+    "difficulty": "Easy",
+    "question": "Uber Cup is associated with:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Football",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Handball",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Badminton",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Squash",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Uber Cup is the world team championship for women's badminton.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 75,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "General Awareness",
+    "topic": "Biology",
+    "difficulty": "Easy",
+    "question": "Food in onion is stored in the form of:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Cellulose",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Protein",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Starch",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Sugar",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "According to the provided answer key, the correct answer is Cellulose.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 76,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Choose the word which best expresses the meaning of the given word.\n\nNEGOTIATION",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "IN-BETWEEN",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "CARELESSNESS",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "BARGAINING",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "SLACKNESS",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Negotiation means a discussion or bargaining between parties to reach an agreement.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 77,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "question": "Choose the word which is opposite in meaning to the given word.\n\nIMPROMPTU",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "PUNCTUAL",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "PROMPT",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "PREPARED",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "PROFOUND",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Impromptu means done without preparation. Its opposite is prepared.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 78,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Spelling",
+    "difficulty": "Easy",
+    "question": "Four words are given, out of which only one word is spelt correctly. Choose the correctly spelt word.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Bureaucracy",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Beureaucracy",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Beureaucracie",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Bureaucracie",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The correct spelling is 'Bureaucracy'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 79,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Easy",
+    "question": "One part of the sentence has an error. Identify the part with the error.\n\nHe told his friend (a) / that he could not do that work (b) / because it is not to his taste (c) / No Error (d)",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "He told his friend",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "that he could not do that work",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "because it is not to his taste",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No Error",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The tense should remain consistent. 'is' should be replaced with 'was' because the sentence is in the past tense.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 80,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Easy",
+    "question": "One part of the sentence has an error. Identify the part with the error.\n\nThe tragedy of Julius Caesar (a) / was written by William Shakespeare (b) / about 1599 (c) / No Error (d)",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "The tragedy of Julius Caesar",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "was written by William Shakespeare",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "about 1599",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No Error",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The preposition 'in' should be used before a year. The correct phrase is 'in about 1599' or simply 'in 1599'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 81,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Easy",
+    "question": "One part of the sentence has an error. Identify the part with the error.\n\nThe writer is (a) / evidently enamoured at (b) / the subject (c) / No Error (d)",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "The writer is",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "evidently enamoured at",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "the subject",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No Error",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The correct preposition is 'with'. The phrase should be 'enamoured with the subject'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 82,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "Fill in the blank with the most appropriate word.\n\nNothing is impossible _____ him.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "in",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "about",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "for",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "on",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The correct expression is 'Nothing is impossible for him.'",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 83,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "Fill in the blank with the most appropriate word.\n\nMy relations _____ him are not friendly.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "between",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "with",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "to",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "for",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The correct collocation is 'relations with someone'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 84,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "Fill in the blank with the most appropriate word.\n\nGeorge _____ to this country a year ago.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "was coming",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "came",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "is coming",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "comes",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The phrase 'a year ago' requires the simple past tense. Hence, 'came' is correct.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 85,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Idioms and Phrases",
+    "difficulty": "Easy",
+    "question": "Choose the alternative which best expresses the meaning of the idiom.\n\nBlow one's trumpet",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "To praise another",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "To praise a leader",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "To praise oneself",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "To praise a community",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The idiom 'blow one's own trumpet' means to boast or praise oneself.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 86,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Idioms and Phrases",
+    "difficulty": "Easy",
+    "question": "Choose the alternative which best expresses the meaning of the idiom.\n\nStick to his guns",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Stand by his truth",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Maintain his own opinion",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Maintain his weapons",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Maintain his anger",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The idiom 'stick to one's guns' means to firmly maintain one's opinion or decision despite opposition.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 87,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Idioms and Phrases",
+    "difficulty": "Easy",
+    "question": "Choose the alternative which best expresses the meaning of the idiom.\n\nAt sea",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Journey",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "At a loss",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Surprise",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Sad",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The idiom 'at sea' means confused, puzzled, or at a loss.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 88,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "difficulty": "Easy",
+    "question": "Choose the one word that can be substituted for the given phrase.\n\nOne who is eighty years old",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Septagenarian",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Sextagenarian",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Nonagenarian",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Octogenarian",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "An octogenarian is a person who is between 80 and 89 years old.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 89,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "difficulty": "Easy",
+    "question": "Choose the one word that can be substituted for the given phrase.\n\nA shady fertile place in the desert",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Oasis",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Motel",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Orchard",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Garden",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An oasis is a fertile spot in a desert where water is available.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 90,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "difficulty": "Easy",
+    "question": "Choose the one word that can be substituted for the given phrase.\n\nA place where bees are kept",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Apiary",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Nursery",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Aviary",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Kennel",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "An apiary is a place where bees are kept for honey production.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 91,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "Choose the alternative which best improves the underlined part of the sentence.\n\nSeeing may be believing but understanding are definitely knowing.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "understanding could be knowing",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "understanding to know",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "understanding is definitely knowing",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The singular subject 'understanding' requires the singular verb 'is'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 92,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "Choose the alternative which best improves the underlined part of the sentence.\n\nThere are some bacteria that are survive inside nuclear power stations.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "have",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "were",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "can",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The correct construction is 'that can survive'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 93,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "Choose the alternative which best improves the underlined part of the sentence.\n\nNo sooner did she finish the lecture, that the students began to leave.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "then the students began to leave",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "than the students began to leave",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "and the students began to leave",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The correct correlative conjunction is 'No sooner... than...'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 94,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "Choose the alternative which best improves the underlined part of the sentence.\n\nHundreds gathered to await the boxer's arrival at the airport.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "to await for",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "to awaits for",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "to wait",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "'Await' is a transitive verb and does not take the preposition 'for'. The sentence is already correct.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 95,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "Choose the alternative which best improves the underlined part of the sentence.\n\nThe dissidents hold a great problem in every political party.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "cause",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "instil",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "incite",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The correct expression is 'cause a great problem'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 96,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Read the passage and answer the question.\n\nStockholm is spread out on an archipelago of 14 islands, where Lake Malaren meets the Baltic Sea. More airy than Venice, with wide-open spaces, it is one-third water. Its other two-thirds combine arched bridges, jet fountains, and palatial buildings trimmed with gold.\n\nFor Stockholmers, fans of great outdoors, this is an amiable and graceful home and a healthy environment in which to live. Minutes from the city centre are parks and woodland for recreation, and clear water for swimming and fishing. In winter, everyone takes to ice-skating, on artificial rinks in the shadows of grand palaces, or on the frozen waters of the channel.\n\nStockholm is also a city at the leading edge of fashion, design and advanced technology. Fashion houses and IT companies use the city as a test market for their innovations, especially as Stockholmers are followers of technology. Stockholm is the capital as well as the largest city of Sweden. It is the site of the government and Parliament of the country.\n\nAn archipelago is a collection of _____.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "cities",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "islands",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "lakes",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "coral-reefs",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An archipelago is a group or collection of islands. The passage states that Stockholm is spread over an archipelago of 14 islands.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 97,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Read the passage and answer the question.\n\nStockholm is spread out on an archipelago of 14 islands, where Lake Malaren meets the Baltic Sea. More airy than Venice, with wide-open spaces, it is one-third water. Its other two-thirds combine arched bridges, jet fountains, and palatial buildings trimmed with gold.\n\nFor Stockholmers, fans of great outdoors, this is an amiable and graceful home and a healthy environment in which to live. Minutes from the city centre are parks and woodland for recreation, and clear water for swimming and fishing. In winter, everyone takes to ice-skating, on artificial rinks in the shadows of grand palaces, or on the frozen waters of the channel.\n\nStockholm is also a city at the leading edge of fashion, design and advanced technology. Fashion houses and IT companies use the city as a test market for their innovations, especially as Stockholmers are followers of technology. Stockholm is the capital as well as the largest city of Sweden. It is the site of the government and Parliament of the country.\n\nStockholm is",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "One-third water and two-thirds arched bridges, jet fountains and palatial buildings",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Two-thirds water and one-third land",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Full of tall buildings",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "a city with lots of people",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The passage states that Stockholm is one-third water and its remaining two-thirds consist of bridges, fountains, and palatial buildings.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 98,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Read the passage and answer the question.\n\nStockholm is spread out on an archipelago of 14 islands, where Lake Malaren meets the Baltic Sea. More airy than Venice, with wide-open spaces, it is one-third water. Its other two-thirds combine arched bridges, jet fountains, and palatial buildings trimmed with gold.\n\nFor Stockholmers, fans of great outdoors, this is an amiable and graceful home and a healthy environment in which to live. Minutes from the city centre are parks and woodland for recreation, and clear water for swimming and fishing. In winter, everyone takes to ice-skating, on artificial rinks in the shadows of grand palaces, or on the frozen waters of the channel.\n\nStockholm is also a city at the leading edge of fashion, design and advanced technology. Fashion houses and IT companies use the city as a test market for their innovations, especially as Stockholmers are followers of technology. Stockholm is the capital as well as the largest city of Sweden. It is the site of the government and Parliament of the country.\n\nWhat is the opposite of the word 'amiable'?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Enervating",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Refreshing",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Invigorating",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Unpleasant",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The word 'amiable' means friendly, pleasant, or agreeable. Its opposite is 'unpleasant'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 99,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Read the passage and answer the question.\n\nStockholm is spread out on an archipelago of 14 islands, where Lake Malaren meets the Baltic Sea. More airy than Venice, with wide-open spaces, it is one-third water. Its other two-thirds combine arched bridges, jet fountains, and palatial buildings trimmed with gold.\n\nFor Stockholmers, fans of great outdoors, this is an amiable and graceful home and a healthy environment in which to live. Minutes from the city centre are parks and woodland for recreation, and clear water for swimming and fishing. In winter, everyone takes to ice-skating, on artificial rinks in the shadows of grand palaces, or on the frozen waters of the channel.\n\nStockholm is also a city at the leading edge of fashion, design and advanced technology. Fashion houses and IT companies use the city as a test market for their innovations, especially as Stockholmers are followers of technology. Stockholm is the capital as well as the largest city of Sweden. It is the site of the government and Parliament of the country.\n\nWhy is Stockholm used as a test market for innovation by IT companies and Fashion houses?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "The Stockholmers are followers of technology.",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Stockholm is the largest city of Sweden.",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "The citizens are fashionable.",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "The people like the outdoors.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The passage clearly mentions that Fashion houses and IT companies use Stockholm as a test market because Stockholmers are followers of technology.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 100,
+    "exam": "SSC CGL",
+    "year": 2016,
+    "shift": "06 Sep Morning",
+    "subject": "English Language",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "question": "Read the passage and answer the question.\n\nStockholm is spread out on an archipelago of 14 islands, where Lake Malaren meets the Baltic Sea. More airy than Venice, with wide-open spaces, it is one-third water. Its other two-thirds combine arched bridges, jet fountains, and palatial buildings trimmed with gold.\n\nFor Stockholmers, fans of great outdoors, this is an amiable and graceful home and a healthy environment in which to live. Minutes from the city centre are parks and woodland for recreation, and clear water for swimming and fishing. In winter, everyone takes to ice-skating, on artificial rinks in the shadows of grand palaces, or on the frozen waters of the channel.\n\nStockholm is also a city at the leading edge of fashion, design and advanced technology. Fashion houses and IT companies use the city as a test market for their innovations, especially as Stockholmers are followers of technology. Stockholm is the capital as well as the largest city of Sweden. It is the site of the government and Parliament of the country.\n\nStockholm is important to the country because _____.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "it has palatial buildings.",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "there are parks and woodlands for recreation.",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "there are artificial skating rinks.",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "it is the largest city and capital of Sweden.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The passage concludes that Stockholm is the capital as well as the largest city of Sweden and is the seat of the government and Parliament.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  }
+]

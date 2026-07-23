@@ -1,0 +1,3702 @@
+[
+  {
+    "id": 1,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "question": "If a number 6573547x45 is divisible by 9, then find the value of \\\\$x\\$.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$3\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$18\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$8\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$7\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "For a number to be divisible by 9, the sum of its digits must be divisible by 9. Sum = \\\\$$\\\\$\\\\$$6 + 5 + 7 + 3 + 5 + 4 + 7$\\\\$\\\\$$\\\\$ + x + \\\\$$\\\\$\\\\$$4 + 5$\\\\$\\\\$$\\\\$ = x + 46. The next multiple of 9 is 54. x = \\\\$$\\\\$\\\\$$54 - 46 = 8.$$$$\\\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 2,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "difficulty": "Easy",
+    "question": "Calculate the value of \\\\$$$$$$(59881 * 59881 - 49681 * 49681) / 10200$\\\\$\\\\$$$\\\\$",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$109560\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$109562\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$109552\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$109567\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Using the algebraic identity a^2 - b^2 = (a - b)(a + b):\nExpression = \\\\$$$$$(59881 - 49681)$$$$$$$$$(59881 + 49681) / 10200 = 10200 * 109562 / 10200 = 109562.$$$\\$\\\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 3,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "difficulty": "Medium",
+    "question": "If ($\\frac{5}{7}$)^(4x) * ($\\frac{7}{5}$)^(3x-1) = ($\\frac{7}{5}$)^6, then the value of \\\\$x\\\\$ which satisfies the equation.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$2-\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "-7",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$17-\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$5-\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "We can rewrite ($\\frac{5}{7}$)^(4x) as ($\\frac{7}{5}$)^(-4x).\nHence, ($\\frac{7}{5}$)^(-4x) * ($\\frac{7}{5}$)^(3x-1) = ($\\frac{7}{5}$)^6\n=> ($\\frac{7}{5}$)^(-4x + 3x - 1) = ($\\frac{7}{5}$)^6\n=> -x - 1 = 6 => x = -7.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 4,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Algebra",
+    "difficulty": "Medium",
+    "question": "If x^16 = (x^\\$$$$$(32 - 1)/5$\\\\$\\\\$$$$, then find the value of (x^\\$$$$$(96 - 1)$$$$\\$\\$/x^48.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$150\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$139\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$140\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$138\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Given: x^16 = (x^$$\\\\$\\\\$$32 - 1)/5 => 5 = ($$$$$x^$$\\\\$\\\\$$32 - 1)$$$$$/x^16 => x^$$\\\\$\\\\$$16 - 1$\\\\$\\\\$$$/x^16 = 5.\nCubing both sides: (x^$$\\\\$\\\\$$16 - 1$\\\\$\\\\$$$/x^16)^3 = 5^3\n=> x^$$\\\\$\\\\$$48 - 1$\\\\$\\\\$$$/x^$$\\\\$\\\\$$48 - 3$\\\\$\\\\$$$(x^16)(1/x^16)(x^$$\\\\$\\\\$$16 - 1$\\\\$\\\\$$$/x^16) = 125\n=> x^$$\\\\$\\\\$$48 - 1$\\\\$\\\\$$$/x^$$\\\\$\\\\$$48 - 3$\\\\$\\\\$$$(5) = 125\n=> x^$$\\\\$\\\\$$48 - 1$\\\\$\\\\$$$/x^48 = 140 => (x^$$\\\\$\\\\$$96 - 1)$$$\\$\\$/x^48 = 140.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 5,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Geometry",
+    "difficulty": "Medium",
+    "question": "If the length of the transverse tangent is 8 cm, then calculate the centre distance (in cm) of the two circles with radii 7 cm and 3 cm.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "√100",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "√120",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "√164",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "√180",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The formula for the length of a transverse common tangent is: L = sqrt(d^2 - (r1 + r2)^2)\n=> 8 = sqrt(d^2 - \\\\$$$$$(7 + 3)$$$$$^2)\n=> 64 = d^$$\\\\$\\\\$$2 - 100$\\\\$\\\\$$\\\\$ => d^2 = 164 => d = √164 cm.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 6,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Geometry",
+    "difficulty": "Medium",
+    "question": "Calculate the value of ∠OBC + ∠BAC, if O is the circum-centre of the triangle ABC inscribed in the circle.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "60°",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "90°",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "120°",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "130°",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Since O is the circumcentre of ΔABC, ∠BOC = 2∠BAC.\nIn ΔOBC, OB = OC (radii) => ∠OBC = ∠OCB.\nSum of angles in ΔOBC: ∠OBC + ∠OCB + ∠BOC = 180°\n=> 2∠OBC + 2∠BAC = 180°\n=> ∠OBC + ∠BAC = 90°.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 7,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Percentage",
+    "difficulty": "Medium",
+    "question": "Weight of A and B are in the ratio \\\\$$$\\\\$\\\\$$11:8$\\\\$\\\\$$$\\$. A’s weight increases by 40% and the total weight of A and B increases by 30%. What is the percentage increase in the B's weight?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "10.25",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "16.25",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "12.5",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "18.75",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Let A's weight = 11 kg and B's weight = 8 kg. Total weight = 19 kg.\nA's new weight = \\\\$$\\\\$\\\\$$11 * 1.4 = 15.4$\\\\$\\\\$$\\\\$ kg.\nTotal new weight = \\\\$$\\\\$\\\\$$19 * 1.30 = 24.7$\\\\$\\\\$$\\\\$ kg.\nB's new weight = \\\\$$\\\\$\\\\$$24.7 - 15.4 = 9.3$\\\\$\\\\$$\\\\$ kg.\nIncrease in B's weight = \\\\$$\\\\$\\\\$$9.3 - 8 = 1.3$\\\\$\\\\$$\\\\$ kg.\nPercentage increase = \\\\$$$$$(1.3 / 8) * 100 = 16.25$\\\\$\\\\$$\\$%.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 8,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Medium",
+    "question": "The income of S, T and U are in the ratio of \\\\$$$\\\\$\\\\$$7:9$\\\\$\\\\$$$\\\\$ : 6 and their expenses in the ratio of \\\\$$$\\\\$\\\\$$4:5$\\\\$\\\\$$$\\\\$ : 3. If S saves Rs 2000 out of an income of Rs 14000, then what will be the saving (in Rs) of T?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$3010Rs3,000\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$3002Rs3,000\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs3,000",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$2990Rs3,000\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "S's income = Rs 14,000. Since income ratio is \\\\$$\\\\$\\\\$$7:9$\\\\$\\\\$$$:6, T's income = ($\\frac{9}{7}$) * 14000 = Rs 18,000.\nS's savings = Rs 2,000 => S's expenditure = \\\\$$\\\\$\\\\$$14000 - 2000$\\\\$\\\\$$\\\\$ = Rs 12,000.\nSince expenditure ratio is \\\\$$\\\\$\\\\$$4:5$\\\\$\\\\$$$:3, T's expenditure = ($\\frac{5}{4}$) * 12000 = Rs 15,000.\nT's savings = \\\\$$\\\\$\\\\$$18000 - 15000$\\\\$\\\\$$\\\\$ = Rs 3,000.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 9,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Mixtures and Alligations",
+    "difficulty": "Easy",
+    "question": "A mixture contains acid and water in the ratio of \\\\$$$\\\\$\\\\$$7:3$\\\\$\\\\$$$$. If 4 litres of water is added to it, then the ratio of acid and water becomes \\\\$$$\\\\$\\\\$$7:4$\\\\$\\\\$$$$. What is the quantity (in litres) of acid in the mixture?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "28litres",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$26litres\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$30litres\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$38litres\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Let the original quantity of acid and water be 7x and 3x litres respectively.\nAdding 4 litres of water: 7x / (3x + 4) = \\\\$$\\\\$\\\\$$7 / 4 => 28$\\\\$\\\\$$\\$x = 21x + 28 => 7x = 28 => x = 4.\nQuantity of acid = 7x = 28 litres.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 10,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "question": "What will be the average of the first 7 positive odd numbers divisible by 5?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$37\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$35\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$45\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$33\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The first 7 positive odd numbers divisible by 5 are: \\\\$$\\\\$\\\\$$5,15,25,35,45,55,65$\\\\$\\\\$$$.\nSum = \\\\$$\\\\$\\\\$$5 + 15 + 25 + 35 + 45 + 55 + 65 = 245.$$$$\\\\$ Average = \\\\$$\\\\$\\\\$$245 / 7 = 35.$$$\\$\\\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 11,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Simple Interest",
+    "difficulty": "Easy",
+    "question": "The simple interest on a sum is \\\\$\\frac{7}{8}\\\\$ of the principal for 5 years. What is the rate (in percentage) of interest per annum?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$22\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$17\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$18\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$19\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Let Principal = 8x. Simple Interest = 7x.\nSI = (P * R * T) / 100 => 7x = (8x * R * 5) / 100\n=> 7 = 40R / 100 => R = \\\\$$\\\\$\\\\$$700 / 40 = 17.5$\\\\$\\\\$$\\$%.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 12,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "question": "If A purchase 9 chairs for Rs 5 and sells all the chairs at the rate of 5 chairs for Rs 9, then what will be the profit percentage?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$219\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$224\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$226\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$222\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cost Price (CP) of 9 chairs = Rs 5 => CP of 45 chairs = Rs 25.\nSelling Price (SP) of 5 chairs = Rs 9 => SP of 45 chairs = Rs 81.\nProfit % = (SP - CP)/CP * 100 = \\\\$$$$$(81 - 25)/25 * 100 = 56 * 4 = 224$\\\\$\\\\$$\\$%.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 13,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "The marked price of a pen is Rs 3000. The shopkeeper gives two successive discounts of 15% and a% to the customer. If the customer pays Rs 2142 for the pen, then what is the value (in percentage) of a?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$16\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$14\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$17\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$15\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Marked Price = Rs 3000.\nPrice after first discount of 15% = 3000 - (15% of 3000) = \\\\$$\\\\$\\\\$$3000 - 450$\\\\$\\\\$$\\\\$ = Rs 2550.\nAfter second discount of a%: 2550 - (a% of 2550) = 2142\n=> 25.5a = \\\\$$\\\\$\\\\$$2550 - 2142 = 408$\\\\$\\\\$$\\\\$ => a = \\\\$$\\\\$\\\\$$408 / 25.5 = 16$\\\\$\\\\$$\\$%.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 14,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Simplification",
+    "difficulty": "Easy",
+    "question": "What is the value of sqrt(1054 + sqrt(196) + sqrt(169) + sqrt(64))?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$33\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$38\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$31\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$23\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Expression = sqrt$$$$$(1054 + 14 + 13 + 8)$$$\\$\\\\$ = sqrt(1089) = 33.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 15,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Time and Work",
+    "difficulty": "Medium",
+    "question": "X and Y undertook to do a piece of work for Rs 5400. X alone could do this work in 18 days and Y alone could do this work in 24 days. With the assistance of Z they finished the work in 8 days. What is the share (in Rs) of Z ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs1200",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$1205Rs\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$1201Rs\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$1202Rs\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Let total work = LCM(18, 24) = 72 units.\nX's efficiency = \\\\$$\\\\$\\\\$$72 / 18 = 4$\\\\$\\\\$$\\\\$ units/day.\nY's efficiency = \\\\$$\\\\$\\\\$$72 / 24 = 3$\\\\$\\\\$$\\\\$ units/day.\nTogether (X + Y + Z) efficiency = \\\\$$\\\\$\\\\$$72 / 8 = 9$\\\\$\\\\$$\\\\$ units/day.\nZ's efficiency = 9 - \\\\$$$$$(4 + 3) = 2$\\\\$\\\\$$\\\\$ units/day.\nRatio of efficiency (X:Y:Z) = \\\\$$\\\\$\\\\$$4:3$\\\\$\\\\$$$:2.\nZ's share = ($\\frac{2}{9}\\$) * 5400 = Rs 1200.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 16,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Time and Distance",
+    "difficulty": "Easy",
+    "question": "A boat covers 12 km upstream in 4 hours and can cover the same distance downstream in 3 hours. What is the speed (in km/hr) of the boat in still water?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$3\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$1\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$8\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$5\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Let speed of boat in still water = x km/hr, and speed of current = y km/hr.\nUpstream speed = x - y = \\\\$\\frac{12}{4}\\\\$ = 3 km/hr\nDownstream speed = x + y = \\\\$\\frac{12}{3}\\\\$ = 4 km/hr\nAdding the two equations: 2x = 7 => x = 3.5 km/hr.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 17,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "The HR department of an MNC prepared a report. The pie chart from this report represents all the employees of the MNC and the languages that they speak. Study the diagram and answer the following question.\n\nNo of Employees:\n- A = 100\n- B = 140\n- C = 20\n- D = 180\n- E = 50\n- F = 70\n- G = 160\n\nWhat is the language the most number of employees speak?",
+    "questionImage": "ssc_chsl_tier1_paper7_q17to20.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "F",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "C",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "D",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "G",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Most number of employees speak language D = 180.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 18,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "The HR department of an MNC prepared a report. The pie chart from this report represents all the employees of the MNC and the languages that they speak. Study the diagram and answer the following question.\n\nNo of Employees:\n- A = 100\n- B = 140\n- C = 20\n- D = 180\n- E = 50\n- F = 70\n- G = 160\n\nWhat is the total number of employees of the MNC?",
+    "questionImage": "ssc_chsl_tier1_paper7_q17to20.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$718\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$710\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$719\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$720\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Total number of employees = \\\\$$\\\\$\\\\$$100 + 140 + 20 + 180 + 50 + 70 + 160 = 720.$$$$\\\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 19,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "The HR department of an MNC prepared a report. The pie chart from this report represents all the employees of the MNC and the languages that they speak. Study the diagram and answer the following question.\n\nNo of Employees:\n- A = 100\n- B = 140\n- C = 20\n- D = 180\n- E = 50\n- F = 70\n- G = 160\n\nThe measure of the central angle of the sector representing language A is ________ degrees.",
+    "questionImage": "ssc_chsl_tier1_paper7_q17to20.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$55°\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "50°",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$51°\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$48°\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Number of employees speaking language A = 100. Total employees = 720.\nRequired central angle = \\\\$$$$$(100 / 720) * 360$\\\\$\\\\$$\\$° = 50°.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 20,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "question": "The HR department of an MNC prepared a report. The pie chart from this report represents all the employees of the MNC and the languages that they speak. Study the diagram and answer the following question.\n\nNo of Employees:\n- A = 100\n- B = 140\n- C = 20\n- D = 180\n- E = 50\n- F = 70\n- G = 160\n\nIf the average monthly salary of the employees of this MNC is \\\\$5000 then what is the total of the salaries (in\\\\$ millions) paid to all the employees of this MNC?",
+    "questionImage": "ssc_chsl_tier1_paper7_q17to20.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "720*",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$719*\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$715*\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$722*\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Total employees = 720. Average salary = \\\\$5000.\nTotal salaries = 720 * \\\\$5000 = \\\\$3,600,000 = \\\\$3.6 million.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 21,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "question": "The area and the breadth of a rectangle are 288 cm^2 and 16 cm respectively. Find its perimeter (in cm).",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$66\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$68\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$69\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$73\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Area = length * breadth => 288 = l * 16 => l = 18 cm.\nPerimeter = 2(l + b) = 2\\\\$$$\\$$(18 + 16) = 2 * 34 = 68$\\\\$\\\\$\\$\\\\$ cm.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 22,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "question": "Calculate the area (in cm^2) of a circle whose diameter is 35 cm.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$961\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$962\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$957\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$964\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Radius r = \\\\$$\\\\$\\\\$$35 / 2 = 17.5$\\\\$\\\\$$\\\\$ cm.\nArea = pi * r^2 = ($\\frac{22}{7}$) * \\\\$$\\\\$\\\\$$17.5 * 17.5 = 22 * 2.5 * 17.5 = 962.5$\\\\$\\\\$$\\\\$ cm^2.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 23,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "question": "Find the volume (in cm^3) of a hemisphere of diameter 14 cm.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$716\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$718\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$728\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$723\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Diameter = 14 cm => Radius r = 7 cm.\nVolume of hemisphere = ($\\frac{2}{3}$) * pi * r^3 = ($\\frac{2}{3}$) * ($\\frac{22}{7}$) * 7^3 = \\\\$$$\\$$(44 * 49) / 3 = 2156 / 3 = 718.67$\\\\$\\\\$\\$\\\\$ cm^3.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 24,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Trigonometry",
+    "difficulty": "Medium",
+    "question": "What is the value of (√\\$\\frac{2}{3}\\\\$ - Cosec60°)?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "(√\\$$$$$(6 - 6)/(3$\\\\$\\\\$$\\$\\$√3)",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$$$$$$(2 - 2$\\\\$\\\\$$$\\$√3)/√3",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "(1 - √6)/√2",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "(4 - √3)/(2√3)",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Expression = √$\\frac{2}{3}\\\\$ - Cosec60° = √$\\frac{2}{3}\\\\$ - 2/√3.\nTo find common denominator: (√$$\\\\$\\\\$$2 - 2$\\\\$\\\\$$$√3) / 3. \nMultiplying numerator and denominator by √3: ((√$$\\\\$\\\\$$2 - 2$\\\\$\\\\$$$√3) * √3) / (3 * √3) = (√$$\\\\$\\\\$$6 - 6) / 3$\\\\$\\\\$$$√3.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 25,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Quantitative Aptitude",
+    "topic": "Trigonometry",
+    "difficulty": "Medium",
+    "question": "ΔXYZ is right angled at Y. If cotX = \\\\$\\frac{5}{12}\\$, then what is the value of secZ ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$\\frac{5}{12}\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$\\frac{13}{5}\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$\\frac{13}{12}\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$\\frac{12}{5}\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Given: cot X = \\\\$\\frac{5}{12}\\\\$ => XY / YZ = \\\\$$\\\\$\\\\$$5 / 12.$$$$\\\\$ Let XY = 5 cm and YZ = 12 cm. \nHypotenuse XZ = sqrt(XY^2 + YZ^2) = sqrt(5^$$\\\\$\\\\$$2 + 12$\\\\$\\\\$$$^2) = 13 cm.\nsec Z = Hypotenuse / Adjacent = XZ / YZ = \\\\$\\frac{13}{12}\\$.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 26,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "difficulty": "Easy",
+    "question": "Select the related word pair from the given alternatives.\n\nSchool : Education : : ? : ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Scalpel : Teacher",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Hospital : Treatment",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Teacher : School",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Class : College",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A school is a place meant to receive education. Similarly, a hospital is a place meant to receive treatment.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 27,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "difficulty": "Easy",
+    "question": "Select the related number from the given alternatives.\n \\\\$$$\\\\$\\\\$$5:125$\\\\$\\\\$$$\\\\$ : : 7 : ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$343\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$344\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$345\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$342\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The second number is the cube of the first number: 5^3 = 125. Similarly, 7^3 = 343.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 28,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Analogy",
+    "difficulty": "Medium",
+    "question": "Select the related letter/letters from the given alternatives.\n\nBGR : CIU : : HCY : ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "IFC",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "IEB",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "JEC",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "JFB",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The pattern followed is: B(+1)->C, G(+2)->I, R(+3)->U.\nSimilarly for HCY: H(+1)->I, C(+2)->E, Y(+3)->B. Thus, the missing term is IEB.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 29,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Classification",
+    "difficulty": "Easy",
+    "question": "Select the odd word pair from the given alternatives.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Cup - Tea",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Jug - Water",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Bowl - Curd",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Pen - Butter",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "In all options except D, the second item is served/held in the first item. Hence, Pen - Butter is the odd one out.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 30,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Classification",
+    "difficulty": "Easy",
+    "question": "Select the odd one out from the given alternatives.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\$$$$$(25 - 21$\\\\$\\\\$$\\$\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\$$$$$(39 - 35$\\\\$\\\\$$\\$\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\$$$$$(51 - 47$\\\\$\\\\$$\\$\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\$$$$$(93 - 87$\\\\$\\\\$$\\$\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The difference between each pair of numbers is 4 \\\\$$$$$(25-21=4$\\\\$\\\\$$$, \\\\$$\\\\$\\\\$$39-35=4$\\\\$\\\\$$$, \\\\$$\\\\$\\\\$$51-47=4).$$$$\\\\$ In the last option, \\\\$$\\\\$\\\\$$93 - 87 = 6$\\\\$\\\\$$\\$, making it the odd one.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 31,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "question": "Select the odd letter/letters from the given alternatives.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "CGJ",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "IMQ",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "OSW",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "JNR",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In options B, C and D, the difference between consecutive letters is +4 (I+4->M+4->Q, etc). In option A, C(+4)->G(+3)->J, so CGJ is the odd one.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 32,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Logical Order",
+    "difficulty": "Easy",
+    "question": "Arrange the given words in the sequence in which they occur in the dictionary.\n\n1. Tolerate\n2. Toddle\n3. Toast\n4. Toilet\n5. Tiring",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$53231\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$53241\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$53243\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$53236\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Dictionary order: Tiring (5) -> Toast (3) -> Toddle (2) -> Toilet (4) -> Tolerate (1). So, the order is 53241.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 33,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "question": "Select the missing number from the given series.\n \\\\$$$\\\\$\\\\$$18,37,76,155,314$\\\\$\\\\$$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$633\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$632\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$634\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$631\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The pattern is: term * 2 + index (1-based): \\\\$$\\\\$\\\\$$18 * 2 + 1 = 37$\\\\$\\\\$$\\\\$ \\\\$$\\\\$\\\\$$37 * 2 + 2 = 76$\\\\$\\\\$$\\\\$ \\\\$$\\\\$\\\\$$76 * 2 + 3 = 155$\\\\$\\\\$$\\\\$ \\\\$$\\\\$\\\\$$155 * 2 + 4 = 314$\\\\$\\\\$$\\\\$ \\\\$$\\\\$\\\\$$314 * 2 + 5 = 633.$$$$\\\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 34,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Letter Series",
+    "difficulty": "Easy",
+    "question": "Select the correct alternative from the given ones that will complete the series.\n\nHJRN, JMTQ, LPVT, NSXW, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QWYY",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QVAA",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "PVZZ",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "PVYZ",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The pattern followed in each letter of the terms is:\n1st letter: H(+2)->J(+2)->L(+2)->N(+2)->P\n2nd letter: J(+3)->M(+3)->P(+3)->S(+3)->V\n3rd letter: R(+2)->T(+2)->V(+2)->X(+2)->Z\n4th letter: N(+3)->Q(+3)->T(+3)->W(+3)->Z\nThus, missing term is PVZZ.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 35,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Logical Puzzle",
+    "difficulty": "Medium",
+    "question": "Raman remembers that his marriage is before 20th July and after 13th July. His mother remembers that Raman’s marriage is after 16th July. His father remembers that Raman’s marriage is before 19th July. On which date of July is Raman’s marriage?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "15 or 16",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "17 or 18",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "15 or 16 or 17",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "14 or 15 or 16",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Raman: \\\\$$\\\\$\\\\$$14,15,16,17,18,19$\\\\$\\\\$$\\\\$ July.\nMother: 17, 18, 19 July.\nFather: \\\\$$\\\\$\\\\$$14,15,16,17,18$\\\\$\\\\$$\\\\$ July.\nThe common dates in all three lists are 17 or 18 July.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 36,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Word Formation",
+    "difficulty": "Easy",
+    "question": "Select the word which CANNOT be formed using the letters of the given word.\n\nPremonition",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Moon",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "More",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Move",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Note",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The word PREMONITION does not contain any 'V', thus the term Move cannot be formed.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 37,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Coding Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, “PILOW” is written as “49352” and “TRAIN” is written as “78691”. How is “PRAWN” written in that code language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$48611\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$48631\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$48621\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$48619\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Direct substitution coding: P->4, R->8, A->6, W->2, N->1. So PRAWN = 48621.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 38,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Mathematical Operations",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'x' represents '+', '÷' represents 'x', '-' represents '÷' and '+' represents '-'. Find out the answer to the following question.\n\n9 x \\\\$18 \\div \\$$$$$(5 - 90 + 8 = ?$$$$\\$\\\\$",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$1\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$4\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$12\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$2\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Decoding the expression gives: \\\\$$\\\\$\\\\$$9 + 18 * 5 / 90 - 8 = 9 + 90 / 90 - 8 = 9 + 1 - 8 = 2.$$$$\\\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 39,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Mathematical Operations",
+    "difficulty": "Medium",
+    "question": "The following equation is incorrect. Which two signs should be interchanged to correct the equation?\n\n\\$$$$$(24 + 4 - 20$\\\\$\\\\$$\\$\\\\$ \\div 9\\\\$ x 5 = 31",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "- and +",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "÷ and +",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "x and -",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "x and ÷",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Interchanging '÷' and '+' gives: \\\\$24 \\div \\\\$$\\\\$\\\\$$4 - 20 + 9 * 5 = 6 - 20 + 45 = 31.$$\\$\\$\\\\$ This balances the equation.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 40,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Logical Puzzle",
+    "difficulty": "Medium",
+    "question": "If 5#5 = -25, -4#-3 = -12 and 3#-3 = 9, then find the value of 4#5 = ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$25-\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$21-\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$15-\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "-20",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The operation is: a # b = -1 * (a * b). Thus, 4#5 = -1 * \\\\$$$$$(4 * 5)$$$$\\\\$ = -20.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 41,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Letter Series",
+    "difficulty": "Medium",
+    "question": "Which of the following terms follows the trend of the given list?\n\nBBAAAAA, ABBAAAA, AABBAAA, AAABBAA, AAAABBA, _______________.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "BBAAAAA",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "AABBAAA",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "AAAAABB",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "ABBAAAA",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The list contains 7-letter combinations with exactly 5 A's and 2 B's. The two B's are consecutive and shift rightwards by one position in each term. The next term is AAAAABB.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 42,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Directions",
+    "difficulty": "Easy",
+    "question": "Chand and Dhyan start from the same point. Chand walks 105 m North, then turns East and walks 55 m, then turns to his right and walks 75 m. At the same time, Dhyan walks 45 m South, then turns to his left and walks 55 m. Where is Chand now with respect to the position of Dhyan?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "135 m North",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "75 m North",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "75 m South",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "135 m South",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Chand ends at coordinates (55, \\\\$$\\\\$\\\\$$105 - 75) = (55$\\\\$\\\\$$\\$, 30). Dhyan ends at (55, -45).\nChand's position with respect to Dhyan is 30 - (-45) = 75 m North.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 43,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism",
+    "difficulty": "Medium",
+    "question": "In the question two statements are given, followed by two conclusions, I and II. You have to consider the statements to be true even if it seems to be at variance from commonly known facts. You have to decide which of the given conclusions, if any, follows from the given statements.\n\nStatement I: Some burgers are fast foods\nStatement II: Some sandwiches are burgers\n\nConclusion I: No fast foods are sandwiches\nConclusion II: Some fast foods are burgers",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Only conclusion I follows",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Only conclusion II follows",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Both conclusions I and II follow",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Neither conclusion I nor conclusion II follows",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Conclusion I cannot be verified definitively. Conclusion II (Some fast foods are burgers) is a direct converse of Statement I (Some burgers are fast foods) and is true. Thus, only conclusion II follows.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 44,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Venn Diagram",
+    "difficulty": "Medium",
+    "question": "In the following figure, rectangle represents Opticians, circle represents Art critics, triangle represents Riders and square represents Boxers. Which set of letters represents Art critics who are not Riders?",
+    "questionImage": "ssc_chsl_tier1_paper7_q44.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "BLEF",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "IJ",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "CHDG",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "EDGJ",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Art critics (circle) who are not Riders (triangle) are represented by the region of the circle that does not overlap with the triangle: B, L, E, F. Thus, 'BLEF'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 45,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Letter Series",
+    "difficulty": "Easy",
+    "question": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series.\n\nCPI, AME, YJA, WGW, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "UCT",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "VDT",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "VCS",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "UDS",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The pattern followed is:\n1st letter: C(-2)->A(-2)->Y(-2)->W(-2)->U\n2nd letter: P(-3)->M(-3)->J(-3)->G(-3)->D\n3rd letter: I(-4)->E(-4)->A(-4)->W(-4)->S\nMissing term is 'UDS'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 46,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n\n44, 40, 36, ?, 28, 24",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$23\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$24\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$29\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$25\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Subtract 4 (-4) from each term: \\\\$$\\\\$\\\\$$44 - 4 = 40$\\\\$\\\\$$$, \\\\$$\\\\$\\\\$$40 - 4 = 36$\\\\$\\\\$$$, \\\\$$\\\\$\\\\$$36 - 4 = 32$\\\\$\\\\$$$, \\\\$$\\\\$\\\\$$32 - 4 = 28$\\\\$\\\\$$$, \\\\$$\\\\$\\\\$$28 - 4 = 24.$$$$\\\\$",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 47,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Number Classification",
+    "difficulty": "Medium",
+    "question": "Select the odd one out from the given alternatives.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "(8, 23, 15)",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "(12, 35, 23)",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "(15, 44, 31)",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "(17, 50, 33)",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The relationship format is (x, 3x - 1, 2x - 1). For option C: \\\\$$\\\\$\\\\$$2 * 15 - 1 = 29$\\\\$\\\\$$\\\\$ (not 31), making it the odd one.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 48,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Mirror Image",
+    "difficulty": "Medium",
+    "question": "If a mirror is placed on the line MN, then which of the answer figures is the right image of the given figure?",
+    "questionImage": "ssc_chsl_tier1_paper7_q48.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Figure A",
+        "image": "ssc_chsl_tier1_paper7_q48_a.png"
+      },
+      {
+        "id": "B",
+        "text": "Figure B",
+        "image": "ssc_chsl_tier1_paper7_q48_b.png"
+      },
+      {
+        "id": "C",
+        "text": "Figure C",
+        "image": "ssc_chsl_tier1_paper7_q48_c.png"
+      },
+      {
+        "id": "D",
+        "text": "Figure D",
+        "image": "ssc_chsl_tier1_paper7_q48_d.png"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A vertical mirror reverses left and right. The diagonal line originating from top right shifts to top left, and the rhombus at top left shifts to top right. This matches Figure C.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 49,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Cube Fold",
+    "difficulty": "Medium",
+    "question": "Which of the following cube in the answer figure cannot be made based on the unfolded cube in the question figure?",
+    "questionImage": "ssc_chsl_tier1_paper7_q49.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "Figure A",
+        "image": "ssc_chsl_tier1_paper7_q49_a.png"
+      },
+      {
+        "id": "B",
+        "text": "Figure B",
+        "image": "ssc_chsl_tier1_paper7_q49_b.png"
+      },
+      {
+        "id": "C",
+        "text": "Figure C",
+        "image": "ssc_chsl_tier1_paper7_q49_c.png"
+      },
+      {
+        "id": "D",
+        "text": "Figure D",
+        "image": "ssc_chsl_tier1_paper7_q49_d.png"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In the unfolded cube: square with circle is opposite to square with X; square with dot is opposite to square with plus (+). Therefore, dot and plus cannot be adjacent. In Cube B, dot and plus are adjacent, which is impossible.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 50,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "Reasoning Ability",
+    "topic": "Matrix Coding",
+    "difficulty": "Medium",
+    "question": "Identify the set of numbers representing the word 'SACK' from the given matrices.",
+    "questionImage": "ssc_chsl_tier1_paper7_q50.png",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$$$\\\\$\\\\$$97,12,21,42$\\\\$\\\\$$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$$$\\\\$\\\\$$42,67,10,55$\\\\$\\\\$$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$$$\\\\$\\\\$$30,55,42,68$\\\\$\\\\$$$\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$$$\\\\$\\\\$$12,77,21,68$\\\\$\\\\$$$\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Checking option A: 97 = S, 12 = A, 21 = C, 42 = K. So \\\\$$\\\\$\\\\$$97,12,21,42$\\\\$\\\\$$\\\\$ represents 'SACK'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 51,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Error Spotting",
+    "difficulty": "Medium",
+    "question": "In the following question, some part of the sentence may have errors. Find out which part of the sentence has an error and select the appropriate option. If a sentence is free from error, select 'No Error'.\n\nExcessive use of pesticides (a)/ and contamination of soil (b)/ have negatively effected soil output. (c)/ No error (d)",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "a",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "b",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "c",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "d",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The word 'effected' (noun/verb meaning to bring about) should be replaced with 'affected' (verb meaning to influence).",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 52,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Error Spotting",
+    "difficulty": "Medium",
+    "question": "In the following question, some part of the sentence may have errors. Find out which part of the sentence has an error and select the appropriate option. If a sentence is free from error, select 'No Error'.\n\nThe truth is that when people seeing you zoned into your work and (a)/ in harmony with yourself, (b)/ they come to distract you. (c)/ No error (d)",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "a",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "b",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "c",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "d",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "'when people seeing you' is grammatically incorrect. It should be corrected to 'when people see you'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 53,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "Select the correct alternative out of the four and indicate it by selecting the appropriate option.\n\nThis is Hrithik Roshan’s autograph, ______?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "hasn’t it",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "hasn’t he",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "isn’t he",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "isn’t it",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The statement starts with 'This is', so the corresponding question tag is 'isn't it?'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 54,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "question": "Select the correct alternative out of the four and indicate it by selecting the appropriate option.\n\nThe many ______ of Dalhousie have made it popular among tourists.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "signs",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "attractions",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "entertainment",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "disadvantages",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'attractions' is the most appropriate word that fits the context of tourist popularity.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 55,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the one which best expresses the meaning of the given word.\n\nRepugnance",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Esteem",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Respect",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Aversion",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Sympathy",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "'Repugnance' means intense disgust or hatred. Its synonym is 'Aversion'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 56,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the one which best expresses the meaning of the given word.\n\nReminisce",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Remember",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Discover",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Forget",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Hang",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "'Reminisce' means to indulge in enjoyable recollection of past events. Its synonym is 'Remember'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 57,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "question": "Select the one which is opposite in meaning of the given word.\n\nVanguard",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Forefront",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Follower",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Leader",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Pioneer",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'Vanguard' refers to a group of people leading the way. Its opposite is 'Follower'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 58,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "question": "Select the one which is opposite in meaning of the given word.\n\nEffervescent",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Bouncy",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Lively",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Stale",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Resilient",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "'Effervescent' means enthusiastic, lively, and bubbly. Its opposite is 'Stale'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 59,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Jumbled Sentences",
+    "difficulty": "Medium",
+    "question": "Rearrange the parts of the sentence in correct order.\n\nClimatic information can\nP : be obtained through an\nQ : in tree growth\nR : understanding of changes",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "PQR",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "RPQ",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "PRQ",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QRP",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The correct sequence is P-R-Q: 'Climatic information can be obtained through an understanding of changes in tree growth.'",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 60,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Active and Passive Voice",
+    "difficulty": "Easy",
+    "question": "Select the correct passive form of the given sentence.\n\nThe fans invited the cricketer.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "The cricketer was invited by the fans.",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "The cricketer received an invitation by the fans.",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "The cricketer is invited by the fans.",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "The cricketer was invite by the fans.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The active sentence is in simple past tense. Its passive form is: 'The cricketer was invited by the fans.'",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 61,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Direct and Indirect Speech",
+    "difficulty": "Medium",
+    "question": "Select the correct indirect form of the given sentence.\n\n“My hour has come.” thought the king.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "The king thought that his hour had came.",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "His hour had come thought the king.",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "The king thought that his hour had come.",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "The king wondered if his hour has come.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The reporting clause is placed first, and the direct speech tense 'has come' changes to past perfect 'had come'. Thus, 'The king thought that his hour had come.'",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 62,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Spelling Test",
+    "difficulty": "Easy",
+    "question": "Select the correctly spelt word.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Ceiling",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Cieling",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Ceeling",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Crileing",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The correct spelling is 'Ceiling'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 63,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Cloze Test",
+    "difficulty": "Medium",
+    "question": "Instructions [\\$$$$$(63 - 67$\\\\$\\\\$$\\$\\\\$ ]\nIn the following passage, some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives.\n\nStarting late-2014, scientists of the National Aeronautics and Space Administration (NASA) working _______ satellite data tracking the rift found that the defect in the Larsen C was growing _________. By 2016 the crack became 70 miles long and 300 feet ________. By January 2017 it measured 109 miles in length and 1,500 metres in breadth. On July 12, it broke. The broken shelf, now __________ official iceberg, was massive, indeed the ____________-ever such iceberg, weighing 1.1 trillion tons and measuring 2,200 square miles.\n\nAdministration (NASA) working _______ satellite data tracking",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "besides",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "along",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "by",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "with",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "'working with satellite data' is grammatically correct in this context.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 64,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Cloze Test",
+    "difficulty": "Medium",
+    "question": "Instructions [\\$$$$$(63 - 67$\\\\$\\\\$$\\$\\\\$ ]\nIn the following passage, some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives.\n\nStarting late-2014, scientists of the National Aeronautics and Space Administration (NASA) working _______ satellite data tracking the rift found that the defect in the Larsen C was growing _________. By 2016 the crack became 70 miles long and 300 feet ________. By January 2017 it measured 109 miles in length and 1,500 metres in breadth. On July 12, it broke. The broken shelf, now __________ official iceberg, was massive, indeed the ____________-ever such iceberg, weighing 1.1 trillion tons and measuring 2,200 square miles.\n\nwas growing _________.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "steadily",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "steady",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "instead",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "instead of",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The adverb 'steadily' is correct to modify the verb phrase 'was growing'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 65,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Cloze Test",
+    "difficulty": "Medium",
+    "question": "Instructions [\\$$$$$(63 - 67$\\\\$\\\\$$\\$\\\\$ ]\nIn the following passage, some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives.\n\nStarting late-2014, scientists of the National Aeronautics and Space Administration (NASA) working _______ satellite data tracking the rift found that the defect in the Larsen C was growing _________. By 2016 the crack became 70 miles long and 300 feet ________. By January 2017 it measured 109 miles in length and 1,500 metres in breadth. On July 12, it broke. The broken shelf, now __________ official iceberg, was massive, indeed the ____________-ever such iceberg, weighing 1.1 trillion tons and measuring 2,200 square miles.\n\nand 300 feet ________.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "width",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "length",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "breadth",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "wide",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The adjective 'wide' correctly describes the dimension after '300 feet'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 66,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Cloze Test",
+    "difficulty": "Medium",
+    "question": "Instructions [\\$$$$$(63 - 67$\\\\$\\\\$$\\$\\\\$ ]\nIn the following passage, some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives.\n\nStarting late-2014, scientists of the National Aeronautics and Space Administration (NASA) working _______ satellite data tracking the rift found that the defect in the Larsen C was growing _________. By 2016 the crack became 70 miles long and 300 feet ________. By January 2017 it measured 109 miles in length and 1,500 metres in breadth. On July 12, it broke. The broken shelf, now __________ official iceberg, was massive, indeed the ____________-ever such iceberg, weighing 1.1 trillion tons and measuring 2,200 square miles.\n\nshelf, now __________ official iceberg",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "a",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "an",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "the",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "once",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The word 'official' starts with a vowel sound, so the indefinite article 'an' is appropriate.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 67,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Cloze Test",
+    "difficulty": "Medium",
+    "question": "Instructions [\\$$$$$(63 - 67$\\\\$\\\\$$\\$\\\\$ ]\nIn the following passage, some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives.\n\nStarting late-2014, scientists of the National Aeronautics and Space Administration (NASA) working _______ satellite data tracking the rift found that the defect in the Larsen C was growing _________. By 2016 the crack became 70 miles long and 300 feet ________. By January 2017 it measured 109 miles in length and 1,500 metres in breadth. On July 12, it broke. The broken shelf, now __________ official iceberg, was massive, indeed the ____________-ever such iceberg, weighing 1.1 trillion tons and measuring 2,200 square miles.\n\nindeed the ____________-ever such iceberg",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "big",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "bigger",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "biggest",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "the big",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The superlative adjective 'biggest' is correct in the phrase 'biggest-ever'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 68,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Idioms and Phrases",
+    "difficulty": "Easy",
+    "question": "Select the alternative which best expresses the meaning of the idiom/phrase.\n\nCut corners",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Remove the sharp edges now if you don’t want to get hurt later.",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "One has to sacrifice to achieve one's goals.",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Even a coward when cornered musters strength to fight back.",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Do something perfunctorily so as to save time or money.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "'Cut corners' means to do something in a fast and cheap way, sacrificing quality.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 69,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Idioms and Phrases",
+    "difficulty": "Easy",
+    "question": "Select the alternative which best expresses the meaning of the idiom/phrase.\n\nThe tail is wagging the dog",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "A situation where a small good thing makes everyone happy.",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "The less important or subsidiary factor, person, or thing dominates a situation.",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "A person who is always happy to meet you.",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Even smaller tasks become important if the whole project is to succeed.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "This idiom refers to a situation where a minor, less important entity controls or dominates a major one.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 70,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "difficulty": "Easy",
+    "question": "Select the alternative which is the best substitute of the words/sentence.\n\nThe state or quality of being holy, sacred, or saintly",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Base",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Sanctity",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Vile",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Heinous",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'Sanctity' is the state of being holy or sacred.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 71,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "difficulty": "Easy",
+    "question": "Select the alternative which is the best substitute of the words/sentence.\n\nRelating to the study of the nature of god and religious belief",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Scepticism",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Atheism",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Impiety",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Theological",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "'Theological' relates to the study of theology, which is the study of the nature of God and religious beliefs.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 72,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "Select the alternative which will improve the bracketed part of the sentence. In case no improvement is needed, select \"no improvement\".\n\nBy the time we set out, the sun (sit) pretty in the blue sky.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "was sitting",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "had sitting",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "was sit",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "no improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Past continuous 'was sitting' is appropriate to denote the background activity that was ongoing when the main event ('we set out') took place.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 73,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Sentence Improvement",
+    "difficulty": "Easy",
+    "question": "Select the alternative which will improve the bracketed part of the sentence. In case no improvement is needed, select \"no improvement\".\n\nThe greeting card (also reducing) the need to sit down and write loving messages to our dear ones.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "has also reduce",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "had also reduce",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "has also reduced",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "no improvement",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "'has also reduced' (present perfect) is grammatically correct and fits the singular subject 'The greeting card'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 74,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Jumbled Sentences",
+    "difficulty": "Medium",
+    "question": "The question below consists of a set of labelled sentences. Out of the four options given, select the most logical order of the sentences to form a coherent paragraph.\n\nIn the entire\nA : process of discoveries\nB : and development, ethics\nC : was exiled",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "CBA",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "ABC",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "CAB",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "BCA",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The logical ordering of parts is A-B-C: 'In the entire process of discoveries and development, ethics was exiled.'",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 75,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "English Language",
+    "topic": "Spelling Test",
+    "difficulty": "Easy",
+    "question": "Select the correctly spelt word.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "revarberate",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "reverberate",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "reverberete",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "revarberete",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The correct spelling is 'reverberate'.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 76,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Economics",
+    "difficulty": "Easy",
+    "question": "For an inferior good demand falls when _________.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Piece rise",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Price falls",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Income rise",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Income falls",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Inferior goods are those whose demand decreases as consumer income increases. Thus, demand falls when income rises.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 77,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Geography",
+    "difficulty": "Easy",
+    "question": "Which of the following is NOT a Nuclear Power Centre?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Narora",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Kakrapara",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Chamera",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Kota",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Chamera is a hydroelectric power plant situated in Himachal Pradesh, not a nuclear power centre.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 78,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "History",
+    "difficulty": "Medium",
+    "question": "The 'noble tradition' was related to which of the following the dynasties?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Pal",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Pratihara",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rashtrakuta",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Sen",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The 'noble tradition' or 'Kulinism' was a social reform tradition associated with the Sena dynasty of Bengal, particularly introduced by Vallal Sen.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 79,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Medieval History",
+    "difficulty": "Medium",
+    "question": "Alauddin Khilji's first military operation was against which of the following?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Gujarat",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Ranthambore",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Devagiri",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Chittaur",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "After ascending the throne, Alauddin Khilji's first major military expedition was against Ranthambore (1301).",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 80,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Geography",
+    "difficulty": "Easy",
+    "question": "Which port is situated on the southern tip of the Suez Canal?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Port Suez",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Port Said",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Ismailia",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Port Ibrahim",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Port Suez is located at the southern tip of the canal, while Port Said is at the northern tip on the Mediterranean Sea.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 81,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Geography",
+    "difficulty": "Easy",
+    "question": "The Machkund project is a joint project of which two states?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "West Bengal and Odisha",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "West Bengal and Bihar",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Odisha and Andhra Pradesh",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Karnataka and Andhra Pradesh",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Machkund Hydroelectric Project is a collaborative project between the governments of Odisha and Andhra Pradesh.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 82,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Indian Philosophy",
+    "difficulty": "Easy",
+    "question": "Who was the exponent of Yog Darshana?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Kapil",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Gautam",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Patanjali",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Jamini",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Sage Patanjali is the exponent of the Yoga school (Yog Darshana) of Hindu philosophy.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 83,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "National Affairs",
+    "difficulty": "Easy",
+    "question": "At which of the following places the 5th Global Conference on Cyber Space (GCCS) was held on November \\$$$$$(23-24$\\\\$\\\\$$\\$\\$, 2017?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "London",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "New Delhi",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Sanya",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Tokyo",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The 5th Global Conference on Cyber Space (GCCS) was hosted by India in New Delhi in November 2017.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 84,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Awards",
+    "difficulty": "Medium",
+    "question": "Who among the following was honoured with the IAAF male Athlete of year Award for 2017 at a award ceremony in Monaco in November 2017?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Mutaz Essa Barshim",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Usain Bolt",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Mo Farah",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Wayde van Niekerk",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Mutaz Essa Barshim, a Qatari high jumper, was named the IAAF Male Athlete of the Year in 2017.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 85,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Sports",
+    "difficulty": "Easy",
+    "question": "What is the national sport of Pakistan?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Cricket",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Football",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Hockey",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Table Tennis",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Field hockey is the national sport of Pakistan.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 86,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Chemistry",
+    "difficulty": "Easy",
+    "question": "What is the purpose of adding Gypsum to the cement?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "For lubrication",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "To slow down its rate of setting",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "To increase its rate of setting",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "To make it strong",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Gypsum is added to cement clinker during grinding to retard the setting time of cement.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 87,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Nuclear Physics",
+    "difficulty": "Easy",
+    "question": "Which of the following has highest penetration power?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "α- radiations",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "β- radiations",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "γ- radiations",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "All have same penetration power.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Gamma (γ) radiations have the highest penetrating power among alpha, beta, and gamma radiations because they are uncharged high-frequency electromagnetic waves.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 88,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Polity",
+    "difficulty": "Easy",
+    "question": "Which of the following organ of the government refers to a smaller group of people who are responsible for implementing laws and running the government?\nI. The Judiciary\nII. The Executives\nIII. The Legislature",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Only I",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Only II",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Only III",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No option is correct.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Executive branch (II) is responsible for executing and implementing laws passed by the legislature.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 89,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "World History",
+    "difficulty": "Easy",
+    "question": "In which of the following countries fascism was originated?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Italy",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Japan",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "France",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Russia",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Fascism originated in Italy during World War I, popularized by Benito Mussolini.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 90,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Biology",
+    "difficulty": "Medium",
+    "question": "Along the path of the vas deferens which glands add their secretions in the sperms?\nI. Prostate\nII. Seminal vesicles\nIII. Scrotum",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Only I and III",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Only I and II",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Only II and III",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "All I, II and III",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The prostate gland and seminal vesicles secrete fluids that nourish sperm and constitute major parts of semen. The scrotum is simply a sac containing the testes.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 91,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Biology",
+    "difficulty": "Easy",
+    "question": "Which among the following constituents of xylem is/are tubular structure(s)?\nI. Tracheids\nII. Vessels\nIII. Xylem fibres",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Only I",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Only II",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Only I and II",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "All I, II and III",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Tracheids (I) and Vessels (II) are tubular structures in xylem that help in conducting water. Xylem fibres are supportive structures.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 92,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Social Welfare Schemes",
+    "difficulty": "Easy",
+    "question": "Indian Government is hopeful of bringing at least one crore subscribers by March 2018 under the Atal Pension Yojana (APY). What is the age limit for APY?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "21 to 60 years",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "18 to 40 years",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "18 to 45 years",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "21 to 70 years",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Atal Pension Yojana is open to all saving bank account holders in the age group of 18 to 40 years.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 93,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Science and Technology",
+    "difficulty": "Hard",
+    "question": "What is the duration of the world’s shortest X-ray laser has been successfully created by the scientists?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "39 nanoseconds",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "43 attoseconds",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "15 picoseconds",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "57 microseconds",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "According to the test key, 15 picoseconds is selected.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 94,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Government Initiatives",
+    "difficulty": "Medium",
+    "question": "In April 2017, on the birth anniversary of Dr. B. R. Ambedkar which body announced the winners of Lucky Draw Schemes like ‘Lucky Grahak Yojana’ and ‘Digi-Dhan Vyapar Yojana’?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Reserve Bank of India",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "State Bank of India",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "National Payments Corporation of India",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No option is correct.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The National Payments Corporation of India (NPCI) declared the winners of these lucky draw schemes aimed at promoting digital transactions.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 95,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "National Events",
+    "difficulty": "Medium",
+    "question": "Where was the 7th edition of Rashtriya Sanskriti Mahotsava held from 14 January to 20 January, 2018?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "New Delhi",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Bengaluru",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Jaipur",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Kanpur",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The 7th edition of Rashtriya Sanskriti Mahotsav under Ek Bharat Shreshtha Bharat was held in Bengaluru, Karnataka.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 96,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Physics",
+    "difficulty": "Easy",
+    "question": "Find the potential energy gained by a body of mass 60 kg, if it is raised by 12 m. (use g = 10m/s^2)",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "7200Joules",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$7205Joules\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$7198Joules\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$7202Joules\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Potential Energy (PE) = m * g * h = 60 kg * 10 m/s^$$\\\\$\\\\$$2 * 12$\\\\$\\\\$\\$\\\\$ m = 7200 Joules.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 97,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Physics",
+    "difficulty": "Easy",
+    "question": "Light is a ______________ wave.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "longitudinal",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "elastic",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "transverse",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "mechanical",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Light is an electromagnetic wave. Electromagnetic waves are transverse waves.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 98,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Ecology",
+    "difficulty": "Easy",
+    "question": "Terrestrial life-forms require ____________ water for life processes.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "fresh",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "saline",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "salt",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "sour",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Terrestrial organisms depend on fresh water to support their life processes, as high salt levels in saline water cause cellular dehydration.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 99,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Sports",
+    "difficulty": "Medium",
+    "question": "Which of the statements given below are correct?\n\nA) In 2017, Virat Kohli captained the IPL team Rising Pune Supergiant.\nB) In 2017 Pro Kabaddi League, Surjeet Singh played for Bengal Warriors.\nC) United Kingdom hosted the Table Tennis 2017 ITTF Women's World Cup.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Only B",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Both A and C",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "A, B and C",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No option is correct.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Statement A is incorrect (Steve Smith captained RPS in 2017, Virat Kohli was captain of RCB). Statement C is incorrect (Canada hosted the 2017 ITTF Women's World Cup). Statement B is correct.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  },
+  {
+    "id": 100,
+    "exam": "SSC CHSL",
+    "year": 2018,
+    "shift": "Morning Shift",
+    "subject": "General Awareness",
+    "topic": "Web Technologies",
+    "difficulty": "Easy",
+    "question": "______________ among the following is not a type of JavaScript.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "text/JavaScript",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "text/ecmascript",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "text/vbscript",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "JavaScript /vbscript",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "According to the test key, Option D is marked as the correct answer.",
+    "marks": 2,
+    "negativeMarks": 0.5
+  }
+]

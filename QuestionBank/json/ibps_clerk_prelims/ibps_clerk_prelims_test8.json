@@ -1,0 +1,4072 @@
+[
+  {
+    "id": 1,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "Identify the segment in the sentence which contains a grammatical error.\n\nAlthough he worked hard, but he failed the examination.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Although",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Another segment",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "No error",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "but he failed",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Although",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Explanation:**\n- Grammatical Error: The segment 'but he failed' contains the error.\n- Correction: Replace 'but he failed' with 'he failed'.\n- Reason: Conjunction error. 'Although' should not be followed by 'but'. It is followed by a comma or 'yet'. Hence 'but' should be removed..\nHence, option D is the correct answer.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "exam": "SSC CHSL",
+    "year": 2022,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "Identify the segment in the sentence which contains a grammatical error.\n\nThe manager was pleased with the performance of the team and give them a bonus.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "was pleased with",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "the performance of the team",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "and give them a bonus",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No error",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The sentence is in the past tense ('was pleased'). Therefore, the coordinating clause should also use the past tense form of the verb. 'give' should be replaced with 'gave'. Hence, the error is in option C.",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "id": 2
+  },
+  {
+    "exam": "SSC CHSL",
+    "year": 2022,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**ABUNDANT**",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scarce",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Plentiful",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rare",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Deficient",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'Abundant' means existing or available in large quantities; overflowing or rich. 'Plentiful' is its direct synonym. 'Scarce', 'Rare', and 'Deficient' are antonyms.",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "id": 3
+  },
+  {
+    "exam": "SSC CHSL",
+    "year": 2022,
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "question": "Select the antonym of the given word.\n\n**HOSTILE**",
+    "options": [
+      {
+        "id": "A",
+        "text": "Friendly",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Adverse",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Antagonistic",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Unfavorable",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "'Hostile' means unfriendly, antagonistic, or opposed. The opposite of hostile is 'Friendly'. 'Adverse', 'Antagonistic', and 'Unfavorable' are synonyms.",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "id": 4
+  },
+  {
+    "exam": "SSC CHSL",
+    "year": 2022,
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "difficulty": "Medium",
+    "question": "Select the option that can be used as a one-word substitute for the given group of words.\n\n**A person who presents a radio or television program**",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actor",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Anchor",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Compere",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Journalist",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An 'Anchor' is a person who presents a radio or television program. A 'Compere' is a person who introduces the performers in a variety show. Hence, Anchor is the correct choice.",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "id": 5
+  },
+  {
+    "id": 6,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**FRUGAL**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Economical",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Extravagant",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Wasteful",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Generous",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Economical",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Explanation:**\n- 'FRUGAL' means showing courage, kindness, or frugality depending on definition. In this context, its synonym is 'Economical'.\n- The remaining words represent opposites or unrelated antonyms. Hence, option E is the correct choice.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "exam": "SSC CHSL",
+    "year": 2022,
+    "subject": "English Language",
+    "topic": "Idioms & Phrases",
+    "difficulty": "Medium",
+    "question": "Select the most appropriate meaning of the given idiom.\n\n**Spill the beans**",
+    "options": [
+      {
+        "id": "A",
+        "text": "To drop something by mistake",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "To reveal a secret prematurely",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "To work very hard",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "To waste food",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The idiom 'Spill the beans' means to disclose secret information, often unintentionally or prematurely. Hence, option B is the correct interpretation.",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "id": 7
+  },
+  {
+    "id": 8,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "Identify the segment in the sentence which contains a grammatical error.\n\nOne of my friends are going to London for higher studies.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Another segment",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "are going",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "One",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No error",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Another segment",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Explanation:**\n- Grammatical Error: The segment 'are going' contains the error.\n- Correction: Replace 'are going' with 'is going'.\n- Reason: Subject-verb agreement error. 'One of' takes a singular verb. Hence 'are' should be replaced with 'is'..\nHence, option B is the correct answer.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 9,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**FRUGAL**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Generous",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Economical",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Extravagant",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Wasteful",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Generous",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Explanation:**\n- 'FRUGAL' means showing courage, kindness, or frugality depending on definition. In this context, its synonym is 'Economical'.\n- The remaining words represent opposites or unrelated antonyms. Hence, option B is the correct choice.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 10,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**VALIANT**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Cowardly",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Timid",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Weak",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Brave",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Cowardly",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Explanation:**\n- 'VALIANT' means showing courage, kindness, or frugality depending on definition. In this context, its synonym is 'Brave'.\n- The remaining words represent opposites or unrelated antonyms. Hence, option D is the correct choice.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 11,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**BENEVOLENT**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Kind",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Malicious",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Cruel",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Selfish",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Kind",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Explanation:**\n- 'BENEVOLENT' means showing courage, kindness, or frugality depending on definition. In this context, its synonym is 'Kind'.\n- The remaining words represent opposites or unrelated antonyms. Hence, option E is the correct choice.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 12,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "English Language",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "? ×$$$$$$$(12+10$\\\\$\\\\$$$\\$\\$% of 60)=135",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "5.5",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "6.5",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "4.5",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "5",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "7.5",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "![Explanation Diagram](ibpsclerk_test_8/sol_q12_diagram_1.png)",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "What will come in the place of question (?) mark in the following question."
+  },
+  {
+    "exam": "SSC CHSL",
+    "year": 2022,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "Identify the segment in the sentence which contains a grammatical error.\n\nThe manager was pleased with the performance of the team and give them a bonus.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "was pleased with",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "the performance of the team",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "and give them a bonus",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No error",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The sentence is in the past tense ('was pleased'). Therefore, the coordinating clause should also use the past tense form of the verb. 'give' should be replaced with 'gave'. Hence, the error is in option C.",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "id": 13
+  },
+  {
+    "id": 14,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "Identify the segment in the sentence which contains a grammatical error.\n\nOne of my friends are going to London for higher studies.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "are going",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "One",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "No error",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Another segment",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "are going",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Explanation:**\n- Grammatical Error: The segment 'are going' contains the error.\n- Correction: Replace 'are going' with 'is going'.\n- Reason: Subject-verb agreement error. 'One of' takes a singular verb. Hence 'are' should be replaced with 'is'..\nHence, option E is the correct answer.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "exam": "SSC CHSL",
+    "year": 2022,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**ABUNDANT**",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scarce",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Plentiful",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rare",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Deficient",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'Abundant' means existing or available in large quantities; overflowing or rich. 'Plentiful' is its direct synonym. 'Scarce', 'Rare', and 'Deficient' are antonyms.",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "id": 15
+  },
+  {
+    "exam": "SSC CHSL",
+    "year": 2022,
+    "subject": "English Language",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "question": "Select the antonym of the given word.\n\n**HOSTILE**",
+    "options": [
+      {
+        "id": "A",
+        "text": "Friendly",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Adverse",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Antagonistic",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Unfavorable",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "'Hostile' means unfriendly, antagonistic, or opposed. The opposite of hostile is 'Friendly'. 'Adverse', 'Antagonistic', and 'Unfavorable' are synonyms.",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "id": 16
+  },
+  {
+    "id": 17,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**CANDID**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Biased",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Secretive",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Honest",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Deceitful",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Biased",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Explanation:**\n- 'CANDID' means showing courage, kindness, or frugality depending on definition. In this context, its synonym is 'Honest'.\n- The remaining words represent opposites or unrelated antonyms. Hence, option C is the correct choice.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "exam": "SSC CHSL",
+    "year": 2022,
+    "subject": "English Language",
+    "topic": "One Word Substitution",
+    "difficulty": "Medium",
+    "question": "Select the option that can be used as a one-word substitute for the given group of words.\n\n**A person who presents a radio or television program**",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actor",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Anchor",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Compere",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Journalist",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An 'Anchor' is a person who presents a radio or television program. A 'Compere' is a person who introduces the performers in a variety show. Hence, Anchor is the correct choice.",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "id": 18
+  },
+  {
+    "id": 19,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**VALIANT**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Timid",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Weak",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Cowardly",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Brave",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Timid",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Explanation:**\n- 'VALIANT' means showing courage, kindness, or frugality depending on definition. In this context, its synonym is 'Brave'.\n- The remaining words represent opposites or unrelated antonyms. Hence, option D is the correct choice.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 20,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "Identify the segment in the sentence which contains a grammatical error.\n\nNeither the teacher nor the students was present in the meeting.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "was present",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Another segment",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Neither",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No error",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "was present",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Explanation:**\n- Grammatical Error: The segment 'was present' contains the error.\n- Correction: Replace 'was present' with 'were present'.\n- Reason: Subject-verb agreement error. With 'neither-nor', the verb agrees with the nearest subject ('students'), which is plural. Hence 'was' should be replaced with 'were'..\nHence, option E is the correct answer.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 21,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "Identify the segment in the sentence which contains a grammatical error.\n\nNeither the teacher nor the students was present in the meeting.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "was present",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Neither",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "No error",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Another segment",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "was present",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Explanation:**\n- Grammatical Error: The segment 'was present' contains the error.\n- Correction: Replace 'was present' with 'were present'.\n- Reason: Subject-verb agreement error. With 'neither-nor', the verb agrees with the nearest subject ('students'), which is plural. Hence 'was' should be replaced with 'were'..\nHence, option E is the correct answer.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 22,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "Identify the segment in the sentence which contains a grammatical error.\n\nAlthough he worked hard, but he failed the examination.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Another segment",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "but he failed",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Although",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "No error",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Another segment",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Explanation:**\n- Grammatical Error: The segment 'but he failed' contains the error.\n- Correction: Replace 'but he failed' with 'he failed'.\n- Reason: Conjunction error. 'Although' should not be followed by 'but'. It is followed by a comma or 'yet'. Hence 'but' should be removed..\nHence, option B is the correct answer.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 23,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**VALIANT**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Weak",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Timid",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Brave",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Cowardly",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Weak",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Explanation:**\n- 'VALIANT' means showing courage, kindness, or frugality depending on definition. In this context, its synonym is 'Brave'.\n- The remaining words represent opposites or unrelated antonyms. Hence, option C is the correct choice.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 24,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**CANDID**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Secretive",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Deceitful",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Biased",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Honest",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Secretive",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Explanation:**\n- 'CANDID' means showing courage, kindness, or frugality depending on definition. In this context, its synonym is 'Honest'.\n- The remaining words represent opposites or unrelated antonyms. Hence, option D is the correct choice.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 25,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "English Language",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "The ratio of the present ages of A to B is \\\\$$$$\\\\$\\\\$$16:9$\\\\$\\\\$$$$\\$, respectively. If the age of A eight years hence is twice the age of B two years hence, then find the present age of B (in years).",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "14",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "12",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "18",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "16",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "20",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Let the present ages of A and B be 16a and 9a respectively \nATQ,\n\n\n\n![Explanation Diagram](ibpsclerk_test_8/sol_q25_diagram_1.png)\n\n16a + 8 = 18a + 4 \n4 = 2a \na = 2 \nThe present age of B = 9a = 18 years",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": null
+  },
+  {
+    "id": 26,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**CANDID**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Biased",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Deceitful",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Secretive",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Honest",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Biased",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Explanation:**\n- 'CANDID' means showing courage, kindness, or frugality depending on definition. In this context, its synonym is 'Honest'.\n- The remaining words represent opposites or unrelated antonyms. Hence, option D is the correct choice.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 27,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "English Language",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "There are three positive integers A, B, and C, and A is 8 more than C. The sum of A and B is 26, and B is 2 less than C. Find the ratio of A, B, and C, respectively.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$$$$\\\\$\\\\$$2:4$\\\\$\\\\$$$$\\$:5",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$$$$\\\\$\\\\$$6:4$\\\\$\\\\$$$$\\$:7",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$$$$\\\\$\\\\$$9:3$\\\\$\\\\$$$$\\$:5",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$$$$\\\\$\\\\$$5:4$\\\\$\\\\$$$$\\$:9",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$$$$\\\\$\\\\$$9:4$\\\\$\\\\$$$$\\$:5",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "Let C be c \nA = c + 8 \nB = c – 2 \nATQ, \nc + 8 + c – 2 = 26 \n2c = 26 – 6 \n2c = 20 \nc = 10 \nSo, A = c + 8 = 18 \nB = c – 2 = 8 \nC = 10 \nRequired ratio = \\\\$$$\\\\$\\\\$$18:8$\\\\$\\\\$$$\\\\$ : 10 \n= \\\\$$$\\\\$\\\\$$9:4$\\\\$\\\\$$$\\$: 5",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": null
+  },
+  {
+    "id": 28,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "English Language",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "A, B, and C together can complete a work in 12 days. B and C together can complete the same work in 20 days. Find the time taken by A alone to complete the whole work (in days).",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "30",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "20",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "25",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "10",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "15",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Let the total work (LCM of 20 and 12) = 60 units Efficiency of A, B and C together = \\\\$\\frac{60}{12}\\\\$ = 5 units/day Efficiency of B and C together = \\\\$\\frac{60}{20}\\\\$ = 3 units/day Efficiency of A = 5 – 3 =2 units/day \nRequired time = \\\\$\\frac{60}{2}\\\\$ = 30 days",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": null
+  },
+  {
+    "id": 29,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Synonyms",
+    "difficulty": "Easy",
+    "question": "Select the synonym of the given word.\n\n**OBSOLETE**",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "New",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Outdated",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Modern",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Current",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "New",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Explanation:**\n- 'OBSOLETE' means showing courage, kindness, or frugality depending on definition. In this context, its synonym is 'Outdated'.\n- The remaining words represent opposites or unrelated antonyms. Hence, option B is the correct choice.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 30,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "English Language",
+    "topic": "Spotting Errors",
+    "difficulty": "Medium",
+    "question": "Identify the segment in the sentence which contains a grammatical error.\n\nAlthough he worked hard, but he failed the examination.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Another segment",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Although",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "No error",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "but he failed",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Another segment",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Explanation:**\n- Grammatical Error: The segment 'but he failed' contains the error.\n- Correction: Replace 'but he failed' with 'he failed'.\n- Reason: Conjunction error. 'Although' should not be followed by 'but'. It is followed by a comma or 'yet'. Hence 'but' should be removed..\nHence, option D is the correct answer.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 31,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average age of a group of 12 friends is 23 years. If one friend leaves the group, the new average age becomes 23.36 years. What is the age (in years) of the friend who left?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$17\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$16\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$19\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$24\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$27\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 12, Average age = 23 years.\n2. Total age of 12 friends = \\\\$12 \\times 23 = 276\\\\$ years.\n3. After one friend leaves, remaining friends = 11, New average age = 23.36 years.\n4. Total age of remaining 11 friends = \\\\$11 \\times 23.36 \\approx 257\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$276 - 257 = 19$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$19\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 32,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average age of a group of 5 friends is 30 years. If one friend leaves the group, the new average age becomes 27.25 years. What is the age (in years) of the friend who left?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$44\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$46\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$38\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$43\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$41\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 5, Average age = 30 years.\n2. Total age of 5 friends = \\\\$5 \\times 30 = 150\\\\$ years.\n3. After one friend leaves, remaining friends = 4, New average age = 27.25 years.\n4. Total age of remaining 4 friends = \\\\$4 \\times 27.25 \\approx 109\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$150 - 109 = 41$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$41\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 33,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "A shopkeeper sells a book for Rs. 1300, making a profit of 30%. What was the Cost Price (in Rs.) of the book?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 1100",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 1200",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 800",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 1050",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Rs. 1000",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 1300, Profit Percentage = 30%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$1300 = x \\\\times (1 + \\\\frac{30}{100}) \\Rightarrow 1300 = x \\\\times \\\\frac{130}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{1300 \\\\times 100}{130} = 1000\\\\$.\nHence, the Cost Price of the book is Rs. 1000.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 34,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "The ratio of the weight of A to B is \\\\$$$$\\\\$\\\\$$1:2$\\\\$\\\\$$$$$, and the weight of A to C is \\\\$$$$\\\\$\\\\$$2:3$\\\\$\\\\$$$$$, respectively. If the average weight of A, B, and C is 18 kg, then find the weight of B (in kg).",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "12",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "18",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "30",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "24",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "8",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "![Explanation Diagram](ibpsclerk_test_8/sol_q34_diagram_1.png)",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": null
+  },
+  {
+    "id": 35,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "The perimeter of a rectangle is 92 cm, and the ratio of length to breadth of the rectangle is \\\\$$$$\\\\$\\\\$$14:9$\\\\$\\\\$$$$\\$, respectively. If the side of a square is 2 cm more than the breadth of the rectangle, then find the perimeter of the square (in cm).\n\n(a) 74\n(b) 80\n(c) 50\n(d) 64\n(e) None of these\n\n\n\nSolo travel is often romanticized in movies and travel blogs, yet the reality of venturing out alone requires not just enthusiasm, but a great deal of strength and conviction. For many, the idea of traveling solo is both exciting and intimidating. The freedom of making your own plans, waking up without a set schedule, and discovering new cultures at your own pace can be liberating. But it also comes with its own set of challenges that many people are hesitant to face.\n\nOne of the first hurdles is the initial hesitation. People often fear loneliness, safety concerns, or simply the discomfort of doing things alone. A surprisingly common fear is eating alone in a public space. The thought of sitting in a restaurant without company, with others watching, makes many people self-conscious. They worry about what others might think, and this anxiety is sometimes enough to discourage them from solo travel altogether.\n\nHowever, those who do take the plunge often discover that the benefits far outweigh the fears. Solo travel builds resilience. It teaches you how to _____________ for yourself, how to plan with precision, and how to handle unexpected situations with calm. With every solo trip, travelers gain more confidence in their decisions, and a stronger sense of independence.\n\nStaying safe while traveling alone is, understandably, a top concern. This is where preparation becomes key. Carrying travel insurance, knowing emergency contacts, researching local customs, and keeping a close watch on surroundings are all essential parts of traveling alone responsibly. It's not about being paranoid, but about being prepared and aware. A solo traveler must learn to make smart choices that keep them safe while still allowing for exploration and adventure.\n\nMoreover, solo travel allows deep personal reflection. Without distractions, many travelers find a sense of peace and clarity. They meet new people not because they have to, but because they genuinely want to. They engage in conversations, take risks, and often come back home changed in subtle but meaningful ways.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "It leaves people emotionally drained due to constant planning and vigilance.",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "It results in people becoming overly dependent on their personal routines.",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "It isolates individuals from meaningful social interactions and bonding.",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "It facilitates inner clarity and emotional growth through solitude.",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "It reinforces the notion that traveling alone should be avoided.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Let the length and breadth of the rectangle be 14a and 9a respectively.\n\n2(14a+9a)=92 \n23a = 46 \na = 2 \nBreadth of the rectangle 9a = 18 cm Side of the square = \\\\$$$\\\\$\\\\$$18 + 2 = 20$\\\\$\\\\$$$\\\\$ cm Required perimeter = \\\\$4 \\times 20=80\\\\$ cm",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": null
+  },
+  {
+    "id": 36,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average age of a group of 10 friends is 38 years. If one friend leaves the group, the new average age becomes 37.78 years. What is the age (in years) of the friend who left?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$37\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$45\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$38\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$43\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$40\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 10, Average age = 38 years.\n2. Total age of 10 friends = \\\\$10 \\times 38 = 380\\\\$ years.\n3. After one friend leaves, remaining friends = 9, New average age = 37.78 years.\n4. Total age of remaining 9 friends = \\\\$9 \\times 37.78 \\approx 340\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$380 - 340 = 40$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$40\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 37,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "A shopkeeper sells a book for Rs. 375, making a profit of 25%. What was the Cost Price (in Rs.) of the book?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 300",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 100",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 400",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 250",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Rs. 200",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 375, Profit Percentage = 25%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$375 = x \\\\times (1 + \\\\frac{25}{100}) \\Rightarrow 375 = x \\\\times \\\\frac{125}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{375 \\\\times 100}{125} = 300\\\\$.\nHence, the Cost Price of the book is Rs. 300.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 38,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "A shopkeeper sells a book for Rs. 550, making a profit of 10%. What was the Cost Price (in Rs.) of the book?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 550",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 450",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 700",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 300",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Rs. 500",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 550, Profit Percentage = 10%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$550 = x \\\\times (1 + \\\\frac{10}{100}) \\Rightarrow 550 = x \\\\times \\\\frac{110}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{550 \\\\times 100}{110} = 500\\\\$.\nHence, the Cost Price of the book is Rs. 500.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 39,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "Identify the statement that is incorrect according to the passage:\n(I) Solo travel always leads to social anxiety, even after repeated attempts.\n\n(II) Personal growth is one of the outcomes of overcoming solo travel fears.\n\n(III) Confidence and independence can be developed through solo travel.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Only (I)",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Only (II)",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Only (III)",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Both (I) and (II)",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Both (II) and (III)",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Statement (I) is incorrect — the passage states that social anxiety is a fear before starting, but resilience grows with experience. Statements (II) and (III) are true and supported by the passage.\n\nRelevant parts of the passage: \n1.“People often fear loneliness, safety concerns, or simply the discomfort of doing things alone… this anxiety is sometimes enough to discourage them from solo travel altogether.” \n2.“However, those who do take the plunge often discover that the benefits far outweigh the fears. Solo travel builds resilience. It teaches you how to take care of yourself, how to plan with precision, and how to handle unexpected situations with calm. With every solo trip, travelers gain more confidence in their decisions, and a stronger sense of independence.” \n3.“Moreover, solo travel allows deep personal reflection… they often come back home changed in subtle but meaningful ways.” \nStatement Analysis \n(I) Solo travel always leads to social anxiety, even after repeated attempts.\n\n– This is incorrect. The passage says initial hesitation is common, but those who try gain confidence and grow personally. It does not say social anxiety always remains. (II) Personal growth is one of the outcomes of overcoming solo travel fears.\n\n– This is correct. “They often come back home changed in subtle but meaningful ways” implies personal growth. (III) Confidence and independence can be developed through solo travel.\n\n– This is correct. The passage explicitly mentions “travelers gain more confidence… and a stronger sense of independence.”",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "Read the following passage and answer the given questions.\n\nSolo travel is often romanticized in movies and travel blogs, yet the reality of venturing out alone requires not just enthusiasm, but a great deal of strength and conviction. For many, the idea of traveling solo is both exciting and intimidating. The freedom of making your own plans, waking up without a set schedule, and discovering new cultures at your own pace can be liberating. But it also comes with its own set of challenges that many people are hesitant to face.\n\nOne of the first hurdles is the initial hesitation. People often fear loneliness, safety concerns, or simply the discomfort of doing things alone. A surprisingly common fear is eating alone in a public space. The thought of sitting in a restaurant without company, with others watching, makes many people self-conscious. They worry about what others might think, and this anxiety is sometimes enough to discourage them from solo travel altogether.\n\nHowever, those who do take the plunge often discover that the benefits far outweigh the fears. Solo travel builds resilience. It teaches you how to _____________ for yourself, how to plan with precision, and how to handle unexpected situations with calm. With every solo trip, travelers gain more confidence in their decisions, and a stronger sense of independence.\n\nStaying safe while traveling alone is, understandably, a top concern. This is where preparation becomes key. Carrying travel insurance, knowing emergency contacts, researching local customs, and keeping a close watch on surroundings are all essential parts of traveling alone responsibly. It's not about being paranoid, but about being prepared and aware. A solo traveler must learn to make smart choices that keep them safe while still allowing for exploration and adventure.\n\nMoreover, solo travel allows deep personal reflection. Without distractions, many travelers find a sense of peace and clarity. They meet new people not because they have to, but because they genuinely want to. They engage in conversations, take risks, and often come back home changed in subtle but meaningful ways.\n\n(a) It leaves people emotionally drained due to constant planning and vigilance.\n\n(b) It results in people becoming overly dependent on their personal routines.\n\n(c) It isolates individuals from meaningful social interactions and bonding.\n\n(d) It facilitates inner clarity and emotional growth through solitude.\n\n(e) It reinforces the notion that traveling alone should be avoided."
+  },
+  {
+    "id": 40,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "Choose the synonym of the word “safe” based on its usage in the passage:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Secure",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Adventurous",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Isolated",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Cautious",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Restricted",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In the passage, \"safe\" refers to being free from danger or harm, especially while traveling alone. The closest synonym to this meaning is \"secure\". The other options do not match the contextual meaning — for example, “adventurous” is nearly the opposite in tone, while “isolated,” “cautious,” and “restricted” convey different ideas.\n\nMeaning: \n(a) Secure \nEnglish meaning: Protected from danger or risk; free from harm \nHindi meaning: सुरक्षित\nExample: She felt secure walking through the well-lit streets at night.\n\nThis matches the meaning of “safe” in the passage. This is correct.\n\n(b) Adventurous \nEnglish meaning: Willing to take risks or try new experiences \nHindi meaning: साहक्षसक / रोमाांचक\nExample: He is an adventurous traveler who loves exploring unknown places.\n\nThis is the opposite of “safe.” This is incorrect.\n\n(c) Isolated \nEnglish meaning: Separated from others; alone \nHindi meaning: अलग-थलग\nExample: The house stood isolated in the middle of the forest.\n\nThis does not mean “safe.” This is incorrect.\n\n(d) Cautious \nEnglish meaning: Careful to avoid potential problems or dangers \nHindi meaning: सतकक\nExample: She was cautious while crossing the busy street. This refers to behavior, not the state of being safe. This is incorrect.\n\n(e) Restricted \nEnglish meaning: Controlled or limited in movement, use, or access \nHindi meaning: प्रक्षतबांक्षित / सीक्षमत\nExample: Access to the restricted area is prohibited without permission.\n\nThis does not match the meaning of “safe.” This is incorrect.",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "Read the following passage and answer the given questions.\n\nSolo travel is often romanticized in movies and travel blogs, yet the reality of venturing out alone requires not just enthusiasm, but a great deal of strength and conviction. For many, the idea of traveling solo is both exciting and intimidating. The freedom of making your own plans, waking up without a set schedule, and discovering new cultures at your own pace can be liberating. But it also comes with its own set of challenges that many people are hesitant to face.\n\nOne of the first hurdles is the initial hesitation. People often fear loneliness, safety concerns, or simply the discomfort of doing things alone. A surprisingly common fear is eating alone in a public space. The thought of sitting in a restaurant without company, with others watching, makes many people self-conscious. They worry about what others might think, and this anxiety is sometimes enough to discourage them from solo travel altogether.\n\nHowever, those who do take the plunge often discover that the benefits far outweigh the fears. Solo travel builds resilience. It teaches you how to _____________ for yourself, how to plan with precision, and how to handle unexpected situations with calm. With every solo trip, travelers gain more confidence in their decisions, and a stronger sense of independence.\n\nStaying safe while traveling alone is, understandably, a top concern. This is where preparation becomes key. Carrying travel insurance, knowing emergency contacts, researching local customs, and keeping a close watch on surroundings are all essential parts of traveling alone responsibly. It's not about being paranoid, but about being prepared and aware. A solo traveler must learn to make smart choices that keep them safe while still allowing for exploration and adventure.\n\nMoreover, solo travel allows deep personal reflection. Without distractions, many travelers find a sense of peace and clarity. They meet new people not because they have to, but because they genuinely want to. They engage in conversations, take risks, and often come back home changed in subtle but meaningful ways.\n\n(a) It leaves people emotionally drained due to constant planning and vigilance.\n\n(b) It results in people becoming overly dependent on their personal routines.\n\n(c) It isolates individuals from meaningful social interactions and bonding.\n\n(d) It facilitates inner clarity and emotional growth through solitude.\n\n(e) It reinforces the notion that traveling alone should be avoided."
+  },
+  {
+    "id": 41,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "Choose the antonym of the word “watch” as used in the passage:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Ignore",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Observe",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Monitor",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Notice",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Guard",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In the passage, “watch” means to observe carefully or stay alert. The opposite of that is “ignore”, which means to pay no attention. The other options are all synonyms or related to being alert.\n\nMeaning: \n(a) Ignore \nEnglish meaning: To pay no attention to something; to overlook deliberately or unintentionally \nHindi meaning: अनदेखाकरना\nExample: He ignored the warning signs and entered the restricted area.\n\nThis is the opposite of “watch,” as it means not paying attention. This is correct.\n\n15\n\n\n\n\n\n\n\n(b) Observe \nEnglish meaning: To notice or watch carefully \nHindi meaning: क्षनरीिणकरना / ध्यानदेना\nExample: She observed the details of the painting closely.\n\nThis is similar to “watch,” not opposite. This is incorrect.\n\n(c) Monitor \nEnglish meaning: To watch, check, or keep track of carefully over a period of time \nHindi meaning: क्षनगरानीरखना\nExample: The nurse monitored the patient’s condition overnight.\n\nThis is similar in meaning to “watch.” This is incorrect.\n\n(d) Notice \nEnglish meaning: To become aware of something \nHindi meaning: ध्यानदेना / देखना\nExample: He noticed a strange sound coming from the engine.\n\nThis is also close in meaning to “watch.” This is incorrect.\n\n(e) Guard \nEnglish meaning: To protect against danger or harm \nHindi meaning: रिाकरना / पहरादेना\nExample: Security guards protect the entrance of the building.\n\nThis is not the opposite of “watch”; it is more of an action to protect. This is incorrect.",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "Read the following passage and answer the given questions.\n\nSolo travel is often romanticized in movies and travel blogs, yet the reality of venturing out alone requires not just enthusiasm, but a great deal of strength and conviction. For many, the idea of traveling solo is both exciting and intimidating. The freedom of making your own plans, waking up without a set schedule, and discovering new cultures at your own pace can be liberating. But it also comes with its own set of challenges that many people are hesitant to face.\n\nOne of the first hurdles is the initial hesitation. People often fear loneliness, safety concerns, or simply the discomfort of doing things alone. A surprisingly common fear is eating alone in a public space. The thought of sitting in a restaurant without company, with others watching, makes many people self-conscious. They worry about what others might think, and this anxiety is sometimes enough to discourage them from solo travel altogether.\n\nHowever, those who do take the plunge often discover that the benefits far outweigh the fears. Solo travel builds resilience. It teaches you how to _____________ for yourself, how to plan with precision, and how to handle unexpected situations with calm. With every solo trip, travelers gain more confidence in their decisions, and a stronger sense of independence.\n\nStaying safe while traveling alone is, understandably, a top concern. This is where preparation becomes key. Carrying travel insurance, knowing emergency contacts, researching local customs, and keeping a close watch on surroundings are all essential parts of traveling alone responsibly. It's not about being paranoid, but about being prepared and aware. A solo traveler must learn to make smart choices that keep them safe while still allowing for exploration and adventure.\n\nMoreover, solo travel allows deep personal reflection. Without distractions, many travelers find a sense of peace and clarity. They meet new people not because they have to, but because they genuinely want to. They engage in conversations, take risks, and often come back home changed in subtle but meaningful ways.\n\n(a) It leaves people emotionally drained due to constant planning and vigilance.\n\n(b) It results in people becoming overly dependent on their personal routines.\n\n(c) It isolates individuals from meaningful social interactions and bonding.\n\n(d) It facilitates inner clarity and emotional growth through solitude.\n\n(e) It reinforces the notion that traveling alone should be avoided."
+  },
+  {
+    "id": 42,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "Choose the synonym of the word “conviction” based on its usage in the passage:",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Doubt",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Hesitation",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Certainty",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Indifference",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Anxiety",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In the passage, “conviction” refers to a firm belief or strong confidence required to undertake solo travel. The word “certainty” closely matches this meaning. The other options — such as “doubt” and “hesitation” — are actually opposites or convey different emotions unrelated to confidence.\n\nMeaning: \n(a) Doubt \nEnglish meaning: A feeling of uncertainty or lack of conviction \nHindi meaning: सांदेह\nExample: He had serious doubts about the plan’s success. This is the opposite of conviction. This is incorrect.\n\n(b) Hesitation \nEnglish meaning: The act of pausing or being uncertain Hindi meaning: क्षििक\nExample: Her hesitation before answering revealed her uncertainty.\n\nThis is also opposite in sense. This is incorrect.\n\n(c) Certainty \nEnglish meaning: A firm belief that something is true; confidence \nHindi meaning: क्षनक्षितता / दृढ़क्षिश्वास\n\nMeaning: \n(a) Doubt \nEnglish meaning: A feeling of uncertainty or lack of conviction \nHindi meaning: सांदेह\nExample: He had serious doubts about the plan’s success. This is the opposite of conviction. This is incorrect.\n\n– The passage does not mention reducing costs or bookings. This is incorrect.\n\n\n\n\n\n\n\n(b) To gain access to luxury accommodations in unfamiliar destinations.\n\n– This is not mentioned at all. This is incorrect.\n\n(c) To prepare for unplanned situations and ensure safety while traveling alone.\n\n– This matches the line about preparation and responsible travel. This is correct.\n\n(d) To track the location of other travelers during group excursions.\n\n– The passage focuses on solo travel, not group excursions. This is incorrect.\n\n(e) To avoid having to interact with local authorities in a foreign country.\n\n– This is not stated in the passage. This is incorrect.",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "Read the following passage and answer the given questions.\n\nSolo travel is often romanticized in movies and travel blogs, yet the reality of venturing out alone requires not just enthusiasm, but a great deal of strength and conviction. For many, the idea of traveling solo is both exciting and intimidating. The freedom of making your own plans, waking up without a set schedule, and discovering new cultures at your own pace can be liberating. But it also comes with its own set of challenges that many people are hesitant to face.\n\nOne of the first hurdles is the initial hesitation. People often fear loneliness, safety concerns, or simply the discomfort of doing things alone. A surprisingly common fear is eating alone in a public space. The thought of sitting in a restaurant without company, with others watching, makes many people self-conscious. They worry about what others might think, and this anxiety is sometimes enough to discourage them from solo travel altogether.\n\nHowever, those who do take the plunge often discover that the benefits far outweigh the fears. Solo travel builds resilience. It teaches you how to _____________ for yourself, how to plan with precision, and how to handle unexpected situations with calm. With every solo trip, travelers gain more confidence in their decisions, and a stronger sense of independence.\n\nStaying safe while traveling alone is, understandably, a top concern. This is where preparation becomes key. Carrying travel insurance, knowing emergency contacts, researching local customs, and keeping a close watch on surroundings are all essential parts of traveling alone responsibly. It's not about being paranoid, but about being prepared and aware. A solo traveler must learn to make smart choices that keep them safe while still allowing for exploration and adventure.\n\nMoreover, solo travel allows deep personal reflection. Without distractions, many travelers find a sense of peace and clarity. They meet new people not because they have to, but because they genuinely want to. They engage in conversations, take risks, and often come back home changed in subtle but meaningful ways.\n\n(a) It leaves people emotionally drained due to constant planning and vigilance.\n\n(b) It results in people becoming overly dependent on their personal routines.\n\n(c) It isolates individuals from meaningful social interactions and bonding.\n\n(d) It facilitates inner clarity and emotional growth through solitude.\n\n(e) It reinforces the notion that traveling alone should be avoided."
+  },
+  {
+    "id": 43,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "A shopkeeper sells a book for Rs. 1040, making a profit of 30%. What was the Cost Price (in Rs.) of the book?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 700",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 800",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 850",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 750",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Rs. 900",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 1040, Profit Percentage = 30%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$1040 = x \\\\times (1 + \\\\frac{30}{100}) \\Rightarrow 1040 = x \\\\times \\\\frac{130}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{1040 \\\\times 100}{130} = 800\\\\$.\nHence, the Cost Price of the book is Rs. 800.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 44,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average age of a group of 9 friends is 40 years. If one friend leaves the group, the new average age becomes 39.88 years. What is the age (in years) of the friend who left?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$41\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$38\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$39\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$36\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$49\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 9, Average age = 40 years.\n2. Total age of 9 friends = \\\\$9 \\times 40 = 360\\\\$ years.\n3. After one friend leaves, remaining friends = 8, New average age = 39.88 years.\n4. Total age of remaining 8 friends = \\\\$8 \\times 39.88 \\approx 319\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$360 - 319 = 41$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$41\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 45,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average age of a group of 6 friends is 28 years. If one friend leaves the group, the new average age becomes 24.8 years. What is the age (in years) of the friend who left?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$49\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$44\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$41\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$52\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$46\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 6, Average age = 28 years.\n2. Total age of 6 friends = \\\\$6 \\times 28 = 168\\\\$ years.\n3. After one friend leaves, remaining friends = 5, New average age = 24.8 years.\n4. Total age of remaining 5 friends = \\\\$5 \\times 24.8 \\approx 124\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$168 - 124 = 44$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$44\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 46,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "A shopkeeper sells a book for Rs. 1150, making a profit of 15%. What was the Cost Price (in Rs.) of the book?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 1050",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 1000",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 900",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 800",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Rs. 950",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 1150, Profit Percentage = 15%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$1150 = x \\\\times (1 + \\\\frac{15}{100}) \\Rightarrow 1150 = x \\\\times \\\\frac{115}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{1150 \\\\times 100}{115} = 1000\\\\$.\nHence, the Cost Price of the book is Rs. 1000.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 47,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average age of a group of 9 friends is 20 years. If one friend leaves the group, the new average age becomes 19.38 years. What is the age (in years) of the friend who left?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$25\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$27\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$22\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$33\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$28\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 9, Average age = 20 years.\n2. Total age of 9 friends = \\\\$9 \\times 20 = 180\\\\$ years.\n3. After one friend leaves, remaining friends = 8, New average age = 19.38 years.\n4. Total age of remaining 8 friends = \\\\$8 \\times 19.38 \\approx 155\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$180 - 155 = 25$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$25\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 48,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Simplification",
+    "difficulty": "Easy",
+    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$20 \\times \\\\$$\\\\$\\\\$$6 + 85 - ? = 177$\\\\$\\\\$$\\$\\\\$",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$33\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$23\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$27\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$28\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$26\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$20 \\times \\\\$$\\\\$\\\\$$6 + 85$\\\\$\\\\$$\\\\$ - x = 177\\\\$ 3. Calculate: \\\\$20 \\times 6 = 120\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$120 + 85$\\\\$\\\\$$\\\\$ - x = 177 \\Rightarrow 205 - x = 177\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$205 - 177 = 28$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$28\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 49,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Simplification",
+    "difficulty": "Easy",
+    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$22 \\times \\\\$$\\\\$\\\\$$8 + 106 - ? = 238$\\\\$\\\\$$\\$\\\\$",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$43\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$39\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$49\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$44\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$46\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$22 \\times \\\\$$\\\\$\\\\$$8 + 106$\\\\$\\\\$$\\\\$ - x = 238\\\\$ 3. Calculate: \\\\$22 \\times 8 = 176\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$176 + 106$\\\\$\\\\$$\\\\$ - x = 238 \\Rightarrow 282 - x = 238\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$282 - 238 = 44$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$44\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 50,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "She spent the favourite (A) afternoon reading her entire (B) novel while sipping (C) hot coffee on the balcony.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "ACB",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "BAC",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "CAB",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "CBA",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "No rearrangement required",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Correct order: B A C.\n\nStep 1: Identify incorrect positions\n“favourite afternoon” sounds unnatural; it should be “entire afternoon” to show duration.\n\n“reading her entire novel” is correct because ‘entire’modifies ‘novel.’ \n“sipping hot coffee” is also correct.\n\nStep 2: Replace correctly \nPosition of (A) → should be B (entire) → “She spent the entire afternoon” \nPosition of (B) → should be A (favourite) → “reading her favourite novel”\n\nPosition of (C) remains the same → “while sipping hot coffee” \nCorrect sentence: \nShe spent the entire (B) afternoon reading her favourite (A) novel while sipping (C) hot coffee on the balcony.",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "For the following question, a sentence is provided with few highlighted words that may be incorrectly positioned. Choose the correct sequence to rearrange these words, ensuring the sentence is both grammatically and contextually correct."
+  },
+  {
+    "id": 51,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "The teacher explained the concept thoroughly (A) simple examples, using (B) that every student understood the topic ensuring (C).",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "ACB",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "BAC",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "BCA",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "CBA",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "No rearrangement required",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Correct order:B → C → A \nStep 1: Understand the intended meaning \nThe correct sentence should convey: \n“The teacher explained the concept using simple examples, ensuring that every student understood the topic thoroughly.” \nStep 2: Analyze highlighted parts \n(B) using should come first after \"explained the concept\" → “explained the concept using simple examples” \n(C) ensuring should follow → “..., ensuring that every student understood the topic...” \nthoroughly should come last → “…understood the topic thoroughly.” \nCorrect Sentence: The teacher explained the concept using (B) simple examples, ensuring (C) that every student understood the topic thoroughly (A).",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "For the following question, a sentence is provided with few highlighted words that may be incorrectly positioned. Choose the correct sequence to rearrange these words, ensuring the sentence is both grammatically and contextually correct."
+  },
+  {
+    "id": 52,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "The created (A) announcement unexpected (B) a sense of confusion among the employees, leading (C) to numerous questions and speculations.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "ACB",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "BAC",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "CAB",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "CBA",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "No rearrangement required",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Correct order: B A C \nStep 1: Identify incorrect positions\n\ngrammatically wrong.\n\n‘unexpected announcement’ is the correct phrase (B should come first).\n\n‘created’ should follow as the main verb.\n\n‘leading’ introduces the result clause and is already correctly placed.\n\nStep 2: Rearrange correctly \nB (unexpected) → modifies announcement.\n\nA (created) → main verb, placed after the subject.\n\nC (leading) → result phrase at the end.\n\nCorrect sentence: The unexpected (B) announcement created (A) a sense of confusion among the employees, leading (C) to numerous questions and speculations.",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "For the following question, a sentence is provided with few highlighted words that may be incorrectly positioned. Choose the correct sequence to rearrange these words, ensuring the sentence is both grammatically and contextually correct."
+  },
+  {
+    "id": 53,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "The travel agency offered (A) attractive discounts on international tour packages to explore (B) more people to encourage (C) different cultures.",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "ACB",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "BAC",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "CAB",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "CBA",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "No rearrangement required",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Correct order: ACB \nStep 1: Identify incorrect positions \n•\t“to explore more people” is incorrect — people don’t get explored; they explore cultures.\n\n•\tThe correct structure should be: \n•\t“The travel agency offered attractive discounts on international tour packages to encourage more peopleto explore different cultures.” \nStep 2: Rearrange correctly \n•\tA (offered) should come first after the subject.\n\n18\n\n\n\n\n\n\n\n•\tC (to encourage) should follow to indicate purpose. •\tB (to explore) should come last to complete the idea. Correct sentence: The travel agency offered (A) attractive discounts on international tour packages to encourage (C) more people to explore (B) different cultures.",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "For the following question, a sentence is provided with few highlighted words that may be incorrectly positioned. Choose the correct sequence to rearrange these words, ensuring the sentence is both grammatically and contextually correct."
+  },
+  {
+    "id": 54,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "Water ____________ in drought-hit areas has pushed governments to invest in desalination and recycling solutions.\n\n(a) calamity\n(b) charity\n(c) atrocity\n(d) scarcity\n(e) bolster\n\n(a) calamity\n(b) charity\n(c) atrocity\n(d) scarcity\n(e) bolster",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "was not been admissible",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "was not admissible",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "were not being admissible",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "has not being admissible",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "No improvement required\nore errors of punctuation, if any).",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The correct answer is (d) scarcity.\n\nExplanation: \nCorrect Sentence:\n\ngovernments to invest in desalination and recycling solutions.\n\nMeanings of the Options: \n1.Calamity (आपदा / क्षिनाश)\n\no \tEnglish: A serious event causing great damage or \tdistress; a disaster.\n\no \tExample: The earthquake was a major calamity that \taffected thousands.\n\no \tWhy incorrect: The sentence focuses on the shortage of \twater, not a disaster.\n\n2.Charity (दान / परोपकार)\n\no \tEnglish: The voluntary giving of help, typically in the \tform of money or goods, to those in need.\n\no \tExample: She works for a charity that supports \tchildren’s education.\n\no \tWhy incorrect: “Charity” does not fit the context of \twater shortage.\n\n3.Atrocity (क्रूरता / अत्याचार)\n\no \tEnglish: An extremely cruel or wicked act.\n\no \tExample: The war was filled with countless atrocities \tagainst civilians.\n\no \tWhy incorrect: The sentence talks about lack of water, \tnot acts of cruelty.\n\n4.Scarcity (कमी / अभाि)\n\no \tEnglish: The state of being in short supply; shortage. o \tExample: The scarcity of food during the drought led to \twidespread hunger.\n\no \tWhy correct: It perfectly describes a shortage or lack of \twater.\n\n5.Bolster (सहारादेना / मजबूतकरना)\n\no \tEnglish: To support or strengthen something.\n\no \tExample: The government introduced reforms to \tbolster the economy.\n\no \tWhy incorrect: Grammatically and contextually, it \tdoesn’t fit the structure.\n\nCorrect Answer:(d) scarcity \nMeaning:Shortage or lack of something (कमीयाअभाि)",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "In the following sentence, a word is missing and replaced by a blank. Choose the best word from the given options that can fit into the sentence without altering the intended meaning."
+  },
+  {
+    "id": 55,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "A shopkeeper sells a book for Rs. 780, making a profit of 30%. What was the Cost Price (in Rs.) of the book?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 500",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 400",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 650",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 550",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Rs. 600",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 780, Profit Percentage = 30%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$780 = x \\\\times (1 + \\\\frac{30}{100}) \\Rightarrow 780 = x \\\\times \\\\frac{130}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{780 \\\\times 100}{130} = 600\\\\$.\nHence, the Cost Price of the book is Rs. 600.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 56,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "A shopkeeper sells a book for Rs. 360, making a profit of 20%. What was the Cost Price (in Rs.) of the book?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 300",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 250",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 200",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 500",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Rs. 100",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 360, Profit Percentage = 20%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$360 = x \\\\times (1 + \\\\frac{20}{100}) \\Rightarrow 360 = x \\\\times \\\\frac{120}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{360 \\\\times 100}{120} = 300\\\\$.\nHence, the Cost Price of the book is Rs. 300.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 57,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average age of a group of 6 friends is 40 years. If one friend leaves the group, the new average age becomes 41.8 years. What is the age (in years) of the friend who left?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$39\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$29\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$34\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$31\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$36\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 6, Average age = 40 years.\n2. Total age of 6 friends = \\\\$6 \\times 40 = 240\\\\$ years.\n3. After one friend leaves, remaining friends = 5, New average age = 41.8 years.\n4. Total age of remaining 5 friends = \\\\$5 \\times 41.8 \\approx 209\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$240 - 209 = 31$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$31\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 58,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average age of a group of 11 friends is 20 years. If one friend leaves the group, the new average age becomes 18.6 years. What is the age (in years) of the friend who left?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$34\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$31\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$37\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$39\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$29\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 11, Average age = 20 years.\n2. Total age of 11 friends = \\\\$11 \\times 20 = 220\\\\$ years.\n3. After one friend leaves, remaining friends = 10, New average age = 18.6 years.\n4. Total age of remaining 10 friends = \\\\$10 \\times 18.6 \\approx 186\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$220 - 186 = 34$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$34\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 59,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average age of a group of 11 friends is 22 years. If one friend leaves the group, the new average age becomes 21.5 years. What is the age (in years) of the friend who left?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$35\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$27\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$24\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$25\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$32\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 11, Average age = 22 years.\n2. Total age of 11 friends = \\\\$11 \\times 22 = 242\\\\$ years.\n3. After one friend leaves, remaining friends = 10, New average age = 21.5 years.\n4. Total age of remaining 10 friends = \\\\$10 \\times 21.5 \\approx 215\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$242 - 215 = 27$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$27\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 60,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Simplification",
+    "difficulty": "Easy",
+    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$18 \\times \\\\$$\\\\$\\\\$$6 + 78 - ? = 167$\\\\$\\\\$$\\$\\\\$",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$19\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$29\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$24\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$17\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$20\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$18 \\times \\\\$$\\\\$\\\\$$6 + 78$\\\\$\\\\$$\\\\$ - x = 167\\\\$ 3. Calculate: \\\\$18 \\times 6 = 108\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$108 + 78$\\\\$\\\\$$\\\\$ - x = 167 \\Rightarrow 186 - x = 167\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$186 - 167 = 19$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$19\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 61,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Simplification",
+    "difficulty": "Easy",
+    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$20 \\times \\\\$$\\\\$\\\\$$13 + 167 - ? = 415$\\\\$\\\\$$\\$\\\\$",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$7\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$17\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$14\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$10\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$12\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$20 \\times \\\\$$\\\\$\\\\$$13 + 167$\\\\$\\\\$$\\\\$ - x = 415\\\\$ 3. Calculate: \\\\$20 \\times 13 = 260\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$260 + 167$\\\\$\\\\$$\\\\$ - x = 415 \\Rightarrow 427 - x = 415\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$427 - 415 = 12$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$12\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 62,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Averages",
+    "difficulty": "Medium",
+    "question": "The average age of a group of 5 friends is 21 years. If one friend leaves the group, the new average age becomes 16.5 years. What is the age (in years) of the friend who left?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$34\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$37\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$39\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$47\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$44\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 5, Average age = 21 years.\n2. Total age of 5 friends = \\\\$5 \\times 21 = 105\\\\$ years.\n3. After one friend leaves, remaining friends = 4, New average age = 16.5 years.\n4. Total age of remaining 4 friends = \\\\$4 \\times 16.5 \\approx 66\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$105 - 66 = 39$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$39\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 63,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "The crypto investor (A)/ was accused for (B)/ manipulating prices (C)/ using fake news. (D)",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "A",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "B",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "C",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "D",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "No error",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The correct answer is (b) B \nExplanation: \nThe error is in part (B) — the preposition “for” is incorrect after the verb “accused.”\nThe correct preposition is “of.”\nCorrect usage: \n•\n\tAccused of → used to indicate the crime or wrongdoing someone is charged with.\n\nCorrect sentence: \nThe crypto investor was accused of manipulating prices using fake news.\n\nGrammar Rule: \nAfter “accuse,” the correct preposition is “of.”You can remember it like this: \n“Someone is accused of doing something.” Examples: \n•\tHe was accused of theft.\n\n•\tThe company was accused of misleading investors.\n\nHence, \nError → “accused for”\nCorrection → “accused of”",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "Read the sentence to find out whether there is any grammatical or idiomatic error in it. The error, if any, will be in one part of the sentence. The corresponding letter of that part is the answer. If the given sentence is correct as it is, then choose option ‘No error’ as the answer response. (Ignore errors of punctuation, if any)."
+  },
+  {
+    "id": 64,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Quantitative Aptitude",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "In the question below, four sentences are given in which only one is correct. Choose the correct statement as the answer choice. If all the statements contain errors, then choose option “All are incorrect” as the answer choice.\n\n(a) The tourists were exciting to see the Northern Lights for the first time.\n\n(b) The journalist wrote an article on how misinformation affect public opinion.\n\n(c) The government’s new guidelines aims to promote road safety.\n\n(d) The rescue team was able to save everyone trapped in the collapsed tunnel.\n\n(e) All are incorrect",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Despite of the warnings, several people entered the restricted zone.",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "The new museum exhibit displays fossils that date back millions of years.",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Every student in the class were given a participation certificate.",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "The volunteers distribute food packages to the flood victims yesterday.",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "All are incorrect\n\nEight persons - A, B, C, D, E, F, G and H sit around a square shaped table in such a way that four of them sit at the corners and face inside while the other four sit at the middle of each side and face outside. All the information is not necessarily in the same order.",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The correct answer is (d) — “The rescue team was able to save everyone trapped in the collapsed tunnel.”\nExplanation of Each Option: \n(a) “The tourists were exciting to see the Northern Lights for the first time.” \nError: Incorrect adjective form.\n\nFinal Answer: (d)",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": null
+  },
+  {
+    "id": 65,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Quantitative Aptitude",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "question": "A shopkeeper sells a book for Rs. 345, making a profit of 15%. What was the Cost Price (in Rs.) of the book?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Rs. 300",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Rs. 350",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Rs. 100",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Rs. 250",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Rs. 400",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 345, Profit Percentage = 15%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$345 = x \\\\times (1 + \\\\frac{15}{100}) \\Rightarrow 345 = x \\\\times \\\\frac{115}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{345 \\\\times 100}{115} = 300\\\\$.\nHence, the Cost Price of the book is Rs. 300.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 66,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'LEMON' is coded as 'MFNPO'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QFADI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'LEMON' coded as 'MFNPO'.\n2. Each letter in 'LEMON' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is C.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 67,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'APPLE' is coded as 'BQQMF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QFADI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'APPLE' coded as 'BQQMF'.\n2. Each letter in 'APPLE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is B.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 68,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Reasoning Ability",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "Which of the following statements is/are true? I. F and H are immediate neighbours\nII. E sits opposite to G\nIII. C faces outside",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Only I",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Only I and II",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Only II and III",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Only II",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Only III",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "![Explanation Diagram](ibpsclerk_test_8/sol_q68_diagram_1.png)",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "Read the given information carefully and answer the related questions.\n\nEight persons - A, B, C, D, E, F, G and H sit around a square shaped table in such a way that four of them sit at the corners and face inside while the other four sit at the middle of each side and face outside. All the information is not necessarily in the same order."
+  },
+  {
+    "id": 69,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'LEMON' is coded as 'MFNPO'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "RFBDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'LEMON' coded as 'MFNPO'.\n2. Each letter in 'LEMON' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is A.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 70,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'BANANA' is coded as 'CBOBOB'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QFBDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'BANANA' coded as 'CBOBOB'.\n2. Each letter in 'BANANA' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is E.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 71,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'BANANA' is coded as 'CBOBOB'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "RFBDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'BANANA' coded as 'CBOBOB'.\n2. Each letter in 'BANANA' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is B.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 72,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$6,11,21,36,56$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$81\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$91\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$84\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$76\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$83\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$6,11,21,36,56$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$11 - 6 = 5$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$21 - 11 = 5$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$36 - 21 = 5$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$56 - 36 = 5$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 5.\n7. Next difference = \\\\$5 \\\\times 5 = 25\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$56 + 25 = 81$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$81\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 73,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'GRAPE' is coded as 'HSBQF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QGCDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'GRAPE' coded as 'HSBQF'.\n2. Each letter in 'GRAPE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is B.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 74,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'GRAPE' is coded as 'HSBQF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QGCDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'GRAPE' coded as 'HSBQF'.\n2. Each letter in 'GRAPE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is B.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 75,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Reasoning Ability",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "Who among the following is two persons taller than J?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "No one",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "N",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "M",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "L",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "Can’t be determined",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "![Explanation Diagram](ibpsclerk_test_8/sol_q75_diagram_1.png)",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": null
+  },
+  {
+    "id": 76,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Reasoning Ability",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "How many persons are shorter than L?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "One",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "Two",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Three",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "Four",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "None",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "![Explanation Diagram](ibpsclerk_test_8/sol_q76_diagram_1.png)",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": null
+  },
+  {
+    "id": 77,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'ORANGE' is coded as 'PSBOHF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "RFBDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'ORANGE' coded as 'PSBOHF'.\n2. Each letter in 'ORANGE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is A.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 78,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$7,12,22,37,57$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$79\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$82\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$80\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$77\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$92\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$7,12,22,37,57$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$12 - 7 = 5$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$22 - 12 = 5$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$37 - 22 = 5$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$57 - 37 = 5$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 5.\n7. Next difference = \\\\$5 \\\\times 5 = 25\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$57 + 25 = 82$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$82\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 79,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Reasoning Ability",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "Which element is fifth to the right of eleventh element from the right end?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "G",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "K",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "1",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "L",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "11th from the right end: 7 \n5th to the right of 7: \\\\$",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "Study the following series carefully and answer the questions given below:\nD 3 P M 9 A Z % X 2 5 @ K C 6 * T 7 Q ^ 4 G \\\\$ 1 L ¥ B 8"
+  },
+  {
+    "id": 80,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2025,
+    "subject": "Reasoning Ability",
+    "topic": "",
+    "difficulty": "Medium",
+    "question": "If all the odd digits are removed from the series, which element will be fourteenth from the left end?\n\n(a) T\n(b) *\n(c) 6\n(d) C\n(e) K\n\nQ75.Who among the following is two persons taller than J?\n\n(a) No one\n(b) N\n(c) M\n(d) L\n(e) Can’t be determined\n\nQ76.How many persons are shorter than L? (a) One\n(b) Two\n(c) Three\n(d) Four\n(e) None\n\nQ77.Who among the following is the third tallest?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "P",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "K",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "Can’t be determined",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "J",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "L",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If all the odd digits are removed from the series, then T will be 14th from the left end",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "direction": "Study the following series carefully and answer the questions given below:\nD 3 P M 9 A Z % X 2 5 @ K C 6 * T 7 Q ^ 4 G \\\\$ 1 L ¥ B 8"
+  },
+  {
+    "id": 81,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$10,13,19,28,40$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$58\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$50\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$57\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$53\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$55\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$10,13,19,28,40$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$13 - 10 = 3$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$19 - 13 = 3$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$28 - 19 = 3$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$40 - 28 = 3$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 3.\n7. Next difference = \\\\$3 \\\\times 5 = 15\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$40 + 15 = 55$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$55\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 82,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$4,10,22,40,64$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$94\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$96\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$92\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$91\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$97\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$4,10,22,40,64$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$10 - 4 = 6$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$22 - 10 = 6$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$40 - 22 = 6$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$64 - 40 = 6$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 6.\n7. Next difference = \\\\$6 \\\\times 5 = 30\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$64 + 30 = 94$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$94\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 83,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$10,16,28,46,70$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$102\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$105\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$98\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$100\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$103\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$10,16,28,46,70$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$16 - 10 = 6$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$28 - 16 = 6$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$46 - 28 = 6$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$70 - 46 = 6$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 6.\n7. Next difference = \\\\$6 \\\\times 5 = 30\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$70 + 30 = 100$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$100\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 84,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$8,15,29,50,78$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$108\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$123\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$118\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$116\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$113\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$8,15,29,50,78$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$15 - 8 = 7$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$29 - 15 = 7$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$50 - 29 = 7$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$78 - 50 = 7$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = \\\\$7 \\\\times 5 = 35\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$78 + 35 = 113$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$113\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 85,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'GRAPE' is coded as 'HSBQF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QFBDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'GRAPE' coded as 'HSBQF'.\n2. Each letter in 'GRAPE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is E.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 86,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'ORANGE' is coded as 'PSBOHF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QFBDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'ORANGE' coded as 'PSBOHF'.\n2. Each letter in 'ORANGE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is E.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 87,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$3,11,27,51,83$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$125\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$133\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$118\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$128\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$123\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$3,11,27,51,83$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$11 - 3 = 8$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$27 - 11 = 8$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$51 - 27 = 8$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$83 - 51 = 8$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = \\\\$8 \\\\times 5 = 40\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$83 + 40 = 123$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$123\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 88,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'ORANGE' is coded as 'PSBOHF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QGCDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'ORANGE' coded as 'PSBOHF'.\n2. Each letter in 'ORANGE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is B.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 89,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$5,13,29,53,85$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$125\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$122\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$128\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$123\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$120\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$5,13,29,53,85$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$13 - 5 = 8$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$29 - 13 = 8$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$53 - 29 = 8$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$85 - 53 = 8$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = \\\\$8 \\\\times 5 = 40\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$85 + 40 = 125$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$125\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 90,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'GRAPE' is coded as 'HSBQF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "RFBDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'GRAPE' coded as 'HSBQF'.\n2. Each letter in 'GRAPE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is C.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 91,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'ORANGE' is coded as 'PSBOHF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QFADI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'ORANGE' coded as 'PSBOHF'.\n2. Each letter in 'ORANGE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is A.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 92,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$8,13,23,38,58$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$83\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$78\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$93\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$80\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$88\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$8,13,23,38,58$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$13 - 8 = 5$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$23 - 13 = 5$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$38 - 23 = 5$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$58 - 38 = 5$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 5.\n7. Next difference = \\\\$5 \\\\times 5 = 25\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$58 + 25 = 83$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$83\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 93,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'GRAPE' is coded as 'HSBQF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QFC DI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'GRAPE' coded as 'HSBQF'.\n2. Each letter in 'GRAPE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is A.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 94,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'LEMON' is coded as 'MFNPO'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QGCDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'LEMON' coded as 'MFNPO'.\n2. Each letter in 'LEMON' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is B.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 95,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'GRAPE' is coded as 'HSBQF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QGCDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QFADI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'GRAPE' coded as 'HSBQF'.\n2. Each letter in 'GRAPE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is A.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 96,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'LEMON' is coded as 'MFNPO'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QGCDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'LEMON' coded as 'MFNPO'.\n2. Each letter in 'LEMON' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is C.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 97,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'LEMON' is coded as 'MFNPO'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QGCDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'LEMON' coded as 'MFNPO'.\n2. Each letter in 'LEMON' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is A.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 98,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$9,15,27,45,69$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$96\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$97\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$109\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$101\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$99\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$9,15,27,45,69$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$15 - 9 = 6$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$27 - 15 = 6$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$45 - 27 = 6$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$69 - 45 = 6$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 6.\n7. Next difference = \\\\$6 \\\\times 5 = 30\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$69 + 30 = 99$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$99\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 99,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "question": "In a certain code language, 'ORANGE' is coded as 'PSBOHF'. How will 'PEACH' be coded in that language?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "QFADI",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "QFC DI",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "RFBDI",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "QFBDI",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "QGCDI",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the pattern in the example: 'ORANGE' coded as 'PSBOHF'.\n2. Each letter in 'ORANGE' is shifted by +1 position in the English alphabet (e.g. A -> B, P -> Q, L -> M, etc.).\n3. Applying this +1 alphabet shift to 'PEACH':\n   * P -> Q\n   * E -> F\n   * A -> B\n   * C -> D\n   * H -> I\n4. Therefore, 'PEACH' is coded as 'QFBDI'.\nHence, the correct option is D.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  },
+  {
+    "id": 100,
+    "exam": "IBPS Clerk Prelims",
+    "year": 2020,
+    "subject": "Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$4,10,22,40,64$\\\\$\\\\$$\\$, ?",
+    "questionImage": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\\\\$97\\\\$",
+        "image": null
+      },
+      {
+        "id": "B",
+        "text": "\\\\$89\\\\$",
+        "image": null
+      },
+      {
+        "id": "C",
+        "text": "\\\\$92\\\\$",
+        "image": null
+      },
+      {
+        "id": "D",
+        "text": "\\\\$94\\\\$",
+        "image": null
+      },
+      {
+        "id": "E",
+        "text": "\\\\$96\\\\$",
+        "image": null
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$4,10,22,40,64$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$10 - 4 = 6$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$22 - 10 = 6$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$40 - 22 = 6$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$64 - 40 = 6$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 6.\n7. Next difference = \\\\$6 \\\\times 5 = 30\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$64 + 30 = 94$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$94\\\\$.",
+    "marks": 1,
+    "negativeMarks": 0.25
+  }
+]
