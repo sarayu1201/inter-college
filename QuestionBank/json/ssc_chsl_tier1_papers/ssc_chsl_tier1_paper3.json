@@ -124,32 +124,32 @@
     "subject": "Reasoning Ability",
     "topic": "Number Analogy",
     "difficulty": "Easy",
-    "question": "Select the related number from the given alternatives.\n \\\\$$$\\\\$\\\\$$16:40$\\\\$\\\\$$$\\\\$ :: 20 : ?",
+    "question": "Select the related number from the given alternatives.\n $16:40$ :: 20 : ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$52\\\\$",
+        "text": "$52$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$48\\\\$",
+        "text": "$48$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$50\\\\$",
+        "text": "$50$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$51\\\\$",
+        "text": "$51$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "The second number is obtained by multiplying the first number by 2.5. Therefore, \\\\$20 \\times 2.5 = 50.\\$",
+    "explanation": "The second number is obtained by multiplying the first number by 2.5. Therefore, $20 \\times 2.5 = 50.$",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 4,
@@ -246,27 +246,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$33\\\\$",
+        "text": "$33$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$32\\\\$",
+        "text": "$32$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$22\\\\$",
+        "text": "$22$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$31\\\\$",
+        "text": "$31$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "In the valid numbers, the product of the first and last digits equals the middle two digits. For 8314, \\\\$8 \\times 4 = 32\\\\$, not 31. Hence it is the odd one out.",
+    "explanation": "In the valid numbers, the product of the first and last digits equals the middle two digits. For 8314, $8 \\times 4 = 32$, not 31. Hence it is the odd one out.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 7,
@@ -358,32 +358,32 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "A series is given with one term missing. Choose the correct alternative from the given ones that will complete the series.\n \\\\$$$\\\\$\\\\$$3,6,9,36,41$\\\\$\\\\$$$\\$, ?",
+    "question": "A series is given with one term missing. Choose the correct alternative from the given ones that will complete the series.\n $3,6,9,36,41$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$256\\\\$",
+        "text": "$256$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$236\\\\$",
+        "text": "$236$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$246\\\\$",
+        "text": "$246$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$245\\\\$",
+        "text": "$245$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "The pattern alternates between multiplication and addition with increasing numbers: \\\\$3 \\times 2=6\\\\$, +3=9, ×4=36, +5=41, ×6=246.",
+    "explanation": "The pattern alternates between multiplication and addition with increasing numbers: $3 \\times 2=6$, +3=9, ×4=36, +5=41, ×6=246.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 10,
@@ -638,22 +638,22 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$224\\\\$",
+        "text": "$224$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$220\\\\$",
+        "text": "$220$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$227\\\\$",
+        "text": "$227$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$225\\\\$",
+        "text": "$225$",
         "image": null
       }
     ],
@@ -672,32 +672,32 @@
     "subject": "Reasoning Ability",
     "topic": "Symbol Operation",
     "difficulty": "Easy",
-    "question": "If '*' denotes 'added to', '&' denotes 'divided by', '@' denotes 'multiplied by' and '%' denotes 'subtracted from', then 153 & 17 @ 6 % \\$$$$$(9 * 18 = ?$$$$\\$\\\\$",
+    "question": "If '*' denotes 'added to', '&' denotes 'divided by', '@' denotes 'multiplied by' and '%' denotes 'subtracted from', then 153 & 17 @ 6 % $(9 * 18 = ?$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$63\\\\$",
+        "text": "$63$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$62\\\\$",
+        "text": "$62$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$53\\\\$",
+        "text": "$53$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$64\\\\$",
+        "text": "$64$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Replace the symbols as directed: \\\\$153 \\div 17 \\times 6\\\\$ − \\\\$$\\\\$\\\\$$9 + 18 = 9$\\\\$\\\\$$\\\\$ \\times 6\\\\$ − \\\\$$\\\\$\\\\$$9 + 18 = 54$\\\\$\\\\$$\\\\$ − \\\\$$\\\\$\\\\$$9 + 18 = 63.$$$$\\\\$",
+    "explanation": "Replace the symbols as directed: $153 \\div 17 \\times 6$ − $9 + 18 = 9$ \\times 6$ − $9 + 18 = 54$ − $9 + 18 = 63.$",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 18,
@@ -796,27 +796,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$$$\\\\$\\\\$$40,33,03,88$\\\\$\\\\$$$\\\\$",
+        "text": "$40,33,03,88$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$$$\\\\$\\\\$$99,23,56,00$\\\\$\\\\$$$\\\\$",
+        "text": "$99,23,56,00$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$$$\\\\$\\\\$$59,42,12,79$\\\\$\\\\$$$\\\\$",
+        "text": "$59,42,12,79$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$$$\\\\$\\\\$$13,11,30,41$\\\\$\\\\$$$\\\\$",
+        "text": "$13,11,30,41$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Using the given coding matrix, HUNT is represented by the code \\\\$$\\\\$\\\\$$13,11,30,41$\\\\$\\\\$$\\$.",
+    "explanation": "Using the given coding matrix, HUNT is represented by the code $13,11,30,41$.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 21,
@@ -1344,7 +1344,7 @@
     "subject": "General Awareness",
     "topic": "Economics",
     "difficulty": "Medium",
-    "question": "If the demand curve for camping tents is D = 100000 − 17P and the supply curve is S = \\$$$$$(50000 + 8$\\\\$\\\\$$\\$\\$P, find the equilibrium price.",
+    "question": "If the demand curve for camping tents is D = 100000 − 17P and the supply curve is S = $(50000 + 8$P, find the equilibrium price.",
     "questionImage": null,
     "options": [
       {
@@ -1369,7 +1369,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "At equilibrium, Demand = Supply.\n100000 − 17P = \\\\$$\\\\$\\\\$$50000 + 8$\\\\$\\\\$$\\$P\n⇒ 50000 = 25P\n⇒ P = 2000. Therefore, the equilibrium price is Rs. 2000.",
+    "explanation": "At equilibrium, Demand = Supply.\n100000 − 17P = $50000 + 8$P\n⇒ 50000 = 25P\n⇒ P = 2000. Therefore, the equilibrium price is Rs. 2000.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 35,
@@ -1993,7 +1993,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Since DE ∥ BC, △ADE ∼ △ABC. Therefore, AD/AB = DE/BC. Here AB = \\\\$$\\\\$\\\\$$10 + 5 = 15$\\\\$\\\\$$\\\\$ cm. Thus, \\\\$\\frac{10}{15}\\\\$ = 6/BC ⇒ BC = 9 cm.",
+    "explanation": "Since DE ∥ BC, △ADE ∼ △ABC. Therefore, AD/AB = DE/BC. Here AB = $10 + 5 = 15$ cm. Thus, $frac{10}{15}$ = 6/BC ⇒ BC = 9 cm.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 51,
@@ -2007,32 +2007,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Linear Inequalities",
     "difficulty": "Easy",
-    "question": "If 2x - 1 < 5x + 2 and 2x + 5 < \\$$$$$(6 - 3$\\\\$\\\\$$\\$\\$x, then x can take which of the following values?",
+    "question": "If 2x - 1 < 5x + 2 and 2x + 5 < $(6 - 3$x, then x can take which of the following values?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$121\\\\$",
+        "text": "$121$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$120\\\\$",
+        "text": "$120$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$119\\\\$",
+        "text": "$119$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$118\\\\$",
+        "text": "$118$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "From 2x−1 < 5x+2, we get x > −1. From 2x+5 < 6−3x, we get x < \\\\$\\frac{1}{5}$. Hence −1 < x < \\\\$\\frac{1}{5}$. Among the options, only 0 satisfies both inequalities.",
+    "explanation": "From 2x−1 < 5x+2, we get x > −1. From 2x+5 < 6−3x, we get x < $frac{1}{5}$. Hence −1 < x < $frac{1}{5}$. Among the options, only 0 satisfies both inequalities.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 52,
@@ -2071,7 +2071,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Fraction completed = \\\\$\\frac{15}{60}\\\\$ = \\\\$\\frac{1}{4}\\$. Therefore, fraction yet to be completed = 1 − \\\\$\\frac{1}{4}\\\\$ = \\\\$\\frac{3}{4}\\\\$ = 0.75.",
+    "explanation": "Fraction completed = $frac{15}{60}$ = $frac{1}{4}$. Therefore, fraction yet to be completed = 1 − $frac{1}{4}$ = $frac{3}{4}$ = 0.75.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 53,
@@ -2110,7 +2110,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "A 75% simple interest in 5 years means the annual rate is 15%. Compound interest for 2 years = 40000[(1 + \\\\$\\frac{15}{100}\\$)² − 1] = Rs. 12,900.",
+    "explanation": "A 75% simple interest in 5 years means the annual rate is 15%. Compound interest for 2 years = 40000[(1 + $frac{15}{100}$)² − 1] = Rs. 12,900.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 54,
@@ -2168,27 +2168,27 @@
     "options": [
       {
         "id": "A",
-        "text": "50√\\$$$$$(2 + 50$\\\\$\\\\$$\\$\\\\$ sq cm",
+        "text": "50√$(2 + 50$ sq cm",
         "image": null
       },
       {
         "id": "B",
-        "text": "50√\\$$$$$(2 + 100$\\\\$\\\\$$\\$\\\\$ sq cm",
+        "text": "50√$(2 + 100$ sq cm",
         "image": null
       },
       {
         "id": "C",
-        "text": "100√\\$$$$$(2 + 50$\\\\$\\\\$$\\$\\\\$ sq cm",
+        "text": "100√$(2 + 50$ sq cm",
         "image": null
       },
       {
         "id": "D",
-        "text": "100√\\$$$$$(2 + 100$\\\\$\\\\$$\\$\\\\$ sq cm",
+        "text": "100√$(2 + 100$ sq cm",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Using 45° triangles, the height is 5√2 cm and the longer parallel side is \\\\$$\\\\$\\\\$$10 + 10$\\\\$\\\\$$$√2 cm. Area = ½ × (sum of parallel sides) × height = 50√$$\\\\$\\\\$$2 + 50$\\\\$\\\\$$\\\\$ sq cm.",
+    "explanation": "Using 45° triangles, the height is 5√2 cm and the longer parallel side is $10 + 10$√2 cm. Area = ½ × (sum of parallel sides) × height = 50√$2 + 50$ sq cm.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 56,
@@ -2227,7 +2227,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Let the cost price be x lakhs. Then (60 − x) = 7(x − 50). Solving gives x = \\\\$\\frac{410}{8}\\\\$ = 51.25 lakhs.",
+    "explanation": "Let the cost price be x lakhs. Then (60 − x) = 7(x − 50). Solving gives x = $frac{410}{8}$ = 51.25 lakhs.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 57,
@@ -2280,32 +2280,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Ratio and Proportion",
     "difficulty": "Easy",
-    "question": "If Girilal's salary is \\\\$\\frac{11}{7}\\\\$ times of Hariram's and Shekhar's is \\\\$\\frac{3}{4}\\\\$ times of Hariram's, what is the ratio of Girilal's salary to Shekhar's salary?",
+    "question": "If Girilal's salary is $frac{11}{7}$ times of Hariram's and Shekhar's is $frac{3}{4}$ times of Hariram's, what is the ratio of Girilal's salary to Shekhar's salary?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$$$\\\\$\\\\$$44:21$\\\\$\\\\$$$\\\\$",
+        "text": "$44:21$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$$$\\\\$\\\\$$28:33$\\\\$\\\\$$$\\\\$",
+        "text": "$28:33$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$$$\\\\$\\\\$$33:28$\\\\$\\\\$$$\\\\$",
+        "text": "$33:28$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$$$\\\\$\\\\$$21:44$\\\\$\\\\$$$\\\\$",
+        "text": "$21:44$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Assume Hariram's salary = 28x. Then Girilal's salary = 44x and Shekhar's salary = 21x. Hence the ratio is \\\\$$\\\\$\\\\$$44:21$\\\\$\\\\$$\\$.",
+    "explanation": "Assume Hariram's salary = 28x. Then Girilal's salary = 44x and Shekhar's salary = 21x. Hence the ratio is $44:21$.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 59,
@@ -2324,27 +2324,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$3\\\\$",
+        "text": "$3$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$12\\\\$",
+        "text": "$12$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$2\\\\$",
+        "text": "$2$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$7\\\\$",
+        "text": "$7$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Expanding both squares gives (cos²A + sin²A + 2sinAcosA) + (cos²A + sin²A − 2sinAcosA) = \\\\$$\\\\$\\\\$$1 + 1 = 2.$$$$\\\\$",
+    "explanation": "Expanding both squares gives (cos²A + sin²A + 2sinAcosA) + (cos²A + sin²A − 2sinAcosA) = $1 + 1 = 2.$",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 60,
@@ -2402,27 +2402,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$114\\\\$",
+        "text": "$114$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$109\\\\$",
+        "text": "$109$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$108\\\\$",
+        "text": "$108$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$110\\\\$",
+        "text": "$110$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "The prime numbers between 30 and 42 are 31, 37 and 41. Their sum is \\\\$$\\\\$\\\\$$31 + 37 + 41 = 109.$$$$\\\\$",
+    "explanation": "The prime numbers between 30 and 42 are 31, 37 and 41. Their sum is $31 + 37 + 41 = 109.$",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 62,
@@ -2436,7 +2436,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Mensuration",
     "difficulty": "Easy",
-    "question": "The curved surface area of a hemisphere is 2772 sq cm. What is its radius? (Take π = \\\\$\\frac{22}{7}\\$)",
+    "question": "The curved surface area of a hemisphere is 2772 sq cm. What is its radius? (Take π = $frac{22}{7}$)",
     "questionImage": null,
     "options": [
       {
@@ -2461,7 +2461,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Curved surface area of a hemisphere = 2πr². Therefore, 2 × ($\\frac{22}{7}$) × r² = 2772. Solving gives r² = 441, hence r = 21 cm.",
+    "explanation": "Curved surface area of a hemisphere = 2πr². Therefore, 2 × ($frac{22}{7}$) × r² = 2772. Solving gives r² = 441, hence r = 21 cm.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 63,
@@ -2475,7 +2475,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Trigonometry",
     "difficulty": "Medium",
-    "question": "If cosC − cosD = x, then the value of \\\\$x\\\\$ is",
+    "question": "If cosC − cosD = x, then the value of $x$ is",
     "questionImage": null,
     "options": [
       {
@@ -2514,27 +2514,27 @@
     "subject": "Quantitative Aptitude",
     "topic": "Linear Equations",
     "difficulty": "Easy",
-    "question": "The value of \\\\$x\\\\$ for which the expressions 12 − 6x and 4x + 2 become equal is",
+    "question": "The value of $x$ for which the expressions 12 − 6x and 4x + 2 become equal is",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$11\\\\$",
+        "text": "$11$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$3\\\\$",
+        "text": "$3$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$1\\\\$",
+        "text": "$1$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$2\\\\$",
+        "text": "$2$",
         "image": null
       }
     ],
@@ -2558,27 +2558,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$$$\\\\$\\\\$$81:16$\\\\$\\\\$$$\\\\$",
+        "text": "$81:16$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$$$\\\\$\\\\$$4:9$\\\\$\\\\$$$\\\\$",
+        "text": "$4:9$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$$$\\\\$\\\\$$16:81$\\\\$\\\\$$$\\\\$",
+        "text": "$16:81$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$$$\\\\$\\\\$$9:4$\\\\$\\\\$$$\\\\$",
+        "text": "$9:4$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "For similar triangles, the ratio of their areas is the square of the ratio of their corresponding sides. Therefore, (4² : 9²) = \\\\$$\\\\$\\\\$$16:81$\\\\$\\\\$$\\$.",
+    "explanation": "For similar triangles, the ratio of their areas is the square of the ratio of their corresponding sides. Therefore, (4² : 9²) = $16:81$.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 66,
@@ -2597,27 +2597,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$29\\\\$",
+        "text": "$29$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$28\\\\$",
+        "text": "$28$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$39\\\\$",
+        "text": "$39$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$34\\\\$",
+        "text": "$34$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Total of 12 observations = \\\\$12 \\times 18 = 216.\\\\$ Total of remaining 11 observations = \\\\$11 \\times 17 = 187.\\\\$ Removed observation = 216 − 187 = 29.",
+    "explanation": "Total of 12 observations = $12 \\times 18 = 216.$ Total of remaining 11 observations = $11 \\times 17 = 187.$ Removed observation = 216 − 187 = 29.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 67,
@@ -2675,22 +2675,22 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$23\\\\$",
+        "text": "$23$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$25\\\\$",
+        "text": "$25$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$18\\\\$",
+        "text": "$18$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$13\\\\$",
+        "text": "$13$",
         "image": null
       }
     ],
@@ -2812,7 +2812,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "The slope of y = 2x + 3 is 2. A perpendicular line has slope -$\\frac{1}{2}$. Passing through (-5, 0), the required equation is x + 2y = -5.",
+    "explanation": "The slope of y = 2x + 3 is 2. A perpendicular line has slope -$frac{1}{2}$. Passing through (-5, 0), the required equation is x + 2y = -5.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 72,
@@ -2826,27 +2826,27 @@
     "subject": "Quantitative Aptitude",
     "topic": "Algebra",
     "difficulty": "Easy",
-    "question": "If 4pxy = (x + 2y)² − (x − 2y)², then what is the value of \\\\$p\\$?",
+    "question": "If 4pxy = (x + 2y)² − (x − 2y)², then what is the value of $p$?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$4\\\\$",
+        "text": "$4$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$1\\\\$",
+        "text": "$1$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$7\\\\$",
+        "text": "$7$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$2\\\\$",
+        "text": "$2$",
         "image": null
       }
     ],
@@ -2870,27 +2870,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$16\\\\$",
+        "text": "$16$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$6\\\\$",
+        "text": "$6$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$7\\\\$",
+        "text": "$7$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$5\\\\$",
+        "text": "$5$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Runs scored in 26 overs = \\\\$26 \\times 5.4 = 140.4.\\\\$ Remaining runs = 294 − 140.4 = 153.6. Required run rate = \\\\$153.6 \\div 24 = 6.4\\\\$ runs per over.",
+    "explanation": "Runs scored in 26 overs = $26 \\times 5.4 = 140.4.$ Remaining runs = 294 − 140.4 = 153.6. Required run rate = $153.6 \\div 24 = 6.4$ runs per over.",
     "marks": 2,
     "negativeMarks": 0.5,
     "display_question_number": 74,

@@ -78,7 +78,7 @@
     "subject": "Reasoning Ability",
     "topic": "Number Analogy",
     "difficulty": "Easy",
-    "question": "Select the related number from the given alternatives.$$\\\\$\\\\$$147:741$\\\\$\\\\$$$:: 869 : ?",
+    "question": "Select the related number from the given alternatives.$147:741$:: 869 : ?",
     "questionImage": null,
     "options": [
       {
@@ -191,22 +191,22 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$$\\\\$\\\\$$24 - 42$\\\\$\\\\$$\\\\$",
+        "text": "$24 - 42$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$$\\\\$\\\\$$36 - 63$\\\\$\\\\$$\\\\$",
+        "text": "$36 - 63$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$$\\\\$\\\\$$37 - 73$\\\\$\\\\$$\\\\$",
+        "text": "$37 - 73$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$$\\\\$\\\\$$35 - 51$\\\\$\\\\$$\\\\$",
+        "text": "$35 - 51$",
         "image": null
       }
     ],
@@ -227,22 +227,22 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$$\\\\$\\\\$$1,3,4,2$\\\\$\\\\$$\\\\$",
+        "text": "$1,3,4,2$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$$\\\\$\\\\$$1,4,3,2$\\\\$\\\\$$\\\\$",
+        "text": "$1,4,3,2$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$$\\\\$\\\\$$4,1,3,2$\\\\$\\\\$$\\\\$",
+        "text": "$4,1,3,2$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$$\\\\$\\\\$$1,3,2,4$\\\\$\\\\$$\\\\$",
+        "text": "$1,3,2,4$",
         "image": null
       }
     ],
@@ -355,7 +355,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Position from the right = Total students − Position from the left + 1 = 40 −$$\\\\$\\\\$$12 + 1 = 29.$$$\\$\\$",
+    "explanation": "Position from the right = Total students − Position from the left + 1 = 40 −$12 + 1 = 29.$",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -499,7 +499,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Replace the symbols according to the given conditions:\n\n18Q12P4R5S6\n=\\\\$18 \\times 12 \\div$$\\\\$\\\\$$4 + 5$\\\\$\\\\$$$− 6\n=\\\\$216 \\div$$\\\\$\\\\$$4 + 5$\\\\$\\\\$$$− 6\n=$$\\\\$\\\\$$54 + 5$\\\\$\\\\$$$− 6\n= 53",
+    "explanation": "Replace the symbols according to the given conditions:\n\n18Q12P4R5S6\n=$18 \\times 12 \\div$4 + 5$− 6\n=$216 \\div$4 + 5$− 6\n=$54 + 5$− 6\n= 53",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -510,7 +510,7 @@
     "subject": "Reasoning Ability",
     "topic": "Pattern Recognition",
     "difficulty": "Easy",
-    "question": "If$$\\\\$\\\\$$4 + 3 = 25$\\\\$\\\\$$$, and$$\\\\$\\\\$$8 + 4 = 80$\\\\$\\\\$$$, then$$\\\\$\\\\$$3 + 2 = ?$$$\\$\\$",
+    "question": "If$4 + 3 = 25$, and$8 + 4 = 80$, then$3 + 2 = ?$",
     "questionImage": null,
     "options": [
       {
@@ -535,7 +535,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "The pattern is the sum of the squares of the given numbers.\n\n4² + 3² =$$\\\\$\\\\$$16 + 9 = 25$\\\\$\\\\$$\\\\$8² + 4² =$$\\\\$\\\\$$64 + 16 = 80$\\\\$\\\\$$\\\\$3² + 2² =$$\\\\$\\\\$$9 + 4 = 13$\\\\$\\\\$\\$\\\\$",
+    "explanation": "The pattern is the sum of the squares of the given numbers.\n\n4² + 3² =$16 + 9 = 25$8² + 4² =$64 + 16 = 80$3² + 2² =$9 + 4 = 13$",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -571,7 +571,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Observe the pattern in each row. The middle number is obtained by multiplying the numbers on the left and right.\n\nFirst row:\\\\$8 \\times 4 = 32\\\\$Second row:\\\\$2 \\times 3 = 6\\\\$Third row:\\\\$7 \\times 5 = 35\\\\$Hence, the missing number is 35.",
+    "explanation": "Observe the pattern in each row. The middle number is obtained by multiplying the numbers on the left and right.\n\nFirst row:$8 \\times 4 = 32$Second row:$2 \\times 3 = 6$Third row:$7 \\times 5 = 35$Hence, the missing number is 35.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -679,7 +679,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Count the triangles according to their sizes.\n\n• Single-unit triangles = 10\n• Double-unit triangles = 2\n• Three-unit triangles = 4\n• Four-unit triangles = 2\n\nTotal triangles =$$\\\\$\\\\$$10 + 2 + 4 + 2 = 18.$$$\\$\\$",
+    "explanation": "Count the triangles according to their sizes.\n\n• Single-unit triangles = 10\n• Double-unit triangles = 2\n• Three-unit triangles = 4\n• Four-unit triangles = 2\n\nTotal triangles =$10 + 2 + 4 + 2 = 18.$",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -875,22 +875,22 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$$\\\\$\\\\$$02,56,97,24$\\\\$\\\\$$\\\\$",
+        "text": "$02,56,97,24$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$$\\\\$\\\\$$31,79,68,42$\\\\$\\\\$$\\\\$",
+        "text": "$31,79,68,42$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$$\\\\$\\\\$$23,97,77,11$\\\\$\\\\$$\\\\$",
+        "text": "$23,97,77,11$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$$\\\\$\\\\$$11,88,95,23$\\\\$\\\\$$\\\\$",
+        "text": "$11,88,95,23$",
         "image": null
       }
     ],
@@ -1831,7 +1831,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Let the total work be\\\\$60\\\\$units. Together, A and B complete the work in\\\\$30\\\\$days, so their one day's work is\\$\\frac{60}{30}=2\\\\$units. In\\\\$20\\\\$days they complete\\\\$2\\times20=40\\\\$units, leaving\\\\$20\\\\$units. A alone finishes the remaining\\\\$20\\\\$units in\\\\$20\\\\$days, so A's one day's work is\\\\$1\\\\$unit. Therefore, A alone requires\\\\$60\\\\$days to complete the entire work.",
+    "explanation": "Let the total work be$60$units. Together, A and B complete the work in$30$days, so their one day's work is$frac{60}{30}=2$units. In$20$days they complete$2\\times20=40$units, leaving$20$units. A alone finishes the remaining$20$units in$20$days, so A's one day's work is$1$unit. Therefore, A alone requires$60$days to complete the entire work.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1842,32 +1842,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Geometry",
     "difficulty": "Medium",
-    "question": "The centroid of an equilateral triangle ABC is G. If$AB=6\\\\$cm, then the length of$AG\\$is",
+    "question": "The centroid of an equilateral triangle ABC is G. If$AB=6$cm, then the length of$AG$is",
     "questionImage": "test2_q52.png",
     "options": [
       {
         "id": "A",
-        "text": "\\\\$\\sqrt{3}\\$cm",
+        "text": "$sqrt{3}$cm",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$2\\sqrt{3}\\$cm",
+        "text": "$2\\sqrt{3}$cm",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$\\frac{3\\sqrt{3}}{2}\\$cm",
+        "text": "$frac{3\\sqrt{3}}{2}$cm",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$2\\\\$cm",
+        "text": "$2$cm",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "For an equilateral triangle of side\\\\$6\\\\$cm, the median is$\\frac{\\sqrt{3}}{2}\\times6=3\\sqrt{3}$cm. The centroid divides the median in the ratio$$\\\\$\\\\$$2:1$\\\\$\\\\$$$. Hence,$AG=\\frac{2}{3}\\times3\\sqrt{3}=2\\sqrt{3}$cm.",
+    "explanation": "For an equilateral triangle of side$6$cm, the median is$frac{\\sqrt{3}}{2}\\times6=3\\sqrt{3}$cm. The centroid divides the median in the ratio$2:1$. Hence,$AG=\\frac{2}{3}\\times3\\sqrt{3}=2\\sqrt{3}$cm.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1878,32 +1878,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Profit and Loss",
     "difficulty": "Easy",
-    "question": "A merchant changed his trade discount from\\\\$25\\%$to\\\\$15\\%$. This would increase the selling price by",
+    "question": "A merchant changed his trade discount from$25\\%$to$15\\%$. This would increase the selling price by",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$10\\%\\$",
+        "text": "$10\\%$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$16\\frac{2}{3}\\%\\$",
+        "text": "$16\\frac{2}{3}\\%$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$13\\frac{1}{3}\\%\\$",
+        "text": "$13\\frac{1}{3}\\%$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$16\\frac{1}{3}\\%\\$",
+        "text": "$16\\frac{1}{3}\\%$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Let the marked price be\\\\$100x$. With a\\\\$25\\%$discount, the selling price is\\\\$75x$. With a\\\\$15\\%$discount, the selling price is\\\\$85x$. Percentage increase$=\\frac{85x-75x}{75x}\\times100=13\\frac{1}{3}\\%\\$.",
+    "explanation": "Let the marked price be$100x$. With a$25\\%$discount, the selling price is$75x$. With a$15\\%$discount, the selling price is$85x$. Percentage increase$=\\frac{85x-75x}{75x}\\times100=13\\frac{1}{3}\\%$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1914,7 +1914,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Ratio and Proportion",
     "difficulty": "Medium",
-    "question": "If\\\\$177\\\\$is divided into three parts in the ratio$\\frac{1}{2}:\\frac{2}{3}:\\frac{4}{5}$, then the second part is",
+    "question": "If$177$is divided into three parts in the ratio$frac{1}{2}:\\frac{2}{3}:\\frac{4}{5}$, then the second part is",
     "questionImage": null,
     "options": [
       {
@@ -1934,12 +1934,12 @@
       },
       {
         "id": "D",
-        "text": "\\\\$\\frac{2}{3}\\\\$",
+        "text": "$frac{2}{3}$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Let the parts be$\\frac{x}{2}$,$\\frac{2x}{3}$and$\\frac{4x}{5}$. Then$\\frac{x}{2}+\\frac{2x}{3}+\\frac{4x}{5}=177\\\\$. Solving gives$x=90\\\\$. Therefore, the second part is\\$\\frac{2}{3}\\times90=60\\\\$.",
+    "explanation": "Let the parts be$frac{x}{2}$,$frac{2x}{3}$and$frac{4x}{5}$. Then$frac{x}{2}+\\frac{2x}{3}+\\frac{4x}{5}=177$. Solving gives$x=90$. Therefore, the second part is$frac{2}{3}\\times90=60$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1950,7 +1950,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Profit and Loss",
     "difficulty": "Medium",
-    "question": "If the percentage of profit made when an article is sold for Rs.\\\\$78\\\\$is twice the percentage of profit made when it is sold for Rs.\\\\$69\\\\$, then the cost price of the article is",
+    "question": "If the percentage of profit made when an article is sold for Rs.$78$is twice the percentage of profit made when it is sold for Rs.$69$, then the cost price of the article is",
     "questionImage": null,
     "options": [
       {
@@ -1975,7 +1975,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Let the cost price be$x$. Then$\\frac{78-x}{x}=2\\times\\frac{69-x}{x}$. Solving gives\\\\$78-x=$$\\\\$\\\\$$138-2$\\\\$\\\\$$$x$, so$x=60\\\\$. Hence, the cost price is Rs.\\\\$60\\\\$.",
+    "explanation": "Let the cost price be$x$. Then$frac{78-x}{x}=2\\times\\frac{69-x}{x}$. Solving gives$78-x=$138-2$x$, so$x=60$. Hence, the cost price is Rs.$60$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1986,32 +1986,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Percentage",
     "difficulty": "Easy",
-    "question": "The ratio between Ram's age and Rahim's age is$$\\\\$\\\\$$10:11$\\\\$\\\\$$$. What is the age of Rahim as a percentage of Ram's age?",
+    "question": "The ratio between Ram's age and Rahim's age is$10:11$. What is the age of Rahim as a percentage of Ram's age?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$109\\frac{1}{11}\\%\\$",
+        "text": "$109\\frac{1}{11}\\%$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$110\\%\\$",
+        "text": "$110\\%$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$111\\frac{1}{9}\\%\\$",
+        "text": "$111\\frac{1}{9}\\%$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$111\\%\\$",
+        "text": "$111\\%$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Let Ram's age be\\\\$10\\\\$years and Rahim's age be\\\\$11\\\\$years. Therefore, Rahim's age as a percentage of Ram's age is$\\frac{11}{10}\\times100=110\\%$.",
+    "explanation": "Let Ram's age be$10$years and Rahim's age be$11$years. Therefore, Rahim's age as a percentage of Ram's age is$frac{11}{10}\\times100=110\\%$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2022,32 +2022,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Average Speed",
     "difficulty": "Medium",
-    "question": "Gautam travels\\\\$160\\\\$km at\\\\$32\\\\$km/h and returns at\\\\$40\\\\$km/h. What is his average speed for the entire journey?",
+    "question": "Gautam travels$160$km at$32$km/h and returns at$40$km/h. What is his average speed for the entire journey?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$72\\\\$km/h",
+        "text": "$72$km/h",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$71.11\\\\$km/h",
+        "text": "$71.11$km/h",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$36\\\\$km/h",
+        "text": "$36$km/h",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$35.55\\\\$km/h",
+        "text": "$35.55$km/h",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Time for onward journey$=\\frac{160}{32}=5\\\\$hours. Time for return journey$=\\frac{160}{40}=4\\\\$hours. Total distance$=320\\\\$km and total time$=9\\\\$hours. Hence, average speed\\$=\\frac{320}{9}=35.55\\\\$km/h.",
+    "explanation": "Time for onward journey$=\\frac{160}{32}=5$hours. Time for return journey$=\\frac{160}{40}=4$hours. Total distance$=320$km and total time$=9$hours. Hence, average speed$=\\frac{320}{9}=35.55$km/h.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2058,32 +2058,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Indices",
     "difficulty": "Hard",
-    "question": "If\\\\$3^x=2\\\\$, then the value of\\\\$27^{x}-54^{x+2}-36^{x}-11\\\\$is",
+    "question": "If$3^x=2$, then the value of$27^{x}-54^{x+2}-36^{x}-11$is",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$\\frac{3}{8}\\\\$",
+        "text": "$frac{3}{8}$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$\\frac{5}{8}\\\\$",
+        "text": "$frac{5}{8}$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$\\frac{3}{12}\\\\$",
+        "text": "$frac{3}{12}$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$\\frac{5}{12}\\\\$",
+        "text": "$frac{5}{12}$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Using\\\\$3^x=2\\\\$, rewrite every exponential term in powers of\\\\$2\\\\$and simplify the given expression. After simplification, the value obtained is$\\frac{5}{12}$.",
+    "explanation": "Using$3^x=2$, rewrite every exponential term in powers of$2$and simplify the given expression. After simplification, the value obtained is$frac{5}{12}$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2094,7 +2094,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Algebraic Identities",
     "difficulty": "Medium",
-    "question": "If$a+b+c=6\\\\$and$ab+bc+ca=11\\\\$, then find the value of$bc(b+c)+ca(c+a)+ab(a+b)+3abc$.",
+    "question": "If$a+b+c=6$and$ab+bc+ca=11$, then find the value of$bc(b+c)+ca(c+a)+ab(a+b)+3abc$.",
     "questionImage": null,
     "options": [
       {
@@ -2119,7 +2119,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Using the identity$bc(b+c)+ca(c+a)+ab(a+b)+3abc=(a+b+c)(ab+bc+ca)$, substitute the given values:\\\\$6\\times11=66\\\\$.",
+    "explanation": "Using the identity$bc(b+c)+ca(c+a)+ab(a+b)+3abc=(a+b+c)(ab+bc+ca)$, substitute the given values:$6\\times11=66$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2130,32 +2130,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Triangles",
     "difficulty": "Easy",
-    "question": "If the angles of a triangle are in the ratio$$\\\\$\\\\$$2:3$\\\\$\\\\$$$:4\\\\$, then the difference between the greatest angle and the smallest angle is",
+    "question": "If the angles of a triangle are in the ratio$2:3$:4$, then the difference between the greatest angle and the smallest angle is",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$20^\\circ\\$",
+        "text": "$20^\\circ$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$30^\\circ\\$",
+        "text": "$30^\\circ$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$40^\\circ\\$",
+        "text": "$40^\\circ$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$50^\\circ\\$",
+        "text": "$50^\\circ$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Let the angles be\\\\$2x$,\\\\$3x$and\\\\$4x$. Then\\\\$2x+3x+4x=180^\\circ$, giving\\\\$9x=180^\\circ$and$x=20^\\circ$. Hence, the required difference is\\\\$4x-2x=2x=40^\\circ$.",
+    "explanation": "Let the angles be$2x$,$3x$and$4x$. Then$2x+3x+4x=180^\\circ$, giving$9x=180^\\circ$and$x=20^\\circ$. Hence, the required difference is$4x-2x=2x=40^\\circ$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2166,7 +2166,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Geometry",
     "difficulty": "Medium",
-    "question": "In$\\triangle ABC$,$\\angle A=90^\\circ$,$AD \\perp BC$and$AD=BD=2\\\\$cm. The length of$CD\\$is",
+    "question": "In$triangle ABC$,$angle A=90^\\circ$,$AD \\perp BC$and$AD=BD=2$cm. The length of$CD$is",
     "questionImage": "test2_q61.png",
     "options": [
       {
@@ -2191,7 +2191,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Using the property of a right triangle,$AD^2=BD\\times CD$. Given$AD=2\\\\$cm and$BD=2\\\\$cm, we get\\\\$2^2=2\\times CD$. Hence,$CD=2\\\\$cm.",
+    "explanation": "Using the property of a right triangle,$AD^2=BD\\times CD$. Given$AD=2$cm and$BD=2$cm, we get$2^2=2\\times CD$. Hence,$CD=2$cm.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2202,32 +2202,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Trigonometry",
     "difficulty": "Easy",
-    "question": "If$\\tan45^\\circ=\\cot\\theta$, then the value of$\\theta$, in radians, is",
+    "question": "If$tan45^\\circ=\\cot\\theta$, then the value of$theta$, in radians, is",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$\\pi\\\\$",
+        "text": "$pi$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$\\frac{\\pi}{9}\\\\$",
+        "text": "$frac{\\pi}{9}$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$\\frac{\\pi}{2}\\\\$",
+        "text": "$frac{\\pi}{2}$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$\\frac{\\pi}{4}\\\\$",
+        "text": "$frac{\\pi}{4}$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Since$\\tan45^\\circ=1\\\\$, we have$\\cot\\theta=1\\\\$. Therefore,$\\theta=45^\\circ=\\frac{\\pi}{4}$radians.",
+    "explanation": "Since$tan45^\\circ=1$, we have$cot\\theta=1$. Therefore,$theta=45^\\circ=\\frac{\\pi}{4}$radians.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2263,7 +2263,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Factor out\\\\$2^{51}$:\\\\$2^{51}$$$$$(1+2+4+8+16)=2$\\\\$\\\\$$\\$^{51}\\times31\\\\$. Since\\\\$124=4\\times31\\\\$, the expression is divisible by\\\\$124\\\\$.",
+    "explanation": "Factor out$2^{51}$:$2^{51}$(1+2+4+8+16)=2$^{51}\\times31$. Since$124=4\\times31$, the expression is divisible by$124$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2274,7 +2274,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Average",
     "difficulty": "Easy",
-    "question": "The average of\\\\$12\\\\$numbers is\\\\$9\\\\$. If each number is multiplied by\\\\$2\\\\$and then increased by\\\\$3\\\\$, what will be the average of the new set of numbers?",
+    "question": "The average of$12$numbers is$9$. If each number is multiplied by$2$and then increased by$3$, what will be the average of the new set of numbers?",
     "questionImage": null,
     "options": [
       {
@@ -2299,7 +2299,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "When every observation is transformed using\\\\$2x+3\\\\$, the average also transforms the same way. Hence, new average$=2\\times$$\\\\$\\\\$$9+3=21$\\\\$\\\\$$\\$.",
+    "explanation": "When every observation is transformed using$2x+3$, the average also transforms the same way. Hence, new average$=2\\times$9+3=21$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2310,7 +2310,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Surds",
     "difficulty": "Hard",
-    "question": "If$\\left(a+\\frac{1}{a}\\right)=3\\\\$, then the value of$a^6-\\frac{1}{a^6}\\$is",
+    "question": "If$left(a+\\frac{1}{a}\\right)=3$, then the value of$a^6-\\frac{1}{a^6}$is",
     "questionImage": null,
     "options": [
       {
@@ -2335,7 +2335,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Using the given relation$a+\\frac{1}{a}=3\\\\$, we obtain$a\\times\\frac{1}{a}=1\\\\$and simplify the required expression using standard identities. The expression evaluates to\\\\$0\\\\$.",
+    "explanation": "Using the given relation$a+\\frac{1}{a}=3$, we obtain$a\\times\\frac{1}{a}=1$and simplify the required expression using standard identities. The expression evaluates to$0$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2346,32 +2346,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Surds",
     "difficulty": "Hard",
-    "question": "If$\\sqrt{2+x}+\\sqrt{2-x}=2\\\\$, then the value of$\\sqrt{2+x}-\\sqrt{2-x}\\$is",
+    "question": "If$sqrt{2+x}+\\sqrt{2-x}=2$, then the value of$sqrt{2+x}-\\sqrt{2-x}$is",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$\\frac{4}{5}\\\\$",
+        "text": "$frac{4}{5}$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$\\frac{3}{5}\\\\$",
+        "text": "$frac{3}{5}$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$\\frac{8}{5}\\\\$",
+        "text": "$frac{8}{5}$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$\\frac{1}{5}\\\\$",
+        "text": "$frac{1}{5}$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Let$a=\\sqrt{2+x}$and$b=\\sqrt{2-x}$. Given$a+b=2\\\\$. Using$(a+b)^2=4+x+2\\sqrt{4-x^2}=4\\\\$, we obtain$\\sqrt{4-x^2}=0\\\\$, which gives the required value after simplifying$(a-b)^2=(a+b)^$$\\\\$\\\\$$2-4$\\\\$\\\\$$$ab=\\frac{64}{25}$. Hence,$a-b=\\frac{8}{5}\\$.",
+    "explanation": "Let$a=\\sqrt{2+x}$and$b=\\sqrt{2-x}$. Given$a+b=2$. Using$(a+b)^2=4+x+2\\sqrt{4-x^2}=4$, we obtain$sqrt{4-x^2}=0$, which gives the required value after simplifying$(a-b)^2=(a+b)^$2-4$ab=\\frac{64}{25}$. Hence,$a-b=\\frac{8}{5}$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2382,7 +2382,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Similar Triangles",
     "difficulty": "Easy",
-    "question": "The perimeters of two similar triangles$\\triangle ABC$and$\\triangle PQR$are\\\\$36\\\\$cm and\\\\$24\\\\$cm respectively. If$PQ=10\\\\$cm, then the length of$AB\\$is",
+    "question": "The perimeters of two similar triangles$triangle ABC$and$triangle PQR$are$36$cm and$24$cm respectively. If$PQ=10$cm, then the length of$AB$is",
     "questionImage": null,
     "options": [
       {
@@ -2407,7 +2407,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "For similar triangles, the ratio of corresponding sides equals the ratio of their perimeters.$\\frac{AB}{PQ}=\\frac{36}{24}=\\frac{3}{2}$Therefore,\\$AB=10\\times\\frac{3}{2}=15\\\\$cm.",
+    "explanation": "For similar triangles, the ratio of corresponding sides equals the ratio of their perimeters.$frac{AB}{PQ}=\\frac{36}{24}=\\frac{3}{2}$Therefore,$AB=10\\times\\frac{3}{2}=15$cm.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2418,32 +2418,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Triangles",
     "difficulty": "Easy",
-    "question": "In a triangle$ABC$,$AB=8\\\\$cm,$AC=10\\\\$cm and$\\angle B=90^\\circ$. Then the area of$\\triangle ABC$is",
+    "question": "In a triangle$ABC$,$AB=8$cm,$AC=10$cm and$angle B=90^\\circ$. Then the area of$triangle ABC$is",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$49\\text{ sq.cm}\\$",
+        "text": "$49\\text{ sq.cm}$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$36\\text{ sq.cm}\\$",
+        "text": "$36\\text{ sq.cm}$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$25\\text{ sq.cm}\\$",
+        "text": "$25\\text{ sq.cm}$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$24\\text{ sq.cm}\\$",
+        "text": "$24\\text{ sq.cm}$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Since$\\angle B=90^\\circ$,$AC$is the hypotenuse.\n\nUsing Pythagoras:$BC=\\sqrt{10^$$\\\\$\\\\$$2-8$\\\\$\\\\$$$^2}=\\sqrt{$$\\\\$\\\\$$100-64$\\\\$\\\\$$$}=6\\\\$cm.\n\nArea of the right triangle:$=\\frac{1}{2}\\times8\\times6=24\\text{ sq.cm}\\$.",
+    "explanation": "Since$angle B=90^\\circ$,$AC$is the hypotenuse.\n\nUsing Pythagoras:$BC=\\sqrt{10^$2-8$^2}=\\sqrt{$100-64$}=6$cm.\n\nArea of the right triangle:$=\\frac{1}{2}\\times8\\times6=24\\text{ sq.cm}$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2454,32 +2454,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Trigonometry",
     "difficulty": "Medium",
-    "question": "In$\\triangle ABC$, if$\\sin\\left(\\frac{A+B}{2}\\right)=\\frac{\\sqrt{3}}{2}$, then the value of$\\sin\\left(\\frac{C}{2}\\right)$is",
+    "question": "In$triangle ABC$, if$sin\\left(\\frac{A+B}{2}\\right)=\\frac{\\sqrt{3}}{2}$, then the value of$sin\\left(\\frac{C}{2}\\right)$is",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$\\frac{\\sqrt{3}}{2}\\\\$",
+        "text": "$frac{\\sqrt{3}}{2}$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$\\frac{\\sqrt{2}}{2}\\\\$",
+        "text": "$frac{\\sqrt{2}}{2}$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$\\frac{1}{2}\\\\$",
+        "text": "$frac{1}{2}$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$\\frac{\\sqrt{3}}{3}\\\\$",
+        "text": "$frac{\\sqrt{3}}{3}$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Since$A+B+C=180^\\circ$, we have$\\frac{A+B}{2}=90^\\circ-\\frac{C}{2}$. Therefore,$\\sin\\left(90^\\circ-\\frac{C}{2}\\right)=\\cos\\left(\\frac{C}{2}\\right)=\\frac{\\sqrt{3}}{2}$.\n\nHence,$\\frac{C}{2}=30^\\circ$and$\\sin\\left(\\frac{C}{2}\\right)=\\sin30^\\circ=\\frac{1}{2}$.",
+    "explanation": "Since$A+B+C=180^\\circ$, we have$frac{A+B}{2}=90^\\circ-\\frac{C}{2}$. Therefore,$sin\\left(90^\\circ-\\frac{C}{2}\\right)=\\cos\\left(\\frac{C}{2}\\right)=\\frac{\\sqrt{3}}{2}$.\n\nHence,$frac{C}{2}=30^\\circ$and$sin\\left(\\frac{C}{2}\\right)=\\sin30^\\circ=\\frac{1}{2}$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2490,7 +2490,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Compound Interest",
     "difficulty": "Easy",
-    "question": "The compound interest on Rs.\\\\$64,000\\\\$for\\\\$3\\\\$years, compounded annually at\\\\$7.5\\%\\$per annum, is",
+    "question": "The compound interest on Rs.$64,000$for$3$years, compounded annually at$7.5\\%$per annum, is",
     "questionImage": null,
     "options": [
       {
@@ -2515,7 +2515,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Using the compound amount formula,$A=P\\left(1+\\frac{r}{100}\\right)^n$$=64000\\left(1+\\frac{7.5}{100}\\right)^3=64000(1.075)^3=79,507\\\\$.\n\nTherefore, compound interest$=79,$$\\\\$\\\\$$507-64$\\\\$\\\\$$$,000=15,507\\\\$.",
+    "explanation": "Using the compound amount formula,$A=P\\left(1+\\frac{r}{100}\\right)^n$=64000\\left(1+\\frac{7.5}{100}\\right)^3=64000(1.075)^3=79,507$.\n\nTherefore, compound interest$=79,$507-64$,000=15,507$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2526,7 +2526,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Heights and Distances",
     "difficulty": "Medium",
-    "question": "The angles of elevation of the top of a temple, from the foot and the top of a building\\\\$30\\\\$m high, are\\\\$60^\\circ$and\\\\$30^\\circ$respectively. Then the height of the temple is",
+    "question": "The angles of elevation of the top of a temple, from the foot and the top of a building$30$m high, are$60^\\circ$and$30^\\circ$respectively. Then the height of the temple is",
     "questionImage": "test2_q71.png",
     "options": [
       {
@@ -2551,7 +2551,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Let the horizontal distance between the building and the temple be$x$m. Using$\\tan60^\\circ$and$\\tan30^\\circ$in the two right triangles,$\\tan60^\\circ=\\frac{x+30}{y}$and$\\tan30^\\circ=\\frac{x}{y}$.\n\nSubstituting the second equation into the first gives\\\\$2x=30\\\\$, so$x=15\\\\$m. Therefore, the height of the temple is$$\\\\$\\\\$$15+30=45$\\\\$\\\\$$\\$m.",
+    "explanation": "Let the horizontal distance between the building and the temple be$x$m. Using$tan60^\\circ$and$tan30^\\circ$in the two right triangles,$tan60^\\circ=\\frac{x+30}{y}$and$tan30^\\circ=\\frac{x}{y}$.\n\nSubstituting the second equation into the first gives$2x=30$, so$x=15$m. Therefore, the height of the temple is$15+30=45$m.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2562,7 +2562,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Pie Chart",
     "difficulty": "Easy",
-    "question": "Study the given pie chart and answer the following question.\n\nIf the miscellaneous charges are Rs.\\\\$6000\\\\$, then the advertisement charges are",
+    "question": "Study the given pie chart and answer the following question.\n\nIf the miscellaneous charges are Rs.$6000$, then the advertisement charges are",
     "questionImage": "test2_q72.png",
     "options": [
       {
@@ -2587,7 +2587,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Let the total cost be Rs.\\\\$100x$. Miscellaneous charges are\\\\$4\\%$of the total, so\\\\$4x=6000\\\\$, giving$x=1500\\\\$. Advertisement charges are\\\\$18\\%$of the total, i.e.,\\\\$18x=18\\times1500=27,000\\\\$.",
+    "explanation": "Let the total cost be Rs.$100x$. Miscellaneous charges are$4\\%$of the total, so$4x=6000$, giving$x=1500$. Advertisement charges are$18\\%$of the total, i.e.,$18x=18\\times1500=27,000$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2603,27 +2603,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$72^\\circ\\$",
+        "text": "$72^\\circ$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$61.2^\\circ\\$",
+        "text": "$61.2^\\circ$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$60^\\circ\\$",
+        "text": "$60^\\circ$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$54.8^\\circ\\$",
+        "text": "$54.8^\\circ$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Printing charges constitute\\\\$35\\%$and advertisement charges constitute\\\\$18\\%$of the total. Their difference is\\\\$17\\%$. Hence, the difference in central angles is$\\frac{17}{100}\\times360^\\circ=61.2^\\circ\\$.",
+    "explanation": "Printing charges constitute$35\\%$and advertisement charges constitute$18\\%$of the total. Their difference is$17\\%$. Hence, the difference in central angles is$frac{17}{100}\\times360^\\circ=61.2^\\circ$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2639,27 +2639,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$22.5^\\circ\\$",
+        "text": "$22.5^\\circ$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$54.8^\\circ\\$",
+        "text": "$54.8^\\circ$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$36^\\circ\\$",
+        "text": "$36^\\circ$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$16^\\circ\\$",
+        "text": "$16^\\circ$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "The percentage allotted to the cost of paper is\\\\$10\\%$. Therefore, the corresponding central angle is$\\frac{10}{100}\\times360^\\circ=36^\\circ\\$.",
+    "explanation": "The percentage allotted to the cost of paper is$10\\%$. Therefore, the corresponding central angle is$frac{10}{100}\\times360^\\circ=36^\\circ$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -2675,27 +2675,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$$\\\\$\\\\$$5:6$\\\\$\\\\$$\\\\$",
+        "text": "$5:6$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$$\\\\$\\\\$$5:8$\\\\$\\\\$$\\\\$",
+        "text": "$5:8$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$$\\\\$\\\\$$6:5$\\\\$\\\\$$\\\\$",
+        "text": "$6:5$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$$\\\\$\\\\$$8:13$\\\\$\\\\$$\\\\$",
+        "text": "$8:13$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Royalty accounts for\\\\$15\\%$of the total cost, while binder's charges account for\\\\$18\\%$. Therefore, the required ratio is$$\\\\$\\\\$$15:18$\\\\$\\\\$$$=$$\\\\$\\\\$$5:6$\\\\$\\\\$$$.",
+    "explanation": "Royalty accounts for$15\\%$of the total cost, while binder's charges account for$18\\%$. Therefore, the required ratio is$15:18$=$5:6$.",
     "marks": 2,
     "negativeMarks": 0.5
   },

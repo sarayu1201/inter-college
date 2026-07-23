@@ -1241,32 +1241,32 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$35\\\\$",
+        "text": "$35$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$48\\\\$",
+        "text": "$48$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$37\\\\$",
+        "text": "$37$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$40\\\\$",
+        "text": "$40$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$38\\\\$",
+        "text": "$38$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 8, Average age = 35 years.\n2. Total age of 8 friends = \\\\$8 \\times 35 = 280\\\\$ years.\n3. After one friend leaves, remaining friends = 7, New average age = 34.29 years.\n4. Total age of remaining 7 friends = \\\\$7 \\times 34.29 \\approx 240\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$280 - 240 = 40$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$40\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 8, Average age = 35 years.\n2. Total age of 8 friends = $8 \\times 35 = 280$ years.\n3. After one friend leaves, remaining friends = 7, New average age = 34.29 years.\n4. Total age of remaining 7 friends = $7 \\times 34.29 \\approx 240$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = $280 - 240 = 40$ years.\nHence, the correct answer is $40$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1307,7 +1307,7 @@
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 1100, Profit Percentage = 10%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$1100 = x \\\\times (1 + \\\\frac{10}{100}) \\Rightarrow 1100 = x \\\\times \\\\frac{110}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{1100 \\\\times 100}{110} = 1000\\\\$.\nHence, the Cost Price of the book is Rs. 1000.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 1100, Profit Percentage = 10%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $1100 = x \\\\times (1 + \\\\frac{10}{100}) \\Rightarrow 1100 = x \\\\times \\\\frac{110}{100}$ 5. Solve for $x$: $x = \\\\frac{1100 \\\\times 100}{110} = 1000$.\nHence, the Cost Price of the book is Rs. 1000.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1323,32 +1323,32 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$42\\\\$",
+        "text": "$42$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$45\\\\$",
+        "text": "$45$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$49\\\\$",
+        "text": "$49$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$52\\\\$",
+        "text": "$52$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$47\\\\$",
+        "text": "$47$",
         "image": null
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 8, Average age = 32 years.\n2. Total age of 8 friends = \\\\$8 \\times 32 = 256\\\\$ years.\n3. After one friend leaves, remaining friends = 7, New average age = 29.86 years.\n4. Total age of remaining 7 friends = \\\\$7 \\times 29.86 \\approx 209\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$256 - 209 = 47$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$47\\\\$.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 8, Average age = 32 years.\n2. Total age of 8 friends = $8 \\times 32 = 256$ years.\n3. After one friend leaves, remaining friends = 7, New average age = 29.86 years.\n4. Total age of remaining 7 friends = $7 \\times 29.86 \\approx 209$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = $256 - 209 = 47$ years.\nHence, the correct answer is $47$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1389,7 +1389,7 @@
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 260, Profit Percentage = 30%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$260 = x \\\\times (1 + \\\\frac{30}{100}) \\Rightarrow 260 = x \\\\times \\\\frac{130}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{260 \\\\times 100}{130} = 200\\\\$.\nHence, the Cost Price of the book is Rs. 200.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 260, Profit Percentage = 30%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $260 = x \\\\times (1 + \\\\frac{30}{100}) \\Rightarrow 260 = x \\\\times \\\\frac{130}{100}$ 5. Solve for $x$: $x = \\\\frac{260 \\\\times 100}{130} = 200$.\nHence, the Cost Price of the book is Rs. 200.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1400,37 +1400,37 @@
     "subject": "Quantitative Aptitude",
     "topic": "Simplification",
     "difficulty": "Easy",
-    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$19 \\times \\\\$$\\\\$\\\\$$13 + 157 - ? = 378$\\\\$\\\\$$\\$\\\\$",
+    "question": "What value will come in place of question mark (?) in the following equation?\n $19 \\times $13 + 157 - ? = 378$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$31\\\\$",
+        "text": "$31$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$26\\\\$",
+        "text": "$26$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$21\\\\$",
+        "text": "$21$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$27\\\\$",
+        "text": "$27$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$25\\\\$",
+        "text": "$25$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$19 \\times \\\\$$\\\\$\\\\$$13 + 157$\\\\$\\\\$$\\\\$ - x = 378\\\\$ 3. Calculate: \\\\$19 \\times 13 = 247\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$247 + 157$\\\\$\\\\$$\\\\$ - x = 378 \\Rightarrow 404 - x = 378\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$404 - 378 = 26$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$26\\\\$.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Let the unknown value be $x$.\n2. The given equation is: $19 \\times $13 + 157$ - x = 378$ 3. Calculate: $19 \\times 13 = 247$ 4. The equation becomes: $247 + 157$ - x = 378 \\Rightarrow 404 - x = 378$ 5. Solve for $x$: $x = $404 - 378 = 26$.\nHence, the correct answer is $26$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1441,37 +1441,37 @@
     "subject": "Quantitative Aptitude",
     "topic": "Simplification",
     "difficulty": "Easy",
-    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$24 \\times \\\\$$\\\\$\\\\$$9 + 50 - ? = 250$\\\\$\\\\$$\\$\\\\$",
+    "question": "What value will come in place of question mark (?) in the following equation?\n $24 \\times $9 + 50 - ? = 250$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$16\\\\$",
+        "text": "$16$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$17\\\\$",
+        "text": "$17$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$15\\\\$",
+        "text": "$15$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$11\\\\$",
+        "text": "$11$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$14\\\\$",
+        "text": "$14$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$24 \\times \\\\$$\\\\$\\\\$$9 + 50$\\\\$\\\\$$\\\\$ - x = 250\\\\$ 3. Calculate: \\\\$24 \\times 9 = 216\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$216 + 50$\\\\$\\\\$$\\\\$ - x = 250 \\Rightarrow 266 - x = 250\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$266 - 250 = 16$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$16\\\\$.",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the unknown value be $x$.\n2. The given equation is: $24 \\times $9 + 50$ - x = 250$ 3. Calculate: $24 \\times 9 = 216$ 4. The equation becomes: $216 + 50$ - x = 250 \\Rightarrow 266 - x = 250$ 5. Solve for $x$: $x = $266 - 250 = 16$.\nHence, the correct answer is $16$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1487,32 +1487,32 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$35\\\\$",
+        "text": "$35$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$37\\\\$",
+        "text": "$37$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$40\\\\$",
+        "text": "$40$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$33\\\\$",
+        "text": "$33$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$30\\\\$",
+        "text": "$30$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 9, Average age = 35 years.\n2. Total age of 9 friends = \\\\$9 \\times 35 = 315\\\\$ years.\n3. After one friend leaves, remaining friends = 8, New average age = 35.0 years.\n4. Total age of remaining 8 friends = \\\\$8 \\times 35.0 \\approx 280\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$315 - 280 = 35$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$35\\\\$.",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 9, Average age = 35 years.\n2. Total age of 9 friends = $9 \\times 35 = 315$ years.\n3. After one friend leaves, remaining friends = 8, New average age = 35.0 years.\n4. Total age of remaining 8 friends = $8 \\times 35.0 \\approx 280$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = $315 - 280 = 35$ years.\nHence, the correct answer is $35$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1553,7 +1553,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 1150, Profit Percentage = 15%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$1150 = x \\\\times (1 + \\\\frac{15}{100}) \\Rightarrow 1150 = x \\\\times \\\\frac{115}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{1150 \\\\times 100}{115} = 1000\\\\$.\nHence, the Cost Price of the book is Rs. 1000.",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 1150, Profit Percentage = 15%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $1150 = x \\\\times (1 + \\\\frac{15}{100}) \\Rightarrow 1150 = x \\\\times \\\\frac{115}{100}$ 5. Solve for $x$: $x = \\\\frac{1150 \\\\times 100}{115} = 1000$.\nHence, the Cost Price of the book is Rs. 1000.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1594,7 +1594,7 @@
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 480, Profit Percentage = 20%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$480 = x \\\\times (1 + \\\\frac{20}{100}) \\Rightarrow 480 = x \\\\times \\\\frac{120}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{480 \\\\times 100}{120} = 400\\\\$.\nHence, the Cost Price of the book is Rs. 400.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 480, Profit Percentage = 20%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $480 = x \\\\times (1 + \\\\frac{20}{100}) \\Rightarrow 480 = x \\\\times \\\\frac{120}{100}$ 5. Solve for $x$: $x = \\\\frac{480 \\\\times 100}{120} = 400$.\nHence, the Cost Price of the book is Rs. 400.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1605,37 +1605,37 @@
     "subject": "Quantitative Aptitude",
     "topic": "Simplification",
     "difficulty": "Easy",
-    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$20 \\times \\\\$$\\\\$\\\\$$9 + 114 - ? = 272$\\\\$\\\\$$\\$\\\\$",
+    "question": "What value will come in place of question mark (?) in the following equation?\n $20 \\times $9 + 114 - ? = 272$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$27\\\\$",
+        "text": "$27$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$20\\\\$",
+        "text": "$20$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$24\\\\$",
+        "text": "$24$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$21\\\\$",
+        "text": "$21$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$22\\\\$",
+        "text": "$22$",
         "image": null
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$20 \\times \\\\$$\\\\$\\\\$$9 + 114$\\\\$\\\\$$\\\\$ - x = 272\\\\$ 3. Calculate: \\\\$20 \\times 9 = 180\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$180 + 114$\\\\$\\\\$$\\\\$ - x = 272 \\Rightarrow 294 - x = 272\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$294 - 272 = 22$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$22\\\\$.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the unknown value be $x$.\n2. The given equation is: $20 \\times $9 + 114$ - x = 272$ 3. Calculate: $20 \\times 9 = 180$ 4. The equation becomes: $180 + 114$ - x = 272 \\Rightarrow 294 - x = 272$ 5. Solve for $x$: $x = $294 - 272 = 22$.\nHence, the correct answer is $22$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1651,32 +1651,32 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$28\\\\$",
+        "text": "$28$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$35\\\\$",
+        "text": "$35$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$41\\\\$",
+        "text": "$41$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$33\\\\$",
+        "text": "$33$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$30\\\\$",
+        "text": "$30$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 6, Average age = 37 years.\n2. Total age of 6 friends = \\\\$6 \\times 37 = 222\\\\$ years.\n3. After one friend leaves, remaining friends = 5, New average age = 37.8 years.\n4. Total age of remaining 5 friends = \\\\$5 \\times 37.8 \\approx 189\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$222 - 189 = 33$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$33\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 6, Average age = 37 years.\n2. Total age of 6 friends = $6 \\times 37 = 222$ years.\n3. After one friend leaves, remaining friends = 5, New average age = 37.8 years.\n4. Total age of remaining 5 friends = $5 \\times 37.8 \\approx 189$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = $222 - 189 = 33$ years.\nHence, the correct answer is $33$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1717,7 +1717,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 575, Profit Percentage = 15%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$575 = x \\\\times (1 + \\\\frac{15}{100}) \\Rightarrow 575 = x \\\\times \\\\frac{115}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{575 \\\\times 100}{115} = 500\\\\$.\nHence, the Cost Price of the book is Rs. 500.",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 575, Profit Percentage = 15%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $575 = x \\\\times (1 + \\\\frac{15}{100}) \\Rightarrow 575 = x \\\\times \\\\frac{115}{100}$ 5. Solve for $x$: $x = \\\\frac{575 \\\\times 100}{115} = 500$.\nHence, the Cost Price of the book is Rs. 500.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1728,37 +1728,37 @@
     "subject": "Quantitative Aptitude",
     "topic": "Simplification",
     "difficulty": "Easy",
-    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$13 \\times \\\\$$\\\\$\\\\$$13 + 114 - ? = 265$\\\\$\\\\$$\\$\\\\$",
+    "question": "What value will come in place of question mark (?) in the following equation?\n $13 \\times $13 + 114 - ? = 265$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$13\\\\$",
+        "text": "$13$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$20\\\\$",
+        "text": "$20$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$28\\\\$",
+        "text": "$28$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$18\\\\$",
+        "text": "$18$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$19\\\\$",
+        "text": "$19$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$13 \\times \\\\$$\\\\$\\\\$$13 + 114$\\\\$\\\\$$\\\\$ - x = 265\\\\$ 3. Calculate: \\\\$13 \\times 13 = 169\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$169 + 114$\\\\$\\\\$$\\\\$ - x = 265 \\Rightarrow 283 - x = 265\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$283 - 265 = 18$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$18\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Let the unknown value be $x$.\n2. The given equation is: $13 \\times $13 + 114$ - x = 265$ 3. Calculate: $13 \\times 13 = 169$ 4. The equation becomes: $169 + 114$ - x = 265 \\Rightarrow 283 - x = 265$ 5. Solve for $x$: $x = $283 - 265 = 18$.\nHence, the correct answer is $18$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1769,37 +1769,37 @@
     "subject": "Quantitative Aptitude",
     "topic": "Simplification",
     "difficulty": "Easy",
-    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$24 \\times \\\\$$\\\\$\\\\$$10 + 112 - ? = 328$\\\\$\\\\$$\\$\\\\$",
+    "question": "What value will come in place of question mark (?) in the following equation?\n $24 \\times $10 + 112 - ? = 328$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$24\\\\$",
+        "text": "$24$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$23\\\\$",
+        "text": "$23$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$26\\\\$",
+        "text": "$26$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$29\\\\$",
+        "text": "$29$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$19\\\\$",
+        "text": "$19$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$24 \\times \\\\$$\\\\$\\\\$$10 + 112$\\\\$\\\\$$\\\\$ - x = 328\\\\$ 3. Calculate: \\\\$24 \\times 10 = 240\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$240 + 112$\\\\$\\\\$$\\\\$ - x = 328 \\Rightarrow 352 - x = 328\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$352 - 328 = 24$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$24\\\\$.",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the unknown value be $x$.\n2. The given equation is: $24 \\times $10 + 112$ - x = 328$ 3. Calculate: $24 \\times 10 = 240$ 4. The equation becomes: $240 + 112$ - x = 328 \\Rightarrow 352 - x = 328$ 5. Solve for $x$: $x = $352 - 328 = 24$.\nHence, the correct answer is $24$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1815,32 +1815,32 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$29\\\\$",
+        "text": "$29$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$35\\\\$",
+        "text": "$35$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$32\\\\$",
+        "text": "$32$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$30\\\\$",
+        "text": "$30$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$37\\\\$",
+        "text": "$37$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 6, Average age = 24 years.\n2. Total age of 6 friends = \\\\$6 \\times 24 = 144\\\\$ years.\n3. After one friend leaves, remaining friends = 5, New average age = 22.4 years.\n4. Total age of remaining 5 friends = \\\\$5 \\times 22.4 \\approx 112\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$144 - 112 = 32$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$32\\\\$.",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 6, Average age = 24 years.\n2. Total age of 6 friends = $6 \\times 24 = 144$ years.\n3. After one friend leaves, remaining friends = 5, New average age = 22.4 years.\n4. Total age of remaining 5 friends = $5 \\times 22.4 \\approx 112$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = $144 - 112 = 32$ years.\nHence, the correct answer is $32$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1856,32 +1856,32 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$30\\\\$",
+        "text": "$30$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$29\\\\$",
+        "text": "$29$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$40\\\\$",
+        "text": "$40$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$35\\\\$",
+        "text": "$35$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$32\\\\$",
+        "text": "$32$",
         "image": null
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 10, Average age = 32 years.\n2. Total age of 10 friends = \\\\$10 \\times 32 = 320\\\\$ years.\n3. After one friend leaves, remaining friends = 9, New average age = 32.0 years.\n4. Total age of remaining 9 friends = \\\\$9 \\times 32.0 \\approx 288\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$320 - 288 = 32$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$32\\\\$.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 10, Average age = 32 years.\n2. Total age of 10 friends = $10 \\times 32 = 320$ years.\n3. After one friend leaves, remaining friends = 9, New average age = 32.0 years.\n4. Total age of remaining 9 friends = $9 \\times 32.0 \\approx 288$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = $320 - 288 = 32$ years.\nHence, the correct answer is $32$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1922,7 +1922,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 780, Profit Percentage = 30%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$780 = x \\\\times (1 + \\\\frac{30}{100}) \\Rightarrow 780 = x \\\\times \\\\frac{130}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{780 \\\\times 100}{130} = 600\\\\$.\nHence, the Cost Price of the book is Rs. 600.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 780, Profit Percentage = 30%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $780 = x \\\\times (1 + \\\\frac{30}{100}) \\Rightarrow 780 = x \\\\times \\\\frac{130}{100}$ 5. Solve for $x$: $x = \\\\frac{780 \\\\times 100}{130} = 600$.\nHence, the Cost Price of the book is Rs. 600.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1963,7 +1963,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 240, Profit Percentage = 20%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$240 = x \\\\times (1 + \\\\frac{20}{100}) \\Rightarrow 240 = x \\\\times \\\\frac{120}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{240 \\\\times 100}{120} = 200\\\\$.\nHence, the Cost Price of the book is Rs. 200.",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 240, Profit Percentage = 20%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $240 = x \\\\times (1 + \\\\frac{20}{100}) \\Rightarrow 240 = x \\\\times \\\\frac{120}{100}$ 5. Solve for $x$: $x = \\\\frac{240 \\\\times 100}{120} = 200$.\nHence, the Cost Price of the book is Rs. 200.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -1979,32 +1979,32 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$18\\\\$",
+        "text": "$18$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$28\\\\$",
+        "text": "$28$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$26\\\\$",
+        "text": "$26$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$23\\\\$",
+        "text": "$23$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$21\\\\$",
+        "text": "$21$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 10, Average age = 38 years.\n2. Total age of 10 friends = \\\\$10 \\times 38 = 380\\\\$ years.\n3. After one friend leaves, remaining friends = 9, New average age = 39.67 years.\n4. Total age of remaining 9 friends = \\\\$9 \\times 39.67 \\approx 357\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$380 - 357 = 23$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$23\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 10, Average age = 38 years.\n2. Total age of 10 friends = $10 \\times 38 = 380$ years.\n3. After one friend leaves, remaining friends = 9, New average age = 39.67 years.\n4. Total age of remaining 9 friends = $9 \\times 39.67 \\approx 357$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = $380 - 357 = 23$ years.\nHence, the correct answer is $23$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2045,7 +2045,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 880, Profit Percentage = 10%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$880 = x \\\\times (1 + \\\\frac{10}{100}) \\Rightarrow 880 = x \\\\times \\\\frac{110}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{880 \\\\times 100}{110} = 800\\\\$.\nHence, the Cost Price of the book is Rs. 800.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 880, Profit Percentage = 10%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $880 = x \\\\times (1 + \\\\frac{10}{100}) \\Rightarrow 880 = x \\\\times \\\\frac{110}{100}$ 5. Solve for $x$: $x = \\\\frac{880 \\\\times 100}{110} = 800$.\nHence, the Cost Price of the book is Rs. 800.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2086,7 +2086,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 660, Profit Percentage = 10%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$660 = x \\\\times (1 + \\\\frac{10}{100}) \\Rightarrow 660 = x \\\\times \\\\frac{110}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{660 \\\\times 100}{110} = 600\\\\$.\nHence, the Cost Price of the book is Rs. 600.",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 660, Profit Percentage = 10%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $660 = x \\\\times (1 + \\\\frac{10}{100}) \\Rightarrow 660 = x \\\\times \\\\frac{110}{100}$ 5. Solve for $x$: $x = \\\\frac{660 \\\\times 100}{110} = 600$.\nHence, the Cost Price of the book is Rs. 600.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2097,37 +2097,37 @@
     "subject": "Quantitative Aptitude",
     "topic": "Simplification",
     "difficulty": "Easy",
-    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$16 \\times \\\\$$\\\\$\\\\$$13 + 51 - ? = 213$\\\\$\\\\$$\\$\\\\$",
+    "question": "What value will come in place of question mark (?) in the following equation?\n $16 \\times $13 + 51 - ? = 213$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$48\\\\$",
+        "text": "$48$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$46\\\\$",
+        "text": "$46$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$45\\\\$",
+        "text": "$45$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$47\\\\$",
+        "text": "$47$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$51\\\\$",
+        "text": "$51$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$16 \\times \\\\$$\\\\$\\\\$$13 + 51$\\\\$\\\\$$\\\\$ - x = 213\\\\$ 3. Calculate: \\\\$16 \\times 13 = 208\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$208 + 51$\\\\$\\\\$$\\\\$ - x = 213 \\Rightarrow 259 - x = 213\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$259 - 213 = 46$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$46\\\\$.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Let the unknown value be $x$.\n2. The given equation is: $16 \\times $13 + 51$ - x = 213$ 3. Calculate: $16 \\times 13 = 208$ 4. The equation becomes: $208 + 51$ - x = 213 \\Rightarrow 259 - x = 213$ 5. Solve for $x$: $x = $259 - 213 = 46$.\nHence, the correct answer is $46$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2138,37 +2138,37 @@
     "subject": "Quantitative Aptitude",
     "topic": "Simplification",
     "difficulty": "Easy",
-    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$25 \\times \\\\$$\\\\$\\\\$$13 + 51 - ? = 335$\\\\$\\\\$$\\$\\\\$",
+    "question": "What value will come in place of question mark (?) in the following equation?\n $25 \\times $13 + 51 - ? = 335$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$41\\\\$",
+        "text": "$41$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$46\\\\$",
+        "text": "$46$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$43\\\\$",
+        "text": "$43$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$51\\\\$",
+        "text": "$51$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$42\\\\$",
+        "text": "$42$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$25 \\times \\\\$$\\\\$\\\\$$13 + 51$\\\\$\\\\$$\\\\$ - x = 335\\\\$ 3. Calculate: \\\\$25 \\times 13 = 325\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$325 + 51$\\\\$\\\\$$\\\\$ - x = 335 \\Rightarrow 376 - x = 335\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$376 - 335 = 41$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$41\\\\$.",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the unknown value be $x$.\n2. The given equation is: $25 \\times $13 + 51$ - x = 335$ 3. Calculate: $25 \\times 13 = 325$ 4. The equation becomes: $325 + 51$ - x = 335 \\Rightarrow 376 - x = 335$ 5. Solve for $x$: $x = $376 - 335 = 41$.\nHence, the correct answer is $41$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2209,7 +2209,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 250, Profit Percentage = 25%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$250 = x \\\\times (1 + \\\\frac{25}{100}) \\Rightarrow 250 = x \\\\times \\\\frac{125}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{250 \\\\times 100}{125} = 200\\\\$.\nHence, the Cost Price of the book is Rs. 200.",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 250, Profit Percentage = 25%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $250 = x \\\\times (1 + \\\\frac{25}{100}) \\Rightarrow 250 = x \\\\times \\\\frac{125}{100}$ 5. Solve for $x$: $x = \\\\frac{250 \\\\times 100}{125} = 200$.\nHence, the Cost Price of the book is Rs. 200.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2220,37 +2220,37 @@
     "subject": "Quantitative Aptitude",
     "topic": "Simplification",
     "difficulty": "Easy",
-    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$22 \\times \\\\$$\\\\$\\\\$$7 + 92 - ? = 207$\\\\$\\\\$$\\$\\\\$",
+    "question": "What value will come in place of question mark (?) in the following equation?\n $22 \\times $7 + 92 - ? = 207$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$49\\\\$",
+        "text": "$49$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$40\\\\$",
+        "text": "$40$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$39\\\\$",
+        "text": "$39$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$44\\\\$",
+        "text": "$44$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$38\\\\$",
+        "text": "$38$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$22 \\times \\\\$$\\\\$\\\\$$7 + 92$\\\\$\\\\$$\\\\$ - x = 207\\\\$ 3. Calculate: \\\\$22 \\times 7 = 154\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$154 + 92$\\\\$\\\\$$\\\\$ - x = 207 \\Rightarrow 246 - x = 207\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$246 - 207 = 39$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$39\\\\$.",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Let the unknown value be $x$.\n2. The given equation is: $22 \\times $7 + 92$ - x = 207$ 3. Calculate: $22 \\times 7 = 154$ 4. The equation becomes: $154 + 92$ - x = 207 \\Rightarrow 246 - x = 207$ 5. Solve for $x$: $x = $246 - 207 = 39$.\nHence, the correct answer is $39$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2291,7 +2291,7 @@
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 520, Profit Percentage = 30%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$520 = x \\\\times (1 + \\\\frac{30}{100}) \\Rightarrow 520 = x \\\\times \\\\frac{130}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{520 \\\\times 100}{130} = 400\\\\$.\nHence, the Cost Price of the book is Rs. 400.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 520, Profit Percentage = 30%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $520 = x \\\\times (1 + \\\\frac{30}{100}) \\Rightarrow 520 = x \\\\times \\\\frac{130}{100}$ 5. Solve for $x$: $x = \\\\frac{520 \\\\times 100}{130} = 400$.\nHence, the Cost Price of the book is Rs. 400.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2302,37 +2302,37 @@
     "subject": "Quantitative Aptitude",
     "topic": "Simplification",
     "difficulty": "Easy",
-    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$22 \\times \\\\$$\\\\$\\\\$$6 + 83 - ? = 174$\\\\$\\\\$$\\$\\\\$",
+    "question": "What value will come in place of question mark (?) in the following equation?\n $22 \\times $6 + 83 - ? = 174$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$40\\\\$",
+        "text": "$40$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$43\\\\$",
+        "text": "$43$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$36\\\\$",
+        "text": "$36$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$41\\\\$",
+        "text": "$41$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$39\\\\$",
+        "text": "$39$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$22 \\times \\\\$$\\\\$\\\\$$6 + 83$\\\\$\\\\$$\\\\$ - x = 174\\\\$ 3. Calculate: \\\\$22 \\times 6 = 132\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$132 + 83$\\\\$\\\\$$\\\\$ - x = 174 \\Rightarrow 215 - x = 174\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$215 - 174 = 41$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$41\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Let the unknown value be $x$.\n2. The given equation is: $22 \\times $6 + 83$ - x = 174$ 3. Calculate: $22 \\times 6 = 132$ 4. The equation becomes: $132 + 83$ - x = 174 \\Rightarrow 215 - x = 174$ 5. Solve for $x$: $x = $215 - 174 = 41$.\nHence, the correct answer is $41$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2348,32 +2348,32 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$27\\\\$",
+        "text": "$27$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$32\\\\$",
+        "text": "$32$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$37\\\\$",
+        "text": "$37$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$35\\\\$",
+        "text": "$35$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$34\\\\$",
+        "text": "$34$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 11, Average age = 34 years.\n2. Total age of 11 friends = \\\\$11 \\times 34 = 374\\\\$ years.\n3. After one friend leaves, remaining friends = 10, New average age = 34.2 years.\n4. Total age of remaining 10 friends = \\\\$10 \\times 34.2 \\approx 342\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$374 - 342 = 32$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$32\\\\$.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 11, Average age = 34 years.\n2. Total age of 11 friends = $11 \\times 34 = 374$ years.\n3. After one friend leaves, remaining friends = 10, New average age = 34.2 years.\n4. Total age of remaining 10 friends = $10 \\times 34.2 \\approx 342$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = $374 - 342 = 32$ years.\nHence, the correct answer is $32$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2414,7 +2414,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 375, Profit Percentage = 25%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$375 = x \\\\times (1 + \\\\frac{25}{100}) \\Rightarrow 375 = x \\\\times \\\\frac{125}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{375 \\\\times 100}{125} = 300\\\\$.\nHence, the Cost Price of the book is Rs. 300.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 375, Profit Percentage = 25%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $375 = x \\\\times (1 + \\\\frac{25}{100}) \\Rightarrow 375 = x \\\\times \\\\frac{125}{100}$ 5. Solve for $x$: $x = \\\\frac{375 \\\\times 100}{125} = 300$.\nHence, the Cost Price of the book is Rs. 300.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2430,32 +2430,32 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$40\\\\$",
+        "text": "$40$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$37\\\\$",
+        "text": "$37$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$42\\\\$",
+        "text": "$42$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$32\\\\$",
+        "text": "$32$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$45\\\\$",
+        "text": "$45$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 11, Average age = 21 years.\n2. Total age of 11 friends = \\\\$11 \\times 21 = 231\\\\$ years.\n3. After one friend leaves, remaining friends = 10, New average age = 19.4 years.\n4. Total age of remaining 10 friends = \\\\$10 \\times 19.4 \\approx 194\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$231 - 194 = 37$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$37\\\\$.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 11, Average age = 21 years.\n2. Total age of 11 friends = $11 \\times 21 = 231$ years.\n3. After one friend leaves, remaining friends = 10, New average age = 19.4 years.\n4. Total age of remaining 10 friends = $10 \\times 19.4 \\approx 194$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = $231 - 194 = 37$ years.\nHence, the correct answer is $37$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2471,32 +2471,32 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$34\\\\$",
+        "text": "$34$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$35\\\\$",
+        "text": "$35$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$42\\\\$",
+        "text": "$42$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$45\\\\$",
+        "text": "$45$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$37\\\\$",
+        "text": "$37$",
         "image": null
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 6, Average age = 37 years.\n2. Total age of 6 friends = \\\\$6 \\times 37 = 222\\\\$ years.\n3. After one friend leaves, remaining friends = 5, New average age = 37.0 years.\n4. Total age of remaining 5 friends = \\\\$5 \\times 37.0 \\approx 185\\\\$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = \\\\$$$\\\\$\\\\$$222 - 185 = 37$\\\\$\\\\$$$\\\\$ years.\nHence, the correct answer is \\\\$37\\\\$.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Initial number of friends = 6, Average age = 37 years.\n2. Total age of 6 friends = $6 \\times 37 = 222$ years.\n3. After one friend leaves, remaining friends = 5, New average age = 37.0 years.\n4. Total age of remaining 5 friends = $5 \\times 37.0 \\approx 185$ years.\n5. Age of the friend who left = Total initial age - Total remaining age = $222 - 185 = 37$ years.\nHence, the correct answer is $37$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2537,7 +2537,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 600, Profit Percentage = 20%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$600 = x \\\\times (1 + \\\\frac{20}{100}) \\Rightarrow 600 = x \\\\times \\\\frac{120}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{600 \\\\times 100}{120} = 500\\\\$.\nHence, the Cost Price of the book is Rs. 500.",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 600, Profit Percentage = 20%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $600 = x \\\\times (1 + \\\\frac{20}{100}) \\Rightarrow 600 = x \\\\times \\\\frac{120}{100}$ 5. Solve for $x$: $x = \\\\frac{600 \\\\times 100}{120} = 500$.\nHence, the Cost Price of the book is Rs. 500.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2578,7 +2578,7 @@
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 575, Profit Percentage = 15%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$575 = x \\\\times (1 + \\\\frac{15}{100}) \\Rightarrow 575 = x \\\\times \\\\frac{115}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{575 \\\\times 100}{115} = 500\\\\$.\nHence, the Cost Price of the book is Rs. 500.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 575, Profit Percentage = 15%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $575 = x \\\\times (1 + \\\\frac{15}{100}) \\Rightarrow 575 = x \\\\times \\\\frac{115}{100}$ 5. Solve for $x$: $x = \\\\frac{575 \\\\times 100}{115} = 500$.\nHence, the Cost Price of the book is Rs. 500.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2619,7 +2619,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. \\\\$x$.\n2. Selling Price (SP) = Rs. 330, Profit Percentage = 10%.\n3. Formula: \\\\$\\\\text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})\\\\$ 4. Substitute the values: \\\\$330 = x \\\\times (1 + \\\\frac{10}{100}) \\Rightarrow 330 = x \\\\times \\\\frac{110}{100}\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\frac{330 \\\\times 100}{110} = 300\\\\$.\nHence, the Cost Price of the book is Rs. 300.",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Let the Cost Price (CP) of the book be Rs. $x$.\n2. Selling Price (SP) = Rs. 330, Profit Percentage = 10%.\n3. Formula: $text{SP} = \\\\text{CP} \\\\times (1 + \\\\frac{\\\\text{Profit\\%}}{100})$ 4. Substitute the values: $330 = x \\\\times (1 + \\\\frac{10}{100}) \\Rightarrow 330 = x \\\\times \\\\frac{110}{100}$ 5. Solve for $x$: $x = \\\\frac{330 \\\\times 100}{110} = 300$.\nHence, the Cost Price of the book is Rs. 300.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2630,37 +2630,37 @@
     "subject": "Quantitative Aptitude",
     "topic": "Simplification",
     "difficulty": "Easy",
-    "question": "What value will come in place of question mark (?) in the following equation?\n \\\\$13 \\times \\\\$$\\\\$\\\\$$12 + 92 - ? = 216$\\\\$\\\\$$\\$\\\\$",
+    "question": "What value will come in place of question mark (?) in the following equation?\n $13 \\times $12 + 92 - ? = 216$",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$32\\\\$",
+        "text": "$32$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$30\\\\$",
+        "text": "$30$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$42\\\\$",
+        "text": "$42$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$33\\\\$",
+        "text": "$33$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$31\\\\$",
+        "text": "$31$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the unknown value be \\\\$x$.\n2. The given equation is: \\\\$13 \\times \\\\$$\\\\$\\\\$$12 + 92$\\\\$\\\\$$\\\\$ - x = 216\\\\$ 3. Calculate: \\\\$13 \\times 12 = 156\\\\$ 4. The equation becomes: \\\\$$$\\\\$\\\\$$156 + 92$\\\\$\\\\$$\\\\$ - x = 216 \\Rightarrow 248 - x = 216\\\\$ 5. Solve for \\\\$x$: \\\\$x = \\\\$$\\\\$\\\\$$248 - 216 = 32$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$32\\\\$.",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Let the unknown value be $x$.\n2. The given equation is: $13 \\times $12 + 92$ - x = 216$ 3. Calculate: $13 \\times 12 = 156$ 4. The equation becomes: $156 + 92$ - x = 216 \\Rightarrow 248 - x = 216$ 5. Solve for $x$: $x = $248 - 216 = 32$.\nHence, the correct answer is $32$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2671,37 +2671,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$10,14,22,34,50$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $10,14,22,34,50$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$67\\\\$",
+        "text": "$67$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$72\\\\$",
+        "text": "$72$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$73\\\\$",
+        "text": "$73$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$70\\\\$",
+        "text": "$70$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$75\\\\$",
+        "text": "$75$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$10,14,22,34,50$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$14 - 10 = 4$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$22 - 14 = 4$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$34 - 22 = 4$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$50 - 34 = 4$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = \\\\$4 \\\\times 5 = 20\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$50 + 20 = 70$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$70\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $10,14,22,34,50$ 2. $14 - 10 = 4$ \\\\times 1$ 3. $22 - 14 = 4$ \\\\times 2$ 4. $34 - 22 = 4$ \\\\times 3$ 5. $50 - 34 = 4$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = $4 \\\\times 5 = 20$.\n8. Missing number = $50 + 20 = 70$.\nHence, the correct answer is $70$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2712,37 +2712,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$9,12,18,27,39$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $9,12,18,27,39$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$51\\\\$",
+        "text": "$51$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$56\\\\$",
+        "text": "$56$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$57\\\\$",
+        "text": "$57$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$49\\\\$",
+        "text": "$49$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$54\\\\$",
+        "text": "$54$",
         "image": null
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$9,12,18,27,39$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$12 - 9 = 3$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$18 - 12 = 3$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$27 - 18 = 3$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$39 - 27 = 3$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 3.\n7. Next difference = \\\\$3 \\\\times 5 = 15\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$39 + 15 = 54$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$54\\\\$.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $9,12,18,27,39$ 2. $12 - 9 = 3$ \\\\times 1$ 3. $18 - 12 = 3$ \\\\times 2$ 4. $27 - 18 = 3$ \\\\times 3$ 5. $39 - 27 = 3$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 3.\n7. Next difference = $3 \\\\times 5 = 15$.\n8. Missing number = $39 + 15 = 54$.\nHence, the correct answer is $54$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2753,37 +2753,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$6,10,18,30,46$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $6,10,18,30,46$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$64\\\\$",
+        "text": "$64$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$69\\\\$",
+        "text": "$69$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$61\\\\$",
+        "text": "$61$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$71\\\\$",
+        "text": "$71$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$66\\\\$",
+        "text": "$66$",
         "image": null
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$6,10,18,30,46$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$10 - 6 = 4$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$18 - 10 = 4$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$30 - 18 = 4$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$46 - 30 = 4$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = \\\\$4 \\\\times 5 = 20\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$46 + 20 = 66$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$66\\\\$.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $6,10,18,30,46$ 2. $10 - 6 = 4$ \\\\times 1$ 3. $18 - 10 = 4$ \\\\times 2$ 4. $30 - 18 = 4$ \\\\times 3$ 5. $46 - 30 = 4$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = $4 \\\\times 5 = 20$.\n8. Missing number = $46 + 20 = 66$.\nHence, the correct answer is $66$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2835,37 +2835,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$5,9,17,29,45$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $5,9,17,29,45$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$62\\\\$",
+        "text": "$62$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$63\\\\$",
+        "text": "$63$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$65\\\\$",
+        "text": "$65$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$67\\\\$",
+        "text": "$67$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$75\\\\$",
+        "text": "$75$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$5,9,17,29,45$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$9 - 5 = 4$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$17 - 9 = 4$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$29 - 17 = 4$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$45 - 29 = 4$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = \\\\$4 \\\\times 5 = 20\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$45 + 20 = 65$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$65\\\\$.",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $5,9,17,29,45$ 2. $9 - 5 = 4$ \\\\times 1$ 3. $17 - 9 = 4$ \\\\times 2$ 4. $29 - 17 = 4$ \\\\times 3$ 5. $45 - 29 = 4$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = $4 \\\\times 5 = 20$.\n8. Missing number = $45 + 20 = 65$.\nHence, the correct answer is $65$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -2917,37 +2917,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$6,9,15,24,36$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $6,9,15,24,36$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$61\\\\$",
+        "text": "$61$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$51\\\\$",
+        "text": "$51$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$49\\\\$",
+        "text": "$49$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$54\\\\$",
+        "text": "$54$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$53\\\\$",
+        "text": "$53$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$6,9,15,24,36$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$9 - 6 = 3$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$15 - 9 = 3$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$24 - 15 = 3$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$36 - 24 = 3$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 3.\n7. Next difference = \\\\$3 \\\\times 5 = 15\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$36 + 15 = 51$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$51\\\\$.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $6,9,15,24,36$ 2. $9 - 6 = 3$ \\\\times 1$ 3. $15 - 9 = 3$ \\\\times 2$ 4. $24 - 15 = 3$ \\\\times 3$ 5. $36 - 24 = 3$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 3.\n7. Next difference = $3 \\\\times 5 = 15$.\n8. Missing number = $36 + 15 = 51$.\nHence, the correct answer is $51$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3081,37 +3081,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$7,15,31,55,87$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $7,15,31,55,87$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$129\\\\$",
+        "text": "$129$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$124\\\\$",
+        "text": "$124$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$137\\\\$",
+        "text": "$137$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$127\\\\$",
+        "text": "$127$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$125\\\\$",
+        "text": "$125$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$7,15,31,55,87$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$15 - 7 = 8$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$31 - 15 = 8$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$55 - 31 = 8$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$87 - 55 = 8$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = \\\\$8 \\\\times 5 = 40\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$87 + 40 = 127$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$127\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $7,15,31,55,87$ 2. $15 - 7 = 8$ \\\\times 1$ 3. $31 - 15 = 8$ \\\\times 2$ 4. $55 - 31 = 8$ \\\\times 3$ 5. $87 - 55 = 8$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = $8 \\\\times 5 = 40$.\n8. Missing number = $87 + 40 = 127$.\nHence, the correct answer is $127$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3122,37 +3122,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$3,10,24,45,73$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $3,10,24,45,73$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$105\\\\$",
+        "text": "$105$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$103\\\\$",
+        "text": "$103$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$111\\\\$",
+        "text": "$111$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$110\\\\$",
+        "text": "$110$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$108\\\\$",
+        "text": "$108$",
         "image": null
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$3,10,24,45,73$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$10 - 3 = 7$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$24 - 10 = 7$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$45 - 24 = 7$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$73 - 45 = 7$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = \\\\$7 \\\\times 5 = 35\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$73 + 35 = 108$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$108\\\\$.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $3,10,24,45,73$ 2. $10 - 3 = 7$ \\\\times 1$ 3. $24 - 10 = 7$ \\\\times 2$ 4. $45 - 24 = 7$ \\\\times 3$ 5. $73 - 45 = 7$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = $7 \\\\times 5 = 35$.\n8. Missing number = $73 + 35 = 108$.\nHence, the correct answer is $108$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3204,37 +3204,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$4,12,28,52,84$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $4,12,28,52,84$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$134\\\\$",
+        "text": "$134$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$121\\\\$",
+        "text": "$121$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$129\\\\$",
+        "text": "$129$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$124\\\\$",
+        "text": "$124$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$122\\\\$",
+        "text": "$122$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$4,12,28,52,84$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$12 - 4 = 8$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$28 - 12 = 8$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$52 - 28 = 8$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$84 - 52 = 8$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = \\\\$8 \\\\times 5 = 40\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$84 + 40 = 124$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$124\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $4,12,28,52,84$ 2. $12 - 4 = 8$ \\\\times 1$ 3. $28 - 12 = 8$ \\\\times 2$ 4. $52 - 28 = 8$ \\\\times 3$ 5. $84 - 52 = 8$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = $8 \\\\times 5 = 40$.\n8. Missing number = $84 + 40 = 124$.\nHence, the correct answer is $124$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3245,37 +3245,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$10,15,25,40,60$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $10,15,25,40,60$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$82\\\\$",
+        "text": "$82$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$85\\\\$",
+        "text": "$85$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$95\\\\$",
+        "text": "$95$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$90\\\\$",
+        "text": "$90$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$83\\\\$",
+        "text": "$83$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$10,15,25,40,60$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$15 - 10 = 5$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$25 - 15 = 5$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$40 - 25 = 5$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$60 - 40 = 5$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 5.\n7. Next difference = \\\\$5 \\\\times 5 = 25\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$60 + 25 = 85$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$85\\\\$.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $10,15,25,40,60$ 2. $15 - 10 = 5$ \\\\times 1$ 3. $25 - 15 = 5$ \\\\times 2$ 4. $40 - 25 = 5$ \\\\times 3$ 5. $60 - 40 = 5$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 5.\n7. Next difference = $5 \\\\times 5 = 25$.\n8. Missing number = $60 + 25 = 85$.\nHence, the correct answer is $85$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3368,37 +3368,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$5,13,29,53,85$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $5,13,29,53,85$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$122\\\\$",
+        "text": "$122$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$120\\\\$",
+        "text": "$120$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$125\\\\$",
+        "text": "$125$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$127\\\\$",
+        "text": "$127$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$123\\\\$",
+        "text": "$123$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$5,13,29,53,85$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$13 - 5 = 8$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$29 - 13 = 8$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$53 - 29 = 8$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$85 - 53 = 8$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = \\\\$8 \\\\times 5 = 40\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$85 + 40 = 125$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$125\\\\$.",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $5,13,29,53,85$ 2. $13 - 5 = 8$ \\\\times 1$ 3. $29 - 13 = 8$ \\\\times 2$ 4. $53 - 29 = 8$ \\\\times 3$ 5. $85 - 53 = 8$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = $8 \\\\times 5 = 40$.\n8. Missing number = $85 + 40 = 125$.\nHence, the correct answer is $125$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3409,37 +3409,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$4,11,25,46,74$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $4,11,25,46,74$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$104\\\\$",
+        "text": "$104$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$119\\\\$",
+        "text": "$119$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$112\\\\$",
+        "text": "$112$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$106\\\\$",
+        "text": "$106$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$109\\\\$",
+        "text": "$109$",
         "image": null
       }
     ],
     "correctAnswer": "E",
-    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$4,11,25,46,74$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$11 - 4 = 7$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$25 - 11 = 7$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$46 - 25 = 7$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$74 - 46 = 7$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = \\\\$7 \\\\times 5 = 35\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$74 + 35 = 109$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$109\\\\$.",
+    "explanation": "**Correct Answer:** Option **E**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $4,11,25,46,74$ 2. $11 - 4 = 7$ \\\\times 1$ 3. $25 - 11 = 7$ \\\\times 2$ 4. $46 - 25 = 7$ \\\\times 3$ 5. $74 - 46 = 7$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = $7 \\\\times 5 = 35$.\n8. Missing number = $74 + 35 = 109$.\nHence, the correct answer is $109$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3491,37 +3491,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$2,9,23,44,72$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $2,9,23,44,72$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$102\\\\$",
+        "text": "$102$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$105\\\\$",
+        "text": "$105$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$107\\\\$",
+        "text": "$107$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$110\\\\$",
+        "text": "$110$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$104\\\\$",
+        "text": "$104$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$2,9,23,44,72$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$9 - 2 = 7$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$23 - 9 = 7$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$44 - 23 = 7$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$72 - 44 = 7$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = \\\\$7 \\\\times 5 = 35\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$72 + 35 = 107$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$107\\\\$.",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $2,9,23,44,72$ 2. $9 - 2 = 7$ \\\\times 1$ 3. $23 - 9 = 7$ \\\\times 2$ 4. $44 - 23 = 7$ \\\\times 3$ 5. $72 - 44 = 7$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = $7 \\\\times 5 = 35$.\n8. Missing number = $72 + 35 = 107$.\nHence, the correct answer is $107$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3532,37 +3532,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$8,12,20,32,48$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $8,12,20,32,48$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$68\\\\$",
+        "text": "$68$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$63\\\\$",
+        "text": "$63$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$73\\\\$",
+        "text": "$73$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$78\\\\$",
+        "text": "$78$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$65\\\\$",
+        "text": "$65$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$8,12,20,32,48$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$12 - 8 = 4$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$20 - 12 = 4$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$32 - 20 = 4$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$48 - 32 = 4$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = \\\\$4 \\\\times 5 = 20\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$48 + 20 = 68$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$68\\\\$.",
+    "explanation": "**Correct Answer:** Option **A**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $8,12,20,32,48$ 2. $12 - 8 = 4$ \\\\times 1$ 3. $20 - 12 = 4$ \\\\times 2$ 4. $32 - 20 = 4$ \\\\times 3$ 5. $48 - 32 = 4$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = $4 \\\\times 5 = 20$.\n8. Missing number = $48 + 20 = 68$.\nHence, the correct answer is $68$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3573,37 +3573,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$8,16,32,56,88$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $8,16,32,56,88$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$138\\\\$",
+        "text": "$138$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$126\\\\$",
+        "text": "$126$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$123\\\\$",
+        "text": "$123$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$128\\\\$",
+        "text": "$128$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$130\\\\$",
+        "text": "$130$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$8,16,32,56,88$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$16 - 8 = 8$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$32 - 16 = 8$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$56 - 32 = 8$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$88 - 56 = 8$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = \\\\$8 \\\\times 5 = 40\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$88 + 40 = 128$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$128\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $8,16,32,56,88$ 2. $16 - 8 = 8$ \\\\times 1$ 3. $32 - 16 = 8$ \\\\times 2$ 4. $56 - 32 = 8$ \\\\times 3$ 5. $88 - 56 = 8$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = $8 \\\\times 5 = 40$.\n8. Missing number = $88 + 40 = 128$.\nHence, the correct answer is $128$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3614,37 +3614,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$7,11,19,31,47$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $7,11,19,31,47$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$64\\\\$",
+        "text": "$64$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$67\\\\$",
+        "text": "$67$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$65\\\\$",
+        "text": "$65$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$70\\\\$",
+        "text": "$70$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$72\\\\$",
+        "text": "$72$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$7,11,19,31,47$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$11 - 7 = 4$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$19 - 11 = 4$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$31 - 19 = 4$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$47 - 31 = 4$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = \\\\$4 \\\\times 5 = 20\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$47 + 20 = 67$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$67\\\\$.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $7,11,19,31,47$ 2. $11 - 7 = 4$ \\\\times 1$ 3. $19 - 11 = 4$ \\\\times 2$ 4. $31 - 19 = 4$ \\\\times 3$ 5. $47 - 31 = 4$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = $4 \\\\times 5 = 20$.\n8. Missing number = $47 + 20 = 67$.\nHence, the correct answer is $67$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3655,37 +3655,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$3,11,27,51,83$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $3,11,27,51,83$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$125\\\\$",
+        "text": "$125$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$123\\\\$",
+        "text": "$123$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$120\\\\$",
+        "text": "$120$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$126\\\\$",
+        "text": "$126$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$128\\\\$",
+        "text": "$128$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$3,11,27,51,83$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$11 - 3 = 8$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$27 - 11 = 8$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$51 - 27 = 8$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$83 - 51 = 8$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = \\\\$8 \\\\times 5 = 40\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$83 + 40 = 123$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$123\\\\$.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $3,11,27,51,83$ 2. $11 - 3 = 8$ \\\\times 1$ 3. $27 - 11 = 8$ \\\\times 2$ 4. $51 - 27 = 8$ \\\\times 3$ 5. $83 - 51 = 8$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = $8 \\\\times 5 = 40$.\n8. Missing number = $83 + 40 = 123$.\nHence, the correct answer is $123$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3778,37 +3778,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$3,7,15,27,43$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $3,7,15,27,43$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$73\\\\$",
+        "text": "$73$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$65\\\\$",
+        "text": "$65$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$68\\\\$",
+        "text": "$68$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$63\\\\$",
+        "text": "$63$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$61\\\\$",
+        "text": "$61$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$3,7,15,27,43$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$7 - 3 = 4$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$15 - 7 = 4$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$27 - 15 = 4$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$43 - 27 = 4$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = \\\\$4 \\\\times 5 = 20\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$43 + 20 = 63$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$63\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $3,7,15,27,43$ 2. $7 - 3 = 4$ \\\\times 1$ 3. $15 - 7 = 4$ \\\\times 2$ 4. $27 - 15 = 4$ \\\\times 3$ 5. $43 - 27 = 4$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 4.\n7. Next difference = $4 \\\\times 5 = 20$.\n8. Missing number = $43 + 20 = 63$.\nHence, the correct answer is $63$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3860,37 +3860,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$6,11,21,36,56$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $6,11,21,36,56$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$86\\\\$",
+        "text": "$86$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$84\\\\$",
+        "text": "$84$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$81\\\\$",
+        "text": "$81$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$91\\\\$",
+        "text": "$91$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$83\\\\$",
+        "text": "$83$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$6,11,21,36,56$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$11 - 6 = 5$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$21 - 11 = 5$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$36 - 21 = 5$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$56 - 36 = 5$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 5.\n7. Next difference = \\\\$5 \\\\times 5 = 25\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$56 + 25 = 81$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$81\\\\$.",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $6,11,21,36,56$ 2. $11 - 6 = 5$ \\\\times 1$ 3. $21 - 11 = 5$ \\\\times 2$ 4. $36 - 21 = 5$ \\\\times 3$ 5. $56 - 36 = 5$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 5.\n7. Next difference = $5 \\\\times 5 = 25$.\n8. Missing number = $56 + 25 = 81$.\nHence, the correct answer is $81$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3942,37 +3942,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$6,13,27,48,76$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $6,13,27,48,76$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$113\\\\$",
+        "text": "$113$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$109\\\\$",
+        "text": "$109$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$108\\\\$",
+        "text": "$108$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$111\\\\$",
+        "text": "$111$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$121\\\\$",
+        "text": "$121$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$6,13,27,48,76$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$13 - 6 = 7$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$27 - 13 = 7$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$48 - 27 = 7$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$76 - 48 = 7$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = \\\\$7 \\\\times 5 = 35\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$76 + 35 = 111$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$111\\\\$.",
+    "explanation": "**Correct Answer:** Option **D**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $6,13,27,48,76$ 2. $13 - 6 = 7$ \\\\times 1$ 3. $27 - 13 = 7$ \\\\times 2$ 4. $48 - 27 = 7$ \\\\times 3$ 5. $76 - 48 = 7$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = $7 \\\\times 5 = 35$.\n8. Missing number = $76 + 35 = 111$.\nHence, the correct answer is $111$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -3983,37 +3983,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$6,13,27,48,76$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $6,13,27,48,76$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$106\\\\$",
+        "text": "$106$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$111\\\\$",
+        "text": "$111$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$116\\\\$",
+        "text": "$116$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$113\\\\$",
+        "text": "$113$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$121\\\\$",
+        "text": "$121$",
         "image": null
       }
     ],
     "correctAnswer": "B",
-    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$6,13,27,48,76$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$13 - 6 = 7$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$27 - 13 = 7$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$48 - 27 = 7$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$76 - 48 = 7$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = \\\\$7 \\\\times 5 = 35\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$76 + 35 = 111$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$111\\\\$.",
+    "explanation": "**Correct Answer:** Option **B**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $6,13,27,48,76$ 2. $13 - 6 = 7$ \\\\times 1$ 3. $27 - 13 = 7$ \\\\times 2$ 4. $48 - 27 = 7$ \\\\times 3$ 5. $76 - 48 = 7$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 7.\n7. Next difference = $7 \\\\times 5 = 35$.\n8. Missing number = $76 + 35 = 111$.\nHence, the correct answer is $111$.",
     "marks": 1,
     "negativeMarks": 0.25
   },
@@ -4024,37 +4024,37 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Easy",
-    "question": "Select the missing number from the given series.\n \\\\$$\\\\$\\\\$$5,13,29,53,85$\\\\$\\\\$$\\$, ?",
+    "question": "Select the missing number from the given series.\n $5,13,29,53,85$, ?",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$128\\\\$",
+        "text": "$128$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$135\\\\$",
+        "text": "$135$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$125\\\\$",
+        "text": "$125$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$122\\\\$",
+        "text": "$122$",
         "image": null
       },
       {
         "id": "E",
-        "text": "\\\\$123\\\\$",
+        "text": "$123$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: \\\\$$\\\\$\\\\$$5,13,29,53,85$\\\\$\\\\$$\\\\$ 2. \\\\$$$\\\\$\\\\$$13 - 5 = 8$\\\\$\\\\$$\\\\$ \\\\times 1\\\\$ 3. \\\\$$$\\\\$\\\\$$29 - 13 = 8$\\\\$\\\\$$\\\\$ \\\\times 2\\\\$ 4. \\\\$$$\\\\$\\\\$$53 - 29 = 8$\\\\$\\\\$$\\\\$ \\\\times 3\\\\$ 5. \\\\$$$\\\\$\\\\$$85 - 53 = 8$\\\\$\\\\$$\\\\$ \\\\times 4\\\\$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = \\\\$8 \\\\times 5 = 40\\\\$.\n8. Missing number = \\\\$$$\\\\$\\\\$$85 + 40 = 125$\\\\$\\\\$$$\\$.\nHence, the correct answer is \\\\$125\\\\$.",
+    "explanation": "**Correct Answer:** Option **C**\n\n**Step-by-step Solution:**\n1. Analyze the differences between consecutive terms in the series: $5,13,29,53,85$ 2. $13 - 5 = 8$ \\\\times 1$ 3. $29 - 13 = 8$ \\\\times 2$ 4. $53 - 29 = 8$ \\\\times 3$ 5. $85 - 53 = 8$ \\\\times 4$ 6. The pattern is adding consecutive multiples of 8.\n7. Next difference = $8 \\\\times 5 = 40$.\n8. Missing number = $85 + 40 = 125$.\nHence, the correct answer is $125$.",
     "marks": 1,
     "negativeMarks": 0.25
   },

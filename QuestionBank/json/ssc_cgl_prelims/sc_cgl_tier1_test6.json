@@ -7,7 +7,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Fractions",
     "difficulty": "Easy",
-    "question": "If$\\frac{4}{5}$of a number exceeds$\\frac{3}{4}$of it by 8, then the number is:",
+    "question": "If$frac{4}{5}$of a number exceeds$frac{3}{4}$of it by 8, then the number is:",
     "questionImage": null,
     "options": [
       {
@@ -32,7 +32,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Let the number be$x$.$\\frac{4x}{5}-\\frac{3x}{4}=8\\\\$$\\frac{16x-15x}{20}=8\\\\$$\\frac{x}{20}=8\\\\$$x=160\\\\$.",
+    "explanation": "Let the number be$x$.$frac{4x}{5}-\\frac{3x}{4}=8$frac{16x-15x}{20}=8$frac{x}{20}=8$x=160$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -69,7 +69,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Marked Price$=$$\\\\$\\\\$$546+109=655$\\\\$\\\\$$$.\n\nDiscount\\%$$=\\frac{109}{655}\\$times100\\approx16.64\\%\\approx16\\%$.",
+    "explanation": "Marked Price$=$546+109=655$.\n\nDiscount\\%$=\\frac{109}{655}$times100\\approx16.64\\%\\approx16\\%$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -81,7 +81,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Ratio and Proportion",
     "difficulty": "Easy",
-    "question": "If the ratio of two numbers is$$\\\\$\\\\$$1:5$\\\\$\\\\$$$and their product is\\\\$320\\\\$, then the difference between the squares of the two numbers is:",
+    "question": "If the ratio of two numbers is$1:5$and their product is$320$, then the difference between the squares of the two numbers is:",
     "questionImage": null,
     "options": [
       {
@@ -106,7 +106,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Let the numbers be$x$and\\\\$5x$.\\\\$5x^2=320\\\\$$x^2=64\\\\$.\n\nDifference of squares\\$=(5x)^2-x^2=24x^2=24\\times64=1536\\\\$.",
+    "explanation": "Let the numbers be$x$and$5x$.$5x^2=320$x^2=64$.\n\nDifference of squares$=(5x)^2-x^2=24x^2=24\\times64=1536$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -123,22 +123,22 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$\\frac{bx+ay}{x+b}\\\\$",
+        "text": "$frac{bx+ay}{x+b}$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$\\frac{bx+ay}{x+y}\\\\$",
+        "text": "$frac{bx+ay}{x+y}$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$\\frac{ax+by}{x+y}\\\\$",
+        "text": "$frac{ax+by}{x+y}$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$\\frac{ax+by}{x+b}\\\\$",
+        "text": "$frac{ax+by}{x+b}$",
         "image": null
       }
     ],
@@ -180,7 +180,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Total SP$=30\\times300=9000\\\\$.\n\nTotal Profit$=30\\times150=4500\\\\$.\n\nTotal CP$=$$\\\\$\\\\$$9000-4500=4500$\\\\$\\\\$$$.\n\nRepair cost$=$$\\\\$\\\\$$4500-1000=3500$\\\\$\\\\$$$.",
+    "explanation": "Total SP$=30\\times300=9000$.\n\nTotal Profit$=30\\times150=4500$.\n\nTotal CP$=$9000-4500=4500$.\n\nRepair cost$=$4500-1000=3500$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -217,7 +217,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Let$x=5\\\\$and$y=1\\\\$.\n\nPercentage by which$y$is less than$x$:$\\frac{$\\\\$\\\\$$5-1$\\\\$\\\\$$}{5}\\times100=80\\%$.",
+    "explanation": "Let$x=5$and$y=1$.\n\nPercentage by which$y$is less than$x$:$frac{$5-1$}{5}\\times100=80\\%$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -249,12 +249,12 @@
       },
       {
         "id": "D",
-        "text": "\\\\$\\frac{540}{45}\\\\$",
+        "text": "$frac{540}{45}$",
         "image": null
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Petrol required$=\\frac{540}{45}=12\\\\$litres.\n\nCost$=12\\times20=240\\\\$.",
+    "explanation": "Petrol required$=\\frac{540}{45}=12$litres.\n\nCost$=12\\times20=240$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -291,7 +291,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "\\\\$P\\left(\\frac{11}{10}\\right)^3=6655\\\\$\\$P\\times\\frac{1331}{1000}=6655\\\\$\\$P=5000\\\\$.",
+    "explanation": "$P\\left(\\frac{11}{10}\\right)^3=6655$P\\times\\frac{1331}{1000}=6655$P=5000$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -303,7 +303,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Algebra",
     "difficulty": "Medium",
-    "question": "If$x-4+\\frac{1}{x}=0\\\\$, then find the value of$x^3+\\frac{1}{x^3}\\$.",
+    "question": "If$x-4+\\frac{1}{x}=0$, then find the value of$x^3+\\frac{1}{x^3}$.",
     "questionImage": null,
     "options": [
       {
@@ -328,7 +328,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Given,$x+\\frac{1}{x}=4\\\\$.\n\nUsing,$\\left(x+\\frac1x\\right)^3=x^3+\\frac1{x^3}+3\\left(x+\\frac1x\\right)$.\\\\$64=x^3+\\frac1{x^3}+12\\\\$Therefore,$x^3+\\frac1{x^3}=52\\\\$.",
+    "explanation": "Given,$x+\\frac{1}{x}=4$.\n\nUsing,$left(x+\\frac1x\\right)^3=x^3+\\frac1{x^3}+3\\left(x+\\frac1x\\right)$.$64=x^3+\\frac1{x^3}+12$Therefore,$x^3+\\frac1{x^3}=52$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -340,7 +340,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Algebra",
     "difficulty": "Medium",
-    "question": "If$\\left(a-2\\right)+\\frac{1}{a+2}=-1\\\\$, then find the value of$\\left(a-2\\right)^2+\\frac{1}{(a+2)^2}\\$.",
+    "question": "If$left(a-2\\right)+\\frac{1}{a+2}=-1$, then find the value of$left(a-2\\right)^2+\\frac{1}{(a+2)^2}$.",
     "questionImage": null,
     "options": [
       {
@@ -365,7 +365,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Let$x=\\left(a-2\\right)$and$y=\\frac1{a+2}$.\n\nGiven,$x+y=-1\\\\$.\n\nUsing the identity,$x^2+y^2=(x+y)^$$\\\\$\\\\$$2-2$\\\\$\\\\$$$xy\\$.\n\nSubstituting the given relation yields the required value as\\\\$7\\\\$.",
+    "explanation": "Let$x=\\left(a-2\\right)$and$y=\\frac1{a+2}$.\n\nGiven,$x+y=-1$.\n\nUsing the identity,$x^2+y^2=(x+y)^$2-2$xy$.\n\nSubstituting the given relation yields the required value as$7$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -377,7 +377,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Surds and Indices",
     "difficulty": "Easy",
-    "question": "If$\\sqrt{144+x}=\\frac{13}{12}\\times12\\\\$, then the value of$x\\$is:",
+    "question": "If$sqrt{144+x}=\\frac{13}{12}\\times12$, then the value of$x$is:",
     "questionImage": null,
     "options": [
       {
@@ -402,7 +402,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Given,$\\sqrt{144+x}=13\\\\$.\n\nSquaring both sides,\\\\$144+x=169\\\\$$x=$$\\\\$\\\\$$169-144=25$\\\\$\\\\$$$.",
+    "explanation": "Given,$sqrt{144+x}=13$.\n\nSquaring both sides,$144+x=169$x=$169-144=25$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -414,7 +414,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Triangle",
     "difficulty": "Easy",
-    "question": "If$O$is the incentre of$\\triangle PQR$and$\\angle POR=115^\\circ$, then the value of$\\angle PQR$is:",
+    "question": "If$O$is the incentre of$triangle PQR$and$angle POR=115^\\circ$, then the value of$angle PQR$is:",
     "questionImage": null,
     "options": [
       {
@@ -439,7 +439,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "For the incentre,$\\angle POR=90^\\circ+\\frac{\\angle PQR}{2}$.\\\\$115=90+\\frac{\\theta}{2}$$\\frac{\\theta}{2}=25\\\\$$\\theta=50^\\circ$.",
+    "explanation": "For the incentre,$angle POR=90^\\circ+\\frac{\\angle PQR}{2}$.$115=90+\\frac{\\theta}{2}$frac{\\theta}{2}=25$theta=50^\\circ$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -476,7 +476,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Area$=r\\times s$.\\\\$34=4\\times s$$s=8.5\\\\$cm.\n\nPerimeter\\$=2s=17\\\\$cm.",
+    "explanation": "Area$=r\\times s$.$34=4\\times s$s=8.5$cm.\n\nPerimeter$=2s=17$cm.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -488,7 +488,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Trigonometry",
     "difficulty": "Medium",
-    "question": "If$\\tan\\theta+\\cot\\theta=2\\\\$, then the value of$\\tan^n\\theta+\\cot^n\\theta\\$is:",
+    "question": "If$tan\\theta+\\cot\\theta=2$, then the value of$tan^n\\theta+\\cot^n\\theta$is:",
     "questionImage": null,
     "options": [
       {
@@ -513,7 +513,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Given,$\\tan\\theta+\\cot\\theta=2\\\\$.\n\nSince$\\tan\\theta\\cdot\\cot\\theta=1\\\\$,$(\\tan\\theta+\\cot\\theta)^2=\\tan^2\\theta+\\cot^2\\theta+2\\\\$.\n\nHence,$\\tan^2\\theta+\\cot^2\\theta=2\\\\$.\n\nSimilarly, all higher even powers reduce to the same value.\n\nTherefore the required answer is\\\\$2\\\\$.",
+    "explanation": "Given,$tan\\theta+\\cot\\theta=2$.\n\nSince$tan\\theta\\cdot\\cot\\theta=1$,$(\\tan\\theta+\\cot\\theta)^2=\\tan^2\\theta+\\cot^2\\theta+2$.\n\nHence,$tan^2\\theta+\\cot^2\\theta=2$.\n\nSimilarly, all higher even powers reduce to the same value.\n\nTherefore the required answer is$2$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -550,7 +550,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Let the original number of men be$x$.$x\\times60=(x+6)\\times40\\\\$\\\\$3x=2x+12\\\\$$x=12\\\\$.",
+    "explanation": "Let the original number of men be$x$.$x\\times60=(x+6)\\times40$3x=2x+12$x=12$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -562,7 +562,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Algebra",
     "difficulty": "Medium",
-    "question": "If$a^2=b+c$,$b^2=c+a$and$c^2=a+b$, then the value of\\\\$3\\left(\\frac{1}{a+1}+\\frac{1}{b+1}+\\frac{1}{c+1}\\right)\\$is:",
+    "question": "If$a^2=b+c$,$b^2=c+a$and$c^2=a+b$, then the value of$3\\left(\\frac{1}{a+1}+\\frac{1}{b+1}+\\frac{1}{c+1}\\right)$is:",
     "questionImage": null,
     "options": [
       {
@@ -587,7 +587,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "From the given relations,$\\frac{1}{a+1}=\\frac{a}{a+b+c}$,$\\frac{1}{b+1}=\\frac{b}{a+b+c}$,$\\frac{1}{c+1}=\\frac{c}{a+b+c}$.\n\nTheir sum is 1.\n\nTherefore,\\\\$3\\times1=3\\\\$.",
+    "explanation": "From the given relations,$frac{1}{a+1}=\\frac{a}{a+b+c}$,$frac{1}{b+1}=\\frac{b}{a+b+c}$,$frac{1}{c+1}=\\frac{c}{a+b+c}$.\n\nTheir sum is 1.\n\nTherefore,$3\\times1=3$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -599,7 +599,7 @@
     "subject": "Quantitative Aptitude",
     "topic": "Triangle",
     "difficulty": "Medium",
-    "question": "The area of triangle$ABC$is 10.8 cm². If$CP=PB$and\\\\$2AQ=QB$, then the area of triangle$APQ\\$is:",
+    "question": "The area of triangle$ABC$is 10.8 cm². If$CP=PB$and$2AQ=QB$, then the area of triangle$APQ$is:",
     "questionImage": null,
     "options": [
       {
@@ -624,7 +624,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Since$P$is the midpoint of$CB$and$AQ:QB=$$\\\\$\\\\$$1:2$\\\\$\\\\$$$, triangle$APQ$occupies$$\\frac{1}{6}$$of the area of triangle$ABC$.\n\nArea of$\\triangle APQ$=\\frac{10.8}{6}=1.8\\\\$$cm².",
+    "explanation": "Since$P$is the midpoint of$CB$and$AQ:QB=$1:2$, triangle$APQ$occupies$frac{1}{6}$of the area of triangle$ABC$.\n\nArea of$triangle APQ$=\\frac{10.8}{6}=1.8$cm².",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -636,32 +636,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Trapezium",
     "difficulty": "Easy",
-    "question": "ABCD is a trapezium in which$AD\\parallel BC$and$AB=DC=10\\\\$m. The distance between$AD$and$BC\\$is:",
+    "question": "ABCD is a trapezium in which$AD\\parallel BC$and$AB=DC=10$m. The distance between$AD$and$BC$is:",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$10\\sqrt2\\\\$m",
+        "text": "$10\\sqrt2$m",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$4\\sqrt2\\\\$m",
+        "text": "$4\\sqrt2$m",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$5\\sqrt2\\\\$m",
+        "text": "$5\\sqrt2$m",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$6\\sqrt2\\\\$m",
+        "text": "$6\\sqrt2$m",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Using the right triangle formed,$\\sin45^\\circ=\\frac{h}{10}$.\n\nHence,\\$h=10\\times\\frac{1}{\\sqrt2}=5\\sqrt2\\\\$m.",
+    "explanation": "Using the right triangle formed,$sin45^\\circ=\\frac{h}{10}$.\n\nHence,$h=10\\times\\frac{1}{\\sqrt2}=5\\sqrt2$m.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -698,7 +698,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Using$\\tan60^\\circ$for the bottom and$\\tan30^\\circ$for the top,\n\nthe horizontal distance is\\\\$20\\sqrt3\\\\$m.\n\nHeight of the tower$=$$\\\\$\\\\$$60-20=40$\\\\$\\\\$$\\$m.",
+    "explanation": "Using$tan60^\\circ$for the bottom and$tan30^\\circ$for the top,\n\nthe horizontal distance is$20\\sqrt3$m.\n\nHeight of the tower$=$60-20=40$m.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -725,17 +725,17 @@
       },
       {
         "id": "C",
-        "text": "\\\\$6\\sqrt2\\\\$cm",
+        "text": "$6\\sqrt2$cm",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$4\\sqrt2\\\\$cm",
+        "text": "$4\\sqrt2$cm",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Area of the larger circle$=\\pi(12)^2=144\\pi$.\n\nHalf the area$=72\\pi$.\n\nLet the inner radius be$r$.$\\pi r^2=72\\pi$\\$r=\\sqrt{72}=6\\sqrt2\\\\$cm.",
+    "explanation": "Area of the larger circle$=\\pi(12)^2=144\\pi$.\n\nHalf the area$=72\\pi$.\n\nLet the inner radius be$r$.$pi r^2=72\\pi$r=\\sqrt{72}=6\\sqrt2$cm.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -747,32 +747,32 @@
     "subject": "Quantitative Aptitude",
     "topic": "Trigonometry",
     "difficulty": "Medium",
-    "question": "If$\\cos x = \\sin y$and$\\cot(x-40^\\circ)=\\tan(50^\\circ-y)$, then the values of$x$and$y$are:",
+    "question": "If$cos x = \\sin y$and$cot(x-40^\\circ)=\\tan(50^\\circ-y)$, then the values of$x$and$y$are:",
     "questionImage": null,
     "options": [
       {
         "id": "A",
-        "text": "\\\\$x=70^\\circ,\\ y=20^\\circ\\\\$",
+        "text": "$x=70^\\circ,\\ y=20^\\circ$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$x=75^\\circ,\\ y=15^\\circ\\\\$",
+        "text": "$x=75^\\circ,\\ y=15^\\circ$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$x=85^\\circ,\\ y=5^\\circ\\\\$",
+        "text": "$x=85^\\circ,\\ y=5^\\circ$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$x=80^\\circ,\\ y=10^\\circ\\\\$",
+        "text": "$x=80^\\circ,\\ y=10^\\circ$",
         "image": null
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Given,$\\cos x=\\sin y$$\\sin(90^\\circ-x)=\\sin y$Therefore,$x+y=90^\\circ$.\n\nAlso,$\\cot(x-40^\\circ)=\\tan(50^\\circ-y)$$\\tan(50^\\circ-y)=\\cot(40^\\circ+y)$Hence,$x-40^\\circ=40^\\circ+y$$x-y=80^\\circ$.\n\nSolving the two equations,$x+y=90^\\circ$$x-y=80^\\circ$\\\\$2x=170^\\circ$$x=85^\\circ,\n\\quad y=5^\\circ\\$.",
+    "explanation": "Given,$cos x=\\sin y$sin(90^\\circ-x)=\\sin y$Therefore,$x+y=90^\\circ$.\n\nAlso,$cot(x-40^\\circ)=\\tan(50^\\circ-y)$tan(50^\\circ-y)=\\cot(40^\\circ+y)$Hence,$x-40^\\circ=40^\\circ+y$x-y=80^\\circ$.\n\nSolving the two equations,$x+y=90^\\circ$x-y=80^\\circ$2x=170^\\circ$x=85^\\circ,\n\\quad y=5^\\circ$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -809,7 +809,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "From the graph,\n\nFemale population in 1991 = 41 crores.\n\nMale population in 1991 = 44 crores.\n\nTotal population =$$\\\\$\\\\$$44 + 41 = 85$\\\\$\\\\$$$crores.\n\nRequired percentage$=\\dfrac{41}{85}\\times100=48.23\\%$.",
+    "explanation": "From the graph,\n\nFemale population in 1991 = 41 crores.\n\nMale population in 1991 = 44 crores.\n\nTotal population =$44 + 41 = 85$crores.\n\nRequired percentage$=\\dfrac{41}{85}\\times100=48.23\\%$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -846,7 +846,7 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "From the graph,\n\nMales in 1971 = 28 crores.\n\nFemales in 1971 = 26 crores.\n\nRequired number per 1000 females\\$=\\dfrac{28}{26}\\times1000\\approx1077\\\\$.",
+    "explanation": "From the graph,\n\nMales in 1971 = 28 crores.\n\nFemales in 1971 = 26 crores.\n\nRequired number per 1000 females$=\\dfrac{28}{26}\\times1000\\approx1077$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -863,27 +863,27 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$$\\\\$\\\\$$861:1012$\\\\$\\\\$$\\\\$",
+        "text": "$861:1012$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$$\\\\$\\\\$$1077:943$\\\\$\\\\$$\\\\$",
+        "text": "$1077:943$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$$\\\\$\\\\$$1073:913$\\\\$\\\\$$\\\\$",
+        "text": "$1073:913$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$$\\\\$\\\\$$913:1073$\\\\$\\\\$$\\\\$",
+        "text": "$913:1073$",
         "image": null
       }
     ],
     "correctAnswer": "A",
-    "explanation": "From the graph,\n\nFemales per 1000 males in 1961\\\\$=\\dfrac{21}{23}\\times1000\\\\$.\n\nMales per 1000 females in 1991\\\\$=\\dfrac{44}{41}\\times1000\\\\$.\n\nRequired ratio$=\\dfrac{21}{23}:\\dfrac{44}{41}$$=21\\times41:44\\times23\\\\$$=$$\\\\$\\\\$$861:1012$\\\\$\\\\$$$.",
+    "explanation": "From the graph,\n\nFemales per 1000 males in 1961$=\\dfrac{21}{23}\\times1000$.\n\nMales per 1000 females in 1991$=\\dfrac{44}{41}\\times1000$.\n\nRequired ratio$=\\dfrac{21}{23}:\\dfrac{44}{41}$=21\\times41:44\\times23$=$861:1012$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -920,7 +920,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "From the graph,\n\nTotal population in 1981 =$$\\\\$\\\\$$35 + 33 = 68$\\\\$\\\\$$$crores.\n\nTotal population in 1991 =$$\\\\$\\\\$$44 + 41 = 85$\\\\$\\\\$$$crores.\n\nPercentage increase$=\\dfrac{$$\\\\$\\\\$$85-68$\\\\$\\\\$$$}{68}\\times100=25\\%$.\n\nEstimated population in 2001\\\\$=85\\times1.25=106.25\\\\$crores.",
+    "explanation": "From the graph,\n\nTotal population in 1981 =$35 + 33 = 68$crores.\n\nTotal population in 1991 =$44 + 41 = 85$crores.\n\nPercentage increase$=\\dfrac{$85-68$}{68}\\times100=25\\%$.\n\nEstimated population in 2001$=85\\times1.25=106.25$crores.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1006,7 +1006,7 @@
     "subject": "Reasoning Ability",
     "topic": "Number Analogy",
     "difficulty": "Easy",
-    "question": "Select the related word/letters/numbers from the given alternatives:$$\\\\$\\\\$$85:42$\\\\$\\\\$$$:: 139 : ?",
+    "question": "Select the related word/letters/numbers from the given alternatives:$85:42$:: 139 : ?",
     "questionImage": null,
     "options": [
       {
@@ -1031,7 +1031,7 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "The pattern is 2n + 1 : n. Since 139 =\\\\$2 \\times$$\\\\$\\\\$$69 + 1$\\\\$\\\\$$$, the required number is 69.",
+    "explanation": "The pattern is 2n + 1 : n. Since 139 =$2 \\times$69 + 1$, the required number is 69.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1228,7 +1228,7 @@
     "subject": "Reasoning Ability",
     "topic": "Number Series",
     "difficulty": "Medium",
-    "question": "A series is given with one term missing. Choose the correct alternative.$$\\\\$\\\\$$5,11,17,25,33,43$\\\\$\\\\$$$, ?",
+    "question": "A series is given with one term missing. Choose the correct alternative.$5,11,17,25,33,43$, ?",
     "questionImage": null,
     "options": [
       {
@@ -1253,7 +1253,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "The differences are +6, +6, +8, +8, +10, +10. Therefore,$$\\\\$\\\\$$43 + 10 = 53.$$$\\$\\$",
+    "explanation": "The differences are +6, +6, +8, +8, +10, +10. Therefore,$43 + 10 = 53.$",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1413,7 +1413,7 @@
     "subject": "Reasoning Ability",
     "topic": "Symbol Substitution",
     "difficulty": "Easy",
-    "question": "If '*' means subtraction, '-' means division, '□' means addition and '%' means multiplication, then find the value of\\\\$13 \\square$$\\\\$\\\\$$3 * 6$\\\\$\\\\$$$\\%$$\\\\$\\\\$$8 - 4$\\\\$\\\\$$$\\square 14\\\\$.",
+    "question": "If '*' means subtraction, '-' means division, '□' means addition and '%' means multiplication, then find the value of$13 \\square$3 * 6$%$8 - 4$square 14$.",
     "questionImage": null,
     "options": [
       {
@@ -1438,7 +1438,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Replace the symbols according to the given meanings:$$\\\\$\\\\$$13+3-6$\\\\$\\\\$$$\\times8\\div$$\\\\$\\\\$$4+14$\\\\$\\\\$$$Applying BODMAS:$=$$\\\\$\\\\$$13+3-12+14$\\\\$\\\\$$$$=$$\\\\$\\\\$$16-12+14$\\\\$\\\\$$$\\$=18\\\\$.",
+    "explanation": "Replace the symbols according to the given meanings:$13+3-6$times8\\div$4+14$Applying BODMAS:$=$13+3-12+14$=$16-12+14$=18$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1450,7 +1450,7 @@
     "subject": "Reasoning Ability",
     "topic": "Pattern Based Equation",
     "difficulty": "Easy",
-    "question": "Some equations are solved on the basis of a certain system. If$$\\\\$\\\\$$3*2*8*4=632$\\\\$\\\\$$$and$$\\\\$\\\\$$2*4*4*4=816$\\\\$\\\\$$$, then$$\\\\$\\\\$$3*3*5*1=?$$$\\$\\$",
+    "question": "Some equations are solved on the basis of a certain system. If$3*2*8*4=632$and$2*4*4*4=816$, then$3*3*5*1=?$",
     "questionImage": null,
     "options": [
       {
@@ -1475,7 +1475,7 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Multiply the first two numbers and the last two numbers separately, then concatenate the results.\n\nFor$$\\\\$\\\\$$3*3*5*1$\\\\$\\\\$$$:\n\nFirst product$=3\\times3=9\\\\$Second product$=5\\times1=5\\\\$Concatenating gives\\\\$95\\\\$.",
+    "explanation": "Multiply the first two numbers and the last two numbers separately, then concatenate the results.\n\nFor$3*3*5*1$:\n\nFirst product$=3\\times3=9$Second product$=5\\times1=5$Concatenating gives$95$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1623,7 +1623,7 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "The figure contains 6 small triangles, 1 triangle formed by one triangle and one quadrilateral, 4 triangles formed by combining two triangles, 1 triangle formed by combining three triangles, and 1 larger triangle formed by combining three triangles and one quadrilateral.\n\nTotal triangles$=$$\\\\$\\\\$$6+1+4+1+1=13$\\\\$\\\\$$\\$.",
+    "explanation": "The figure contains 6 small triangles, 1 triangle formed by one triangle and one quadrilateral, 4 triangles formed by combining two triangles, 1 triangle formed by combining three triangles, and 1 larger triangle formed by combining three triangles and one quadrilateral.\n\nTotal triangles$=$6+1+4+1+1=13$.",
     "marks": 2,
     "negativeMarks": 0.5
   },
@@ -1825,22 +1825,22 @@
     "options": [
       {
         "id": "A",
-        "text": "\\\\$$\\\\$\\\\$$55,85,44,42$\\\\$\\\\$$\\\\$",
+        "text": "$55,85,44,42$",
         "image": null
       },
       {
         "id": "B",
-        "text": "\\\\$$\\\\$\\\\$$77,85,88,44$\\\\$\\\\$$\\\\$",
+        "text": "$77,85,88,44$",
         "image": null
       },
       {
         "id": "C",
-        "text": "\\\\$$\\\\$\\\\$$77,66,31,44$\\\\$\\\\$$\\\\$",
+        "text": "$77,66,31,44$",
         "image": null
       },
       {
         "id": "D",
-        "text": "\\\\$$\\\\$\\\\$$00,98,23,98$\\\\$\\\\$$\\\\$",
+        "text": "$00,98,23,98$",
         "image": null
       }
     ],
